@@ -1,0 +1,134 @@
+# ProfExcellent — project organization
+# Single source of truth for paths after the legacy LMS UI move to lib/legacy/app/.
+# Dart package: profexcellent. Platform hub routes: /admin/platform/*, LMS admin: /admin/lms/*,
+# centre admin: /admin/* (non-platform). Legacy bookmark /super-admin/* redirects in GoRouter.
+
+schema_version: 2
+
+# Dart entry and dependency injection
+entry:
+  main: lib/main.dart
+  locator: lib/locator.dart
+
+# Flutter asset bundle (declared in pubspec.yaml — keys are package-relative, not lib/)
+assets_bundle:
+  root: assets/
+  directories:
+    - assets/image/png/
+    - assets/image/svg/
+    - assets/image/json/
+    - assets/image/flags/
+    - assets/translations/
+  fonts_directory: assets/font/
+  code_reference: lib/config/assets.dart
+
+# Localization (see l10n.yaml)
+localization:
+  arb_directory: lib/config/l10n
+  generated_output: lib/generated/l10n
+
+# Web bootstrap (Flutter web), distinct from product "web" marketing site
+flutter_web:
+  bootstrap_directory: web/
+
+# --- lib/ layout (current repository) ---
+lib_layout:
+
+  core:
+    description: Shared infrastructure — routing, network, theming, guards, Prof UI primitives.
+    paths:
+      - lib/core/router/
+      - lib/core/network/
+      - lib/core/theme/
+      - lib/core/tenant/
+      - lib/core/constants/
+      - lib/core/guards/
+      - lib/core/widgets/
+
+  config:
+    description: App configuration, env, notification setup, ARB sources.
+    paths:
+      - lib/config/
+
+  shared:
+    description: >
+      Cross-cutting Dart shared with features and legacy; maps to target "shared/" as migrations land.
+    paths:
+      - lib/common/
+
+  features:
+    description: >
+      Modular product features (screens, providers, repositories, models, widgets per feature).
+    path: lib/features/
+
+  legacy:
+    description: >
+      Legacy webinar / LMS UI — isolated under legacy/app; imports use package:profexcellent/legacy/app/...
+    path: lib/legacy/app/
+
+  admin:
+    description: >
+      Admin UIs: super_admin (platform) under lib/features/admin/super_admin;
+      centre admin V2 under lib/features/admin/admin_v2; school-admin shell spans
+      lib/features/shared/dashboard/ and other shared feature folders (see app_router).
+    super_admin:
+      current_path: lib/features/admin/super_admin/
+    school_admin:
+      entry_screens:
+        - lib/features/shared/dashboard/school_admin_home_page.dart
+        - lib/features/shared/dashboard/school_admin_more_screen.dart
+      route_prefix: /school-admin
+
+  generated:
+    description: Build outputs (l10n, etc.)
+    paths:
+      - lib/generated/
+
+# Product components (who uses what)
+components:
+
+  app:
+    description: >
+      Flutter Android & iOS app — Prof shell, legacy LMS entry, shared core and features.
+    platforms:
+      - android
+      - ios
+    repository_paths:
+      - android/
+      - ios/
+      - lib/main.dart
+      - lib/locator.dart
+      - lib/config/
+      - lib/core/
+      - lib/common/
+      - lib/generated/
+      - lib/features/
+      - lib/legacy/app/
+
+  admin_panel:
+    description: Super admin (platform) — schools, plans, revenue, subscriptions.
+    route_prefix: /admin/platform
+    repository_paths:
+      - lib/features/admin/super_admin/
+    router_reference: lib/core/router/app_router.dart
+
+  school_admin:
+    description: School admin (per-school) — single-tenant administration.
+    route_prefix: /school-admin
+    repository_paths:
+      - lib/features/shared/dashboard/school_admin_home_page.dart
+      - lib/features/shared/dashboard/school_admin_more_screen.dart
+    router_reference: lib/core/router/app_router.dart
+    notes: >
+      Additional school-admin screens live under lib/features/shared/* (students, fees, timetable, HR,
+      library, admissions, inventory, analytics, subscriptions, etc.) behind /school-admin routes.
+
+  web:
+    description: >
+      Web stack — Flutter web bootstrap under web/; marketing or standalone site TBD.
+    platforms:
+      - web
+    repository_paths:
+      - web/
+    notes: >
+      Runtime asset paths in code use the assets_bundle keys (e.g. assets/image/...), not lib/ paths.

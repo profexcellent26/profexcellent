@@ -1,0 +1,168 @@
+/* Hero / bannière — layout type OpenClassrooms */
+
+.hero {
+  background-color: #fff8f0;
+  min-height: 470px;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding-top: calc(var(--header-height) - 25px);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding-bottom: 0;
+}
+
+.hero-features {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.hero-inner {
+  flex: 1 1 auto;
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 52% 48%;
+  align-items: end;
+  gap: 14px;
+  padding: 0 32px;
+  min-height: 390px;
+}
+
+.hero-content {
+  padding: 44px 0 20px 0;
+  z-index: 2;
+  min-width: 0;
+}
+
+.hero .section-head__title {
+  color: #161340;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  animation: none;
+}
+
+.hero .section-head__title--display {
+  font-size: 50px;
+  line-height: 1.05;
+  letter-spacing: 0;
+  max-width: 768px;
+}
+
+.hero .section-head__line {
+  display: none;
+}
+
+.hero .section-head p {
+  max-width: 760px;
+  margin-top: 16px;
+  margin-bottom: 0;
+  color: #111827;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.hero-image {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  overflow: hidden;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.hero-image .hero-img {
+  width: 100%;
+  max-width: 670px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+.hero-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px 30px;
+}
+
+.hero-card {
+  border-radius: 0;
+  box-shadow: none;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-students {
+  background: #fdfbe0;
+  border-top: 4px solid #f59e0b;
+  padding: 24px 16px;
+}
+
+.card-teachers {
+  background: #f2f4ff;
+  border-top: 4px solid #4f46e5;
+  padding: 24px 16px;
+}
+
+.hero-card h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 10px;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.hero-card p {
+  font-size: 16px;
+  color: #374151;
+  margin: 0 0 14px;
+  line-height: 1.4;
+  min-height: 44px;
+}
+
+.hero-card .card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: auto;
+}
+
+.hero-card .primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #4f46e5;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 0;
+}
+
+.hero-card .secondary-link {
+  color: #4f46e5;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-card .secondary-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ProfExcellent - Plateforme de cours particuliers et d'activites educatives">
+  <title>ProfExcellent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/section-headings.css">
+  <link rel="stylesheet" href="css/icons.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/savoir-faire.css">
+  <link rel="stylesheet" href="css/activities.css">
+  <link rel="stylesheet" href="css/video-offers.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="svg-sprite" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-desktop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+  <div class="page-overlay" id="pageOverlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="mobile-icon mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu"><span class="icon" aria-hidden="true"><svg><use href="#i-menu"/></svg></span></button>
+      <a href="/" class="logo-link" aria-label="Accueil ProfExcellent">
+        <img src="logo/logo_mode_desktop.png" alt="ProfExcellent" class="logo-desktop">
+        <img src="logo/logo_mode_mobile.png" alt="ProfExcellent" class="logo-mobile">
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <div class="nav-item has-dropdown" data-dropdown="courses">
+          <button class="nav-btn" type="button"><span data-i18n="nav.courses">Cours & Activites</span><span class="icon nav-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span></button>
+          <div class="mega-dropdown" id="dropdown-courses">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <p class="mega-eyebrow" data-i18n="dropdown.courses.title">Nos formations</p>
+                <h3 data-i18n="dropdown.courses.subtitle">En ligne et a votre rythme.</h3>
+                <a href="#compare" class="inline-link link-icon-end"><span data-i18n="dropdown.courses.compare">Comparer nos formations</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-eyebrow" data-i18n="dropdown.follow.eyebrow">Suivre un cours</p>
+                <div class="mega-item">
+                  <h4><a href="cours-soutien.html" data-i18n="dropdown.follow.title">Cours de soutien</a></h4>
+                  <p data-i18n="dropdown.follow.desc">Apprenez avec un professeur particulier dedie</p>
+                </div>
+                <div class="mega-item">
+                  <h4 data-i18n="dropdown.online.title">Cours en ligne</h4>
+                  <p data-i18n="dropdown.online.desc">Accedez a plus de 500 cours regulierement mis a jour</p>
+                </div>
+              </div>
+              <div class="mega-col">
+                <p class="mega-eyebrow" data-i18n="dropdown.activity.eyebrow">Decouvrir une activite</p>
+                <div class="mega-item">
+                  <h4 data-i18n="dropdown.activity.title">Activites educatives</h4>
+                  <p data-i18n="dropdown.activity.desc">Des activites pour renforcer les apprentissages</p>
+                </div>
+                <div class="mega-item">
+                  <h4 data-i18n="dropdown.free.title">Activites gratuites</h4>
+                  <p data-i18n="dropdown.free.desc">Commencez gratuitement des aujourd'hui</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item has-dropdown" data-dropdown="teachers">
+          <button class="nav-btn" type="button"><span data-i18n="nav.teachers">Pour les Enseignants</span><span class="icon nav-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span></button>
+          <div class="mega-dropdown" id="dropdown-teachers">
+            <div class="mega-grid teachers-grid">
+              <div class="mega-col">
+                <p class="mega-eyebrow" data-i18n="dropdown.teachers.title">Pour les Enseignants</p>
+                <p data-i18n="dropdown.teachers.desc">Developpez votre activite grace a un espace tout-en-un.</p>
+                <a href="/teacher/register" class="inline-link link-icon-end"><span data-i18n="dropdown.teachers.discover">Decouvrir notre solution</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-eyebrow" data-i18n="dropdown.teachers.dev">Developpement professionnel</p>
+                <div class="mega-item">
+                  <h4 data-i18n="dropdown.knowledge.title">Developper ses connaissances</h4>
+                  <p data-i18n="dropdown.knowledge.desc">Bibliotheque de ressources pedagogiques en autonomie</p>
+                </div>
+                <div class="mega-item">
+                  <h4 data-i18n="dropdown.skills.title">Perfectionner ses competences</h4>
+                  <p data-i18n="dropdown.skills.desc">Programmes de formation continue pour enseignants</p>
+                </div>
+                <div class="mega-item">
+                  <h4 data-i18n="dropdown.support.title">Soutenir les enseignants</h4>
+                  <p data-i18n="dropdown.support.desc">Accompagnement personnalise et communaute d'entraide</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <a class="nav-btn" href="about.html">À propos</a>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Recherche"><span class="icon" aria-hidden="true"><svg><use href="#i-search"/></svg></span></button>
+
+        <div class="language-selector">
+          <button class="icon-btn lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span id="langCode">FR</span>
+            <span class="icon" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="menu-dropdown lang-dropdown" id="langDropdown">
+            <button type="button" class="menu-item lang-option is-active" data-lang="fr"><span data-i18n="lang.fr">Français</span><span class="icon lang-check" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button>
+            <button type="button" class="menu-item lang-option" data-lang="en"><span data-i18n="lang.en">English</span><span class="icon lang-check" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button>
+            <button type="button" class="menu-item lang-option" data-lang="ar"><span data-i18n="lang.ar">العربية</span><span class="icon lang-check" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button>
+          </div>
+        </div>
+
+        <button class="outline-btn" id="helpBtn" data-i18n="nav.help">Besoin d'aide ?</button>
+
+        <div class="user-menu">
+          <button class="pill-btn" id="userBtn" aria-haspopup="true" aria-expanded="false">
+            <span class="icon" aria-hidden="true"><svg><use href="#i-user"/></svg></span>
+            <span data-i18n="nav.login">Se connecter</span>
+            <span class="icon" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="menu-dropdown user-dropdown" id="userDropdown">
+            <a class="menu-item" href="/register" data-i18n="nav.register">Creer mon compte</a>
+            <a class="menu-item" href="/login" data-i18n="nav.login">Se connecter</a>
+            <div class="menu-separator"></div>
+            <p class="menu-label" data-i18n="nav.students_label">ETUDIANTS</p>
+            <a class="menu-item" href="/student/register" data-i18n="nav.student_start">Commencer mon inscription</a>
+            <div class="menu-separator"></div>
+            <p class="menu-label" data-i18n="nav.teachers_label">ENSEIGNANTS</p>
+            <a class="menu-item" href="/teacher/register" data-i18n="nav.teacher_explore">Explorer l'espace enseignant</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="mobile-icon" id="mobileHelpBtn" aria-label="Aide"><span class="icon" aria-hidden="true"><svg><use href="#i-help"/></svg></span></button>
+      <button class="mobile-icon mobile-user-split" id="mobileUserBtn" aria-label="Compte"><span class="icon" aria-hidden="true"><svg><use href="#i-user"/></svg></span><span class="icon" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span></button>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="search-row">
+        <input id="searchInput" type="text" data-i18n-placeholder="nav.search_placeholder" placeholder="Rechercher des cours, enseignants...">
+        <button class="icon-btn" id="searchCloseBtn" aria-label="Fermer la recherche"><span class="icon" aria-hidden="true"><svg><use href="#i-close"/></svg></span></button>
+      </div>
+      <div class="search-suggestions" id="searchSuggestions">
+        <button class="suggestion">Cours de mathematiques</button>
+        <button class="suggestion">Professeur de physique</button>
+        <button class="suggestion">Activites educatives</button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <button class="icon-btn" id="drawerCloseBtn" aria-label="Fermer le menu"><span class="icon" aria-hidden="true"><svg><use href="#i-close"/></svg></span></button>
+      <img src="logo/logo_mode_mobile.png" alt="ProfExcellent">
+    </div>
+    <div class="drawer-content">
+      <div class="drawer-item">
+        <a class="drawer-toggle" href="about.html">À propos</a>
+      </div>
+      <div class="drawer-item">
+        <button class="drawer-toggle" type="button" data-drawer="courses"><span data-i18n="nav.courses">Cours & Activites</span><span class="icon drawer-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span></button>
+        <div class="drawer-panel" id="drawer-courses">
+          <a href="#compare" class="inline-link link-icon-end"><span data-i18n="dropdown.courses.compare">Comparer nos formations</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span></a>
+          <a href="/student/register" data-i18n="hero.students.cta">Commencer mon inscription</a>
+        </div>
+      </div>
+      <div class="drawer-item">
+        <button class="drawer-toggle" type="button" data-drawer="teachers"><span data-i18n="nav.teachers">Pour les Enseignants</span><span class="icon drawer-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span></button>
+        <div class="drawer-panel" id="drawer-teachers">
+          <a href="/teacher/register" class="inline-link link-icon-end"><span data-i18n="dropdown.teachers.discover">Decouvrir notre solution</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span></a>
+          <a href="/teacher/register" data-i18n="hero.teachers.cta">Explorer l'espace enseignant</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <aside class="help-panel" id="helpPanel" aria-hidden="true">
+    <button class="icon-btn help-close" id="helpCloseBtn" aria-label="Fermer le panneau d'aide"><span class="icon" aria-hidden="true"><svg><use href="#i-close"/></svg></span></button>
+    <div class="help-content">
+      <div class="help-illustration" aria-hidden="true">
+        <span class="icon icon--xl"><svg><use href="#i-desktop"/></svg></span>
+        <span class="icon icon--xl"><svg><use href="#i-help"/></svg></span>
+      </div>
+      <h2 data-i18n="help.title">Besoin d'aide ?</h2>
+      <p>
+        <span data-i18n="help.text">Nous sommes la pour vous.</span>
+        <a href="faq.html" class="inline-link link-icon-end"><span data-i18n="help.center_link">notre centre d'aide</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
+      </p>
+
+      <div class="help-info-box">
+        <span class="icon" aria-hidden="true"><svg><use href="#i-info"/></svg></span>
+        <p class="help-info-copy">
+          <span data-i18n="help.teacher_box">Vous etes enseignant ?</span>
+          <a href="/teacher/help" class="inline-link link-icon-end"><span data-i18n="help.teacher_link">Accedez a votre espace d'aide dedie</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span></a>
+        </p>
+      </div>
+
+      <h3 data-i18n="help.contact_title">Nous contacter</h3>
+      <a href="#faq" class="help-card">
+        <span class="icon" aria-hidden="true"><svg><use href="#i-help"/></svg></span>
+        <span data-i18n="help.faq">Consultez notre FAQ</span>
+        <span class="icon" aria-hidden="true"><svg><use href="#i-arrow-up-right"/></svg></span>
+      </a>
+
+      <h3 data-i18n="help.recommended">Recommande pour vous</h3>
+      <div class="faq-list">
+        <button type="button" class="faq-item" data-accordion>
+          <span data-i18n="help.q1">Comment s'inscrire sur ProfExcellent ?</span>
+          <span class="icon faq-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+        </button>
+        <div class="faq-answer" data-i18n="help.a1">Creer un compte, selectionner votre niveau et demarrer votre accompagnement.</div>
+        <button type="button" class="faq-item" data-accordion>
+          <span data-i18n="help.q2">Comment trouver un professeur particulier ?</span>
+          <span class="icon faq-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+        </button>
+        <div class="faq-answer" data-i18n="help.a2">Filtrez par matiere, disponibilite et niveau pour trouver le profil ideal.</div>
+        <button type="button" class="faq-item" data-accordion>
+          <span data-i18n="help.q3">Quels sont les niveaux disponibles ?</span>
+          <span class="icon faq-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+        </button>
+        <div class="faq-answer" data-i18n="help.a3">Du primaire au superieur, avec parcours personnalises.</div>
+        <button type="button" class="faq-item" data-accordion>
+          <span data-i18n="help.q4">Comment fonctionne le paiement ?</span>
+          <span class="icon faq-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+        </button>
+        <div class="faq-answer" data-i18n="help.a4">Paiement securise en ligne, suivi des factures depuis votre espace.</div>
+        <button type="button" class="faq-item" data-accordion>
+          <span data-i18n="help.q5">Comment devenir enseignant sur la plateforme ?</span>
+          <span class="icon faq-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+        </button>
+        <div class="faq-answer" data-i18n="help.a5">Soumettez votre profil, validez vos informations et commencez a enseigner.</div>
+        <button type="button" class="faq-item" data-accordion>
+          <span data-i18n="help.q6">L'application est-elle disponible sur mobile ?</span>
+          <span class="icon faq-chevron" aria-hidden="true"><svg><use href="#i-chevron-down"/></svg></span>
+        </button>
+        <div class="faq-answer" data-i18n="help.a6">Oui, la plateforme est responsive et disponible sur smartphone.</div>
+      </div>
+      <a href="faq.html" class="faq-bottom-link"><span data-i18n="help.bottom_link">Consulter notre FAQ</span><span class="icon" aria-hidden="true"><svg><use href="#i-arrow-right"/></svg></span></a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="section-head section-head--left">
+            <h1 class="section-head__title section-head__title--display" data-i18n="hero.title">Trouvez le professeur particulier idéal</h1>
+            <div class="section-head__line section-head__line--tight" aria-hidden="true"></div>
+            <p data-i18n="hero.subtitle">Notre différence ? Une école en ligne et un modèle pédagogique unique, clés de votre réussite.</p>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img class="hero-img" src="banner/profexcellent_banner.png" alt="ProfExcellent">
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-features" aria-label="Profils">
+      <div class="hero-cards">
+        <article class="hero-card hero-card--students card-students student-card">
+          <h2 data-i18n="hero.students.title">Étudiants</h2>
+          <p data-i18n="hero.students.text">Faites un grand pas vers votre réussite scolaire avec nos professeurs particuliers qualifiés.</p>
+          <div class="card-actions">
+            <a class="primary-btn" href="/student/register" data-i18n="hero.students.cta">Commencer mon inscription</a>
+            <a class="secondary-link" href="cours-soutien.html" data-i18n="hero.students.link">Découvrir les cours disponibles</a>
+          </div>
+        </article>
+
+        <article class="hero-card hero-card--teachers card-teachers teacher-card">
+          <h2 data-i18n="hero.teachers.title">Enseignants</h2>
+          <p data-i18n="hero.teachers.text">Développez votre activité, gérez vos élèves et partagez votre expertise contribuez à leur succès.</p>
+          <div class="card-actions">
+            <a class="primary-btn" href="/teacher/register" data-i18n="hero.teachers.cta">Explorer l'espace enseignant</a>
+            <a class="secondary-link" href="#solutions" data-i18n="hero.teachers.link">Découvrir nos solutions</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="savoir-faire" id="savoir-faire" aria-labelledby="savoir-faire-heading">
+      <div class="savoir-faire-inner">
+        <header class="savoir-faire-header section-head">
+          <h2 class="savoir-faire-title section-head__title section-head__title--promo" id="savoir-faire-heading" data-i18n="savoir_faire.title">Savoir. Faire. Savoir-faire.</h2>
+          <div class="section-head__line" aria-hidden="true"></div>
+          <p class="savoir-faire-lead" data-i18n="savoir_faire.subtitle">Avec ProfExcellent, découvrez une nouvelle façon d'apprendre.</p>
+        </header>
+        <div class="savoir-faire-grid">
+          <article class="savoir-faire-column">
+            <div class="savoir-faire-circle" aria-hidden="true">
+              <img src="images/savoir-faire/apprendre-ou-que-vous-soyez.png" alt="" width="280" height="280" loading="lazy" decoding="async">
+            </div>
+            <h3 class="savoir-faire-item-title" data-i18n="savoir_faire.f1.title">Apprendre où que vous soyez</h3>
+            <p class="savoir-faire-desc" data-i18n="savoir_faire.f1.desc">Suivez votre formation en individuel, en groupe, etc.</p>
+          </article>
+          <article class="savoir-faire-column">
+            <div class="savoir-faire-circle" aria-hidden="true">
+              <img src="images/savoir-faire/un-enseignant-pour-vous-accompagner.png" alt="" width="280" height="280" loading="lazy" decoding="async">
+            </div>
+            <h3 class="savoir-faire-item-title" data-i18n="savoir_faire.f2.title">Un enseignant pour vous accompagner</h3>
+            <p class="savoir-faire-desc" data-i18n="savoir_faire.f2.desc">Bénéficiez des conseils d'un professionnel qui vous accompagne tout au long de votre parcours.</p>
+          </article>
+          <article class="savoir-faire-column">
+            <div class="savoir-faire-circle" aria-hidden="true">
+              <img src="images/savoir-faire/un-service-pedagogique-reactif.png" alt="" width="280" height="280" loading="lazy" decoding="async">
+            </div>
+            <h3 class="savoir-faire-item-title" data-i18n="savoir_faire.f3.title">Un service pédagogique réactif</h3>
+            <p class="savoir-faire-desc" data-i18n="savoir_faire.f3.desc">Disponible 24 h/24 et 7 j/7 pour répondre rapidement à vos demandes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="activities" id="activites" aria-labelledby="activities-heading">
+      <div class="activities-inner">
+        <header class="activities-header section-head">
+          <h2 class="activities-title section-head__title section-head__title--activities" id="activities-heading" data-i18n="activities.title">Découvrir nos activités</h2>
+          <div class="section-head__line" aria-hidden="true"></div>
+          <p class="activities-lead" data-i18n="activities.lead">Un éventail de parcours pour apprendre, pratiquer et progresser à votre rythme.</p>
+        </header>
+        <div class="activities-grid">
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/home-tutoring.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.home_tutoring">Cours à domicile</h3>
+            <p class="activity-card-desc" data-i18n="activities.home_tutoring_desc">Soutien scolaire personnalisé chez vous, avec un enseignant dédié.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/distance-tutoring.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.distance_tutoring">Cours à distance (individuel)</h3>
+            <p class="activity-card-desc" data-i18n="activities.distance_tutoring_desc">Visioconférence interactive et suivi sur mesure, où que vous soyez.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/group-tutoring.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.group_tutoring">Cours en groupe</h3>
+            <p class="activity-card-desc" data-i18n="activities.group_tutoring_desc">Petits groupes pour échanger, s’entraider et progresser ensemble.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/quran.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.quran">Coran</h3>
+            <p class="activity-card-desc" data-i18n="activities.quran_desc">Lecture, mémorisation et tajwid avec un accompagnement bienveillant.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/mental-math.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.mental_math">Calcul mental</h3>
+            <p class="activity-card-desc" data-i18n="activities.mental_math_desc">Rapidité, logique et confiance pour maîtriser les nombres au quotidien.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/language.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.language">Langues et communication</h3>
+            <p class="activity-card-desc" data-i18n="activities.language_desc">Expression orale et écrite pour communiquer avec aisance.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/programming.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.programming">Programmation</h3>
+            <p class="activity-card-desc" data-i18n="activities.programming_desc">Logique, algorithmes et projets concrets pour débuter ou approfondir.</p>
+          </article>
+          <article class="activity-card">
+            <div class="activity-icon-wrap" aria-hidden="true">
+              <img src="images/activities/robotics.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+            </div>
+            <h3 class="activity-card-title" data-i18n="activities.robotics">Robotique</h3>
+            <p class="activity-card-desc" data-i18n="activities.robotics_desc">Assemblage, capteurs et programmation de robots éducatifs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="matieres-home" id="matieres" aria-labelledby="matieres-heading">
+      <div class="matieres-home-inner">
+        <header class="section-head matieres-home-header">
+          <h2 class="matieres-home-title section-head__title section-head__title--promo" id="matieres-heading" data-i18n="matieres.section_title">Dans quelles matières votre étudiant progresse-t-il ?</h2>
+          <div class="section-head__line" aria-hidden="true"></div>
+        </header>
+      </div>
+    </section>
+
+    <section class="video-offers" id="offres-video" aria-labelledby="video-offers-section-heading">
+      <div class="video-offers-inner">
+        <header class="section-head">
+          <h2 class="video-offers-section-title section-head__title" id="video-offers-section-heading" data-i18n="video_offers.section_title">Votre partenaire pour la réussite scolaire et professionnelle</h2>
+          <div class="section-head__line" aria-hidden="true"></div>
+        </header>
+        <div class="video-offers-slider" id="videoOffersSlider">
+          <button class="video-slider-btn video-slider-prev" type="button" aria-label="Précédent">‹</button>
+          <div class="video-slider-viewport">
+            <div class="video-slider-track">
+              <article class="video-offer-row">
+                <div class="video-offer-media">
+                  <video class="video-offer-player" autoplay muted loop playsinline controls preload="auto" data-i18n-aria-label="video_offers.aria_tutoring">
+                    <source src="assets/video/cours_soutien.mov" type="video/quicktime">
+                  </video>
+                </div>
+                <div class="video-offer-text">
+                  <h2 class="video-offer-title"><a href="cours-soutien.html" data-i18n="video_offers.tutoring.title">Soutien scolaire</a></h2>
+                  <p class="video-offer-desc" data-i18n="video_offers.tutoring.desc">Nous proposons de nombreuses options de soutien et d'accompagnement pour accompagner les élèves de l'école primaire à l'université. Nos enseignants qualifiés accompagnent vos enfants dans l'apprentissage des matières principales (mathématiques, sciences, français, etc.) afin de les aider à améliorer leurs résultats scolaires.</p>
+                </div>
+              </article>
+              <article class="video-offer-row">
+                <div class="video-offer-media">
+                  <video class="video-offer-player" autoplay muted loop playsinline controls preload="auto" data-i18n-aria-label="video_offers.aria_languages">
+                    <source src="assets/video/cours_langue.mov" type="video/quicktime">
+                    Votre navigateur ne prend pas en charge cette vidéo.
+                  </video>
+                </div>
+                <div class="video-offer-text">
+                  <h2 class="video-offer-title"><a href="cours-langues.html" data-i18n="video_offers.languages.title">Cours de langues</a></h2>
+                  <p class="video-offer-desc" data-i18n="video_offers.languages.desc">Apprenez une nouvelle langue avec nous ! Que vous souhaitiez apprendre maintenant ou plus tard, nous proposons des cours d'anglais, de français, d'espagnol et d'autres langues. Nos programmes sont adaptés à tous les enfants.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <button class="video-slider-btn video-slider-next" type="button" aria-label="Suivant">›</button>
+          <div class="video-slider-dots" aria-label="Navigation du slider">
+            <button class="video-slider-dot is-active" type="button" data-video-dot="0" aria-label="Slide 1"></button>
+            <button class="video-slider-dot" type="button" data-video-dot="1" aria-label="Slide 2"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-col-title">Pour les etudiants</h3>
+          <ul class="footer-links">
+            <li><a href="cours-soutien.html">Cours de soutiens</a></li>
+            <li><a href="cours-langues.html">Cours des langues</a></li>
+            <li><a href="activites-developpement.html">Activitees et devloppement</a></li>
+            <li><a href="accessibilite-inclusion.html">Accessibilite et inclusion</a></li>
+            <li><a href="activites-developpement.html">Blog etudiants</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Pour les enseignants</h3>
+          <ul class="footer-links">
+            <li><a href="/teacher/register">Formation et accompagnement</a></li>
+            <li><a href="#offres-video">Developper les connaissances</a></li>
+            <li><a href="#offres-video">Booster les competences</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Aide</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html">Nous contacter</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="about.html">A propos de nous</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">Langue</h3>
+          <div class="footer-lang-picker">
+            <span class="footer-lang-icon" aria-hidden="true">🌐</span>
+            <select id="footerLangSelect" class="footer-lang-select" aria-label="Choisir la langue">
+              <option value="fr">Français</option>
+              <option value="en">English</option>
+              <option value="ar">العربية</option>
+            </select>
+          </div>
+
+          <h3 class="footer-col-title">Nous suivre</h3>
+          <div class="footer-social">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">facebook</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">instagram</a>
+            <a href="https://wa.me/212662787985" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (+212 662-787985)">whatsapp</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="footer-brand">
+        <a href="/"><img src="logo/logo_mode_desktop.png" alt="ProfExcellent" class="footer-logo"></a>
+        <ul class="footer-bottom-links">
+          <li><a href="legal.html">Mentions legales</a></li>
+          <li><a href="terms.html">Conditions generales d'utilisation</a></li>
+          <li><a href="privacy.html">Politique de protection des donnees personnelles</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+          <li><a href="accessibility.html">Declaration d'accessibilite</a></li>
+          <li><a href="security.html">Securite</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/section-head-reveal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

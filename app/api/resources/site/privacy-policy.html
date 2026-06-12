@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <style>
+    :root { --primary: #1e5a8a; --text: #1a1a2e; --muted: #5c6370; --bg: #f4f7fb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--text); background: var(--bg); line-height: 1.7; }
+    .wrap { max-width: 48rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { color: var(--primary); font-size: 1.75rem; margin-bottom: 0.25rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    h2 { font-size: 1.15rem; margin: 1.75rem 0 0.5rem; color: var(--primary); }
+    p, li { margin-bottom: 0.75rem; }
+    ul { padding-left: 1.25rem; }
+    a { color: #2d8bc9; }
+    .back { display: inline-block; margin-bottom: 1.5rem; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← Accueil ProfExcellent</a>
+    <h1>{{heading}}</h1>
+    <p class="updated">Dernière mise à jour : juin 2026</p>
+
+    <p>ProfExcellent (« nous ») exploite les applications et services accessibles via profexcellent.net, admin.profexcellent.net, teacher.profexcellent.net et api.profexcellent.net. Cette politique décrit comment nous collectons, utilisons et protégeons vos données personnelles.</p>
+
+    <h2>1. Données collectées</h2>
+    <ul>
+      <li>Identité : nom, prénom, adresse e-mail, rôle (admin, enseignant, élève, parent).</li>
+      <li>Données pédagogiques : inscriptions, présences, notes, devoirs, messages.</li>
+      <li>Données techniques : identifiant d'appareil (FCM), logs de connexion, type d'appareil.</li>
+      <li>Données de paiement : gérées par votre centre ou prestataires tiers ; nous ne stockons pas les numéros de carte bancaire complets.</li>
+    </ul>
+
+    <h2>2. Finalités</h2>
+    <p>Les données sont utilisées pour fournir le service éducatif, authentifier les utilisateurs, envoyer des notifications liées aux cours, assurer la sécurité et respecter nos obligations légales.</p>
+
+    <h2>3. Partage des données</h2>
+    <p>Nous ne vendons pas vos données. Elles peuvent être partagées avec votre établissement (centre de formation), nos hébergeurs (ex. Hostinger) et Firebase/Google pour les notifications push, dans la stricte mesure nécessaire au service.</p>
+
+    <h2>4. Conservation</h2>
+    <p>Les données sont conservées tant que votre compte est actif ou selon les obligations légales de votre centre. Vous pouvez demander la suppression (voir <a href="/delete-account">suppression de compte</a>).</p>
+
+    <h2>5. Vos droits</h2>
+    <p>Conformément à la loi marocaine et au RGPD le cas échéant, vous pouvez demander l'accès, la rectification ou la suppression de vos données en contactant <a href="mailto:profexcellent.contact@gmail.com">profexcellent.contact@gmail.com</a>.</p>
+
+    <h2>6. Sécurité</h2>
+    <p>Nous utilisons HTTPS, authentification par jetons (JWT) et accès restreint par rôle. Aucune méthode n'est toutefois infaillible à 100 %.</p>
+
+    <h2>7. Contact</h2>
+    <p>ProfExcellent — <a href="mailto:profexcellent.contact@gmail.com">profexcellent.contact@gmail.com</a></p>
+  </div>
+</body>
+</html>

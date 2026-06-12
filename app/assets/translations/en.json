@@ -1,0 +1,3456 @@
+{
+  "app": {
+    "name": "ProfExcellent",
+    "loading": "Loading...",
+    "error": {
+      "generic": "Something went wrong",
+      "network": "Network error",
+      "server": "Server error",
+      "permission_denied": "You don't have permission to view this",
+      "permission_denied_hint": "Contact your school administrator if you need access.",
+      "server_support": "We couldn't complete this request",
+      "server_support_detail": "Please try again later or contact support if the problem continues."
+    },
+    "offline_cache_banner": "Showing saved data — connect to refresh",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "camera": "Camera",
+    "gallery": "Gallery",
+    "empty": {
+      "title": "No data",
+      "subtitle": "There is nothing to show yet"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Log out",
+    "email": "Email",
+    "password": "Password",
+    "forgot_password": "Forgot password",
+    "login_title": "Welcome",
+    "login_subtitle": "Sign in to your workspace",
+    "login_split_subtitle": "Please enter your credentials",
+    "hero_headline": "Your school, always within reach",
+    "hero_body": "Sign in to access your workspace and run your centre with ease.",
+    "hero_feature_1": "Learner and teacher management",
+    "hero_feature_2": "Centralised timetables and attendance",
+    "hero_feature_3": "Real-time notifications",
+    "hero_feature_4": "Works on mobile and desktop",
+    "remember_me": "Remember me",
+    "copyright": "Copyright © {year} — {app}",
+    "email_placeholder": "you@example.com",
+    "sign_in": "Sign in",
+    "or_continue": "or continue with",
+    "tagline": "All-in-one education platform",
+    "send_code": "Send code",
+    "otp_label": "6-digit code",
+    "new_password": "New password",
+    "confirm_password": "Confirm password",
+    "reset_success": "Password updated",
+    "reset_success_subtitle": "You can now sign in with your new password.",
+    "recovery_title": "Reset password",
+    "recovery_subtitle": "Enter your email to receive a verification code",
+    "recovery_step_otp": "Enter the code we sent to your email",
+    "recovery_step_password": "Choose a strong new password",
+    "code_sent_hint": "If an account exists, you will receive a code shortly.",
+    "email_required": "Email is required",
+    "invalid_email": "Enter a valid email address",
+    "otp_required": "Code is required",
+    "otp_invalid_length": "Enter the full 6-digit code",
+    "password_min": "Use at least 8 characters",
+    "password_mismatch": "Passwords do not match",
+    "back_to_login": "Back to sign in",
+    "resend_code": "Resend code",
+    "session_expired": "Session expired — please sign in again"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "students": "Students",
+    "teachers": "Teachers",
+    "attendance": "Attendance",
+    "exams": "Exams",
+    "fees": "Fees",
+    "library": "Library",
+    "chat": "Chat",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "schools": "Schools",
+    "subscriptions": "Subscriptions",
+    "analytics": "Analytics",
+    "courses": "Courses",
+    "schedule": "Schedule",
+    "grades": "Grades",
+    "more": "More",
+    "my_students": "My students",
+    "academic": "Academic",
+    "timetable": "Timetable"
+  },
+  "roles": {
+    "super_admin": "Super admin",
+    "school_admin": "School admin",
+    "teacher": "Teacher",
+    "student": "Student",
+    "parent": "Parent",
+    "staff": "Staff"
+  },
+  "dashboard": {
+    "shell_title": "{role} workspace",
+    "welcome": "Welcome to the {role} workspace",
+    "open_prof": "ProfExcellent school workspace"
+  },
+  "students": {
+    "title": "Students",
+    "add_manual": "Add manually",
+    "import_file": "Import file",
+    "my_students": "My students",
+    "add_new": "New student",
+    "search_placeholder": "Search students...",
+    "filter": {
+      "all": "All",
+      "active": "Active",
+      "inactive": "Inactive",
+      "by_class": "By class"
+    },
+    "status": {
+      "graduated": "Graduated"
+    },
+    "document": {
+      "birth_cert": "Birth certificate",
+      "id": "ID document",
+      "photo": "Photo",
+      "other": "Other"
+    },
+    "empty": {
+      "title": "No students",
+      "subtitle": "Add or import students"
+    },
+    "import": {
+      "title": "Import students",
+      "preview": "Preview",
+      "success": "{count} students imported",
+      "errors": "{count} rows failed",
+      "csv_only": "Please choose a CSV file for preview."
+    },
+    "detail": {
+      "tabs": {
+        "info": "Info",
+        "parent": "Parents",
+        "documents": "Documents",
+        "history": "History"
+      },
+      "download_id_card": "Download student card",
+      "enrollment": "Enrollment",
+      "updated": "Last updated"
+    },
+    "form": {
+      "section": {
+        "photo": "Photo",
+        "personal": "Personal information",
+        "parent": "Parents",
+        "class": "Class",
+        "documents": "Documents"
+      },
+      "first_name": "First name",
+      "last_name": "Last name",
+      "gender": "Gender",
+      "gender_male": "Male",
+      "gender_female": "Female",
+      "dob": "Date of birth",
+      "address": "Address",
+      "medical_notes": "Medical notes",
+      "father_name": "Father name",
+      "mother_name": "Mother name",
+      "phone_primary": "Primary phone",
+      "phone_secondary": "Secondary phone",
+      "parent_email": "Parent email",
+      "occupation": "Occupation",
+      "class_label": "Class",
+      "academic_year": "Academic year",
+      "save": "Save student"
+    },
+    "delete": {
+      "confirm": {
+        "title": "Delete student?",
+        "message": "This may be reversible on the server."
+      },
+      "success": "Student removed"
+    },
+    "create": {
+      "success": "Student created"
+    },
+    "update": {
+      "success": "Student updated"
+    }
+  },
+  "classes": {
+    "title": "Classes",
+    "add": "New class",
+    "empty": "No classes"
+  },
+  "timetable": {
+    "title": "Timetable",
+    "week_view": "Week",
+    "day_view": "Day",
+    "no_class": "No class",
+    "add_slot": "Add slot",
+    "edit_slot": "Edit slot",
+    "delete_slot": "Delete slot",
+    "export_pdf": "Export PDF",
+    "conflict": {
+      "title": "Timetable conflict",
+      "teacher_busy": "Teacher is already busy",
+      "room_busy": "Room is already booked",
+      "class_busy": "Class already has a lesson"
+    },
+    "slot": {
+      "day": "Day",
+      "start_time": "Start time",
+      "end_time": "End time",
+      "subject": "Subject",
+      "teacher": "Teacher",
+      "room": "Room"
+    },
+    "substitution": {
+      "title": "Substitutions",
+      "assign": "Substitute",
+      "reason": "Reason",
+      "notify_sent": "Substitute notified (FCM)"
+    }
+  },
+  "subjects": {
+    "title": "Subjects",
+    "name": "Name",
+    "code": "Code",
+    "description": "Description",
+    "add": "Add subject",
+    "color": "Color",
+    "empty": "No subjects"
+  },
+  "rooms": {
+    "title": "Rooms",
+    "add": "Add room",
+    "capacity": "Capacity",
+    "type_label": "Type",
+    "floor": "Floor",
+    "building": "Building",
+    "empty": "No rooms",
+    "type": {
+      "classroom": "Classroom",
+      "lab": "Lab",
+      "gym": "Gym",
+      "library": "Library"
+    }
+  },
+  "days": {
+    "monday": "Mon",
+    "tuesday": "Tue",
+    "wednesday": "Wed",
+    "thursday": "Thu",
+    "friday": "Fri",
+    "saturday": "Sat"
+  },
+  "attendance": {
+    "title": "Attendance",
+    "mark": "Take attendance",
+    "mark_all_present": "Mark all present",
+    "submit": "Submit attendance",
+    "session": {
+      "open": "Open session",
+      "already_marked": "Already marked"
+    },
+    "status": {
+      "present": "Present",
+      "absent": "Absent",
+      "late": "Late",
+      "excused": "Excused"
+    },
+    "arrival_time": "Arrival time",
+    "excuse_reason": "Reason",
+    "summary": {
+      "present_count": "Present: {count}",
+      "absent_count": "Absent: {count}",
+      "late_count": "Late: {count}"
+    },
+    "confirm": {
+      "title": "Submit attendance?",
+      "message": "Parents of absent students will be notified."
+    },
+    "success": {
+      "marked": "Attendance saved",
+      "parents_notified": "{count} parents notified"
+    },
+    "calendar": {
+      "title": "Attendance calendar"
+    },
+    "statistics": {
+      "rate": "Attendance rate",
+      "total_absent": "Total absences",
+      "total_late": "Total lates",
+      "trend": "Trend"
+    },
+    "at_risk": {
+      "title": "At-risk students",
+      "below_threshold": "Below threshold"
+    },
+    "report": {
+      "title": "Attendance report",
+      "export_pdf": "Export PDF",
+      "export_excel": "Export Excel",
+      "class_comparison": "Class comparison",
+      "most_absent": "Most absent"
+    },
+    "threshold": {
+      "alert": "Warning: low attendance"
+    },
+    "notification_sent": "Parents have been notified",
+    "history": {
+      "title": "History"
+    },
+    "select_class": "Select a class",
+    "no_session": "No session for this date",
+    "classes_pending": "Classes not marked today",
+    "today_rate": "Today’s attendance rate",
+    "export_opened": "Export opened",
+    "excel_unavailable": "Excel export is not available"
+  },
+  "exams": {
+    "title": "Exams",
+    "schedule": "Schedule",
+    "upcoming": "Upcoming",
+    "completed": "Completed",
+    "pending_grades": "Grades to enter",
+    "type": {
+      "exam": "Exam",
+      "quiz": "Quiz",
+      "homework": "Homework",
+      "oral": "Oral",
+      "project": "Project"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "ongoing": "Ongoing",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "form": {
+      "subject": "Subject",
+      "type": "Type",
+      "class": "Class",
+      "date": "Date",
+      "time": "Time",
+      "room": "Room",
+      "duration": "Duration (min)",
+      "max_score": "Max score",
+      "weight": "Weight %",
+      "period": "Period"
+    },
+    "marks": {
+      "title": "Grade entry",
+      "enter": "Enter grades",
+      "save_draft": "Save draft",
+      "publish": {
+        "label": "Publish",
+        "confirm": "Publish results?",
+        "notify_count": "{count} students and parents will be notified"
+      },
+      "absent": "Absent",
+      "comment": "Comment",
+      "progress": "{done} / {total} graded"
+    },
+    "list": {
+      "empty": "No exams",
+      "enter_marks": "Enter grades",
+      "student_count": "{count} students"
+    },
+    "draft_saved": "Draft saved locally"
+  },
+  "gradebook": {
+    "title": "Gradebook",
+    "average": "Average",
+    "rank": "Rank",
+    "trend": {
+      "up": "Improving",
+      "down": "Declining",
+      "stable": "Stable"
+    },
+    "subject": {
+      "detail": "Subject detail"
+    },
+    "class": {
+      "title": "Class gradebook",
+      "pass_rate": "Pass rate",
+      "highest": "Highest score",
+      "lowest": "Lowest score"
+    },
+    "export_pdf": "Export PDF",
+    "export_excel": "Export Excel",
+    "labels": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "average": "Average",
+      "fail": "Fail"
+    },
+    "empty": "No grade data",
+    "upcoming_exams": "Upcoming exams",
+    "overall": "Overall average"
+  },
+  "periods": {
+    "title": "Periods",
+    "semester": "Semester",
+    "trimester": "Trimester",
+    "add": "Add period"
+  },
+  "dashboard_cards": {
+    "student_timetable": "My timetable",
+    "parent_timetable": "Timetable",
+    "teacher_today_call": "Today’s roll call",
+    "admin_attendance": "Today’s attendance",
+    "student_attendance_month": "This month’s attendance",
+    "parent_calendar": "View calendar",
+    "parent_today_status": "Today",
+    "admin_pass_rates": "Class pass rates",
+    "student_grades": "My grades",
+    "parent_grades": "Child’s grades",
+    "next_exam": "Next exam",
+    "pending_marks": "Grades to enter"
+  },
+  "teachers": {
+    "title": "Teachers",
+    "add": "Add teacher",
+    "edit": "Edit teacher",
+    "delete": {
+      "confirm": {
+        "title": "Delete teacher?",
+        "message": "The teacher will be set as inactive."
+      },
+      "success": "Teacher removed"
+    },
+    "search": "Search teachers...",
+    "filter": {
+      "all": "All",
+      "active": "Active",
+      "on_leave": "On leave",
+      "inactive": "Inactive"
+    },
+    "employee_id": "Employee ID",
+    "specialization": "Specialization",
+    "experience": "Experience (years)",
+    "contract_type": "Contract type",
+    "contract": {
+      "permanent": "Permanent",
+      "contract": "Contract",
+      "part_time": "Part-time"
+    },
+    "join_date": "Join date",
+    "bio": "Bio",
+    "empty": {
+      "title": "No teachers",
+      "subtitle": "Add your first teacher"
+    },
+    "tabs": {
+      "profile": "Profile",
+      "classes": "Classes",
+      "stats": "Stats",
+      "documents": "Documents"
+    },
+    "assignments": {
+      "title": "Manage assignments",
+      "manage": "Manage assignments",
+      "subject": "Subject",
+      "classes": "Classes",
+      "save": "Save assignments",
+      "empty": "No assignments for this year"
+    },
+    "performance": {
+      "rating": "ratings",
+      "students_count": "Students taught",
+      "classes_count": "Classes",
+      "exam_completion": "Exam completion",
+      "attendance_rate": "Attendance rate"
+    },
+    "documents": {
+      "cv": "CV",
+      "diploma": "Diploma",
+      "contract": "Contract",
+      "id": "ID document",
+      "other": "Other",
+      "upload": "Upload document",
+      "empty": "No documents uploaded"
+    },
+    "portal": {
+      "title": "My portal",
+      "my_classes": "My classes",
+      "my_students": "My students",
+      "my_schedule": "My schedule",
+      "my_performance": "My performance"
+    },
+    "form": {
+      "account_section": "User account",
+      "professional_section": "Professional profile",
+      "subjects_section": "Subjects taught",
+      "password_auto_generated": "A password will be auto-generated and sent by email."
+    },
+    "create": {
+      "success": "Teacher created"
+    },
+    "update": {
+      "success": "Teacher updated"
+    }
+  },
+  "hr": {
+    "title": "HR",
+    "staff": {
+      "title": "Staff",
+      "add": "Add staff member",
+      "edit": "Edit staff",
+      "delete": {
+        "confirm": {
+          "title": "Delete staff member?",
+          "message": "The staff member will be set as inactive."
+        },
+        "success": "Staff member removed"
+      },
+      "search": "Search staff...",
+      "employee_id": "Employee ID",
+      "job_title": "Job title",
+      "department": {
+        "administration": "Administration",
+        "accounting": "Accounting",
+        "maintenance": "Maintenance",
+        "security": "Security",
+        "canteen": "Canteen",
+        "other": "Other"
+      },
+      "empty": {
+        "title": "No staff members",
+        "subtitle": "Add your first staff member"
+      },
+      "create": {
+        "success": "Staff member created"
+      },
+      "update": {
+        "success": "Staff member updated"
+      }
+    },
+    "attendance": {
+      "title": "Attendance",
+      "date": "Date",
+      "mark_all_present": "Mark all present",
+      "already_marked": "Attendance already recorded for this date",
+      "saved": "Attendance saved",
+      "employee_type": {
+        "all": "All",
+        "staff": "Staff",
+        "teachers": "Teachers"
+      }
+    },
+    "leave": {
+      "title": "Leaves",
+      "request": "Request leave",
+      "history": "Leave history",
+      "submitted": "Leave request submitted",
+      "approved": "Request approved",
+      "rejected": "Request rejected",
+      "select_type": "Please select a leave type",
+      "select_dates": "Please select start and end dates",
+      "days_calculated": "Total days",
+      "empty": {
+        "subtitle": "No leave requests"
+      },
+      "type": {
+        "annual": "Annual leave",
+        "sick": "Sick leave",
+        "maternity": "Maternity leave",
+        "paternity": "Paternity leave",
+        "emergency": "Emergency leave",
+        "unpaid": "Unpaid leave"
+      },
+      "balance": {
+        "entitled": "Entitled",
+        "used": "Used",
+        "remaining": "Remaining"
+      },
+      "status": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "cancelled": "Cancelled"
+      },
+      "review": {
+        "approve": "Approve",
+        "reject": "Reject",
+        "note": "Review note"
+      }
+    },
+    "payroll": {
+      "title": "Payroll",
+      "run": "Run payroll",
+      "run_preview": "Generate payroll for",
+      "run_confirm": "Confirm",
+      "run_success": "Payroll generated",
+      "history": "Payroll history",
+      "approve": "Approve",
+      "approve_success": "Payroll approved",
+      "send_all": "Send payslips",
+      "send_all_confirm": "payslips will be emailed",
+      "sent_success": "Payslips sent successfully",
+      "status": {
+        "draft": "Draft",
+        "approved": "Approved",
+        "paid": "Paid"
+      },
+      "total_gross": "Gross",
+      "total_deductions": "Deductions",
+      "total_net": "Net",
+      "empty": {
+        "title": "No payroll runs",
+        "subtitle": "Run payroll to generate payslips"
+      }
+    },
+    "payslip": {
+      "title": "Payslips",
+      "download": "Downloading payslip…",
+      "share": "Sharing payslip…",
+      "earnings": "Earnings",
+      "deductions": "Deductions",
+      "net_salary": "Net Salary",
+      "working_days": "Working days",
+      "present_days": "Present days",
+      "absent_days": "Absent days",
+      "empty": "No payslips available"
+    },
+    "salary": {
+      "structure": "Salary structure",
+      "structure_created": "Salary structure created",
+      "base": "Base salary",
+      "components": "Components",
+      "add_component": "Add component",
+      "no_components": "No components defined",
+      "empty": {
+        "title": "No salary structures",
+        "subtitle": "Create a salary structure"
+      },
+      "component": {
+        "fixed": "Fixed amount",
+        "percentage": "Percentage of base",
+        "earning": "Earning",
+        "deduction": "Deduction"
+      }
+    }
+  },
+  "admissions": {
+    "title": "Applications",
+    "dashboard": "Admissions Dashboard",
+    "search": "Search by name or number…",
+    "open": "Enrollment open",
+    "closed": "Enrollment closed",
+    "empty": {
+      "title": "No applications",
+      "subtitle": "No applications yet"
+    },
+    "applicant": "Student information",
+    "previous_school": "Previous school",
+    "medical": "Health & special needs",
+    "medical_notes": "Medical notes",
+    "special_needs": "Special needs",
+    "occupation": "Occupation",
+    "referral_source": "How did you hear about us?",
+    "app_number": "Application number",
+    "applied_for": "Applying for class",
+    "days_ago": "d",
+    "status_updated": "Status updated",
+    "docs": {
+      "checklist": "Required documents",
+      "empty": "No documents uploaded",
+      "upload": "Upload"
+    },
+    "doc_type": {
+      "birth_cert": "Birth certificate",
+      "report_card": "Report card",
+      "photo": "ID photo",
+      "id": "ID document",
+      "medical": "Medical certificate",
+      "other": "Other"
+    },
+    "stats": {
+      "total": "Total",
+      "under_review": "Under review",
+      "interviews": "Interviews",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "enrolled": "Enrolled"
+    },
+    "status": {
+      "submitted": "Submitted",
+      "under_review": "Under review",
+      "interview_scheduled": "Interview scheduled",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "enrolled": "Enrolled",
+      "waitlisted": "Waitlisted"
+    },
+    "tabs": {
+      "dossier": "Application",
+      "documents": "Documents",
+      "interview": "Interview",
+      "decision": "Decision"
+    },
+    "interview": {
+      "schedule": "Schedule interview",
+      "scheduled": "Interview scheduled",
+      "history": "Interview history",
+      "location": "Location",
+      "notes": "Notes",
+      "record_result": "Record result",
+      "result_recorded": "Result recorded",
+      "result": {
+        "pending": "Pending",
+        "passed": "Passed",
+        "failed": "Failed"
+      }
+    },
+    "decision": {
+      "title": "Decision",
+      "accept": "Accept",
+      "reject": "Reject",
+      "waitlist": "Waitlist",
+      "reason": "Reason",
+      "assign_class": "Assign class",
+      "saved": "Decision saved",
+      "preview_accept": "A congratulation email will be sent to parents.",
+      "preview_reject": "A rejection email will be sent to parents.",
+      "preview_waitlist": "Student will be added to the waiting list.",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "waitlisted": "Waitlisted"
+    },
+    "enroll": {
+      "button": "Enroll student",
+      "confirm": "Confirm enrollment? A student account will be created.",
+      "success": "Student enrolled successfully"
+    },
+    "letter": {
+      "download": "Download letter"
+    },
+    "public": {
+      "title": "Online Enrollment",
+      "step1": "Student",
+      "step2": "Parents",
+      "step3": "Documents",
+      "step4": "Confirm",
+      "success": {
+        "title": "Application submitted!",
+        "app_number": "Your application number:",
+        "message": "We will contact you within 48 hours to confirm your application."
+      },
+      "referral": {
+        "online": "Online",
+        "walk_in": "Walk-in",
+        "referral": "Referral",
+        "social": "Social media"
+      }
+    }
+  },
+  "chat": {
+    "title": "Messages",
+    "new_chat": "New conversation",
+    "search_placeholder": "Search…",
+    "empty": {
+      "title": "No messages",
+      "subtitle": "Start a conversation"
+    },
+    "message": {
+      "deleted": "Message deleted",
+      "copy": "Copy",
+      "delete": "Delete"
+    },
+    "type": {
+      "text": "Text",
+      "image": "Image",
+      "file": "File"
+    },
+    "input": {
+      "placeholder": "Write a message…",
+      "send": "Send",
+      "attach": "Attach"
+    },
+    "group": {
+      "create": "Create class chat",
+      "class_chat": "Class chat"
+    },
+    "online": "Online",
+    "offline": "Offline",
+    "unread": "Unread",
+    "read": "Read",
+    "new_group": "New group",
+    "now": "Now",
+    "min_ago": "min ago",
+    "h_ago": "h ago",
+    "d_ago": "d ago"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "mark_all_read": "Mark all read",
+    "empty": {
+      "title": "No notifications",
+      "subtitle": "You're all caught up!"
+    },
+    "group": {
+      "today": "Today",
+      "this_week": "This week",
+      "older": "Older"
+    },
+    "types": {
+      "attendance_absent": "Absence",
+      "exam_result": "Exam result",
+      "fee_due": "Fee due",
+      "fee_overdue": "Fee overdue",
+      "new_message": "New message",
+      "announcement": "Announcement",
+      "leave_approved": "Leave approved",
+      "leave_rejected": "Leave rejected",
+      "admission_update": "Admission update",
+      "report_card": "Report card"
+    }
+  },
+  "announcements": {
+    "title": "Announcements",
+    "create": "Create announcement",
+    "body": "Content",
+    "image_url": "Image URL (optional)",
+    "target": {
+      "all": "Whole school",
+      "role": "By role",
+      "class": "By class"
+    },
+    "target_role_value": "Target role",
+    "target_class_value": "Target class",
+    "priority": {
+      "title": "Priority",
+      "normal": "Normal",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "publish": {
+      "confirm": "Publish and send to recipients?",
+      "recipients": "recipients"
+    },
+    "draft": "Save draft",
+    "archive": "Archive",
+    "expires_at": "Expires on",
+    "empty": {
+      "title": "No announcements",
+      "subtitle": "No published announcements"
+    }
+  },
+  "notification_prefs": {
+    "title": "Notification preferences",
+    "channel": {
+      "fcm": "Push",
+      "sms": "SMS",
+      "email": "Email"
+    },
+    "events": {
+      "attendance_absent": "Absences",
+      "exam_result": "Results",
+      "fee_due": "Fees",
+      "new_message": "Messages",
+      "announcement": "Announcements",
+      "leave_approved": "Leave",
+      "admission_update": "Admissions",
+      "report_card": "Report cards"
+    },
+    "save": "Save"
+  },
+  "library": {
+    "title": "Library",
+    "catalog": "Catalog",
+    "empty": {
+      "title": "No books",
+      "subtitle": "Add books to the catalog"
+    },
+    "stats": {
+      "total": "Books",
+      "available": "Available",
+      "issued": "Borrowed",
+      "overdue": "Overdue"
+    },
+    "book": {
+      "title": "Title",
+      "author": "Author",
+      "publisher": "Publisher",
+      "isbn": "ISBN",
+      "edition": "Edition",
+      "year": "Year",
+      "language": "Language",
+      "shelf": "Shelf",
+      "copies_total": "Total copies",
+      "copies_available": "available",
+      "description": "Description",
+      "digital": "Digital",
+      "digital_url": "Digital URL",
+      "cover_url": "Cover URL",
+      "read_online": "Read online",
+      "add": "Add book",
+      "edit": "Edit book",
+      "search": "Search books…",
+      "delete_confirm": "Confirm deletion of this book?",
+      "deleted": "Book deleted",
+      "status": {
+        "discontinued": "Discontinued"
+      },
+      "availability": {
+        "available": "Available",
+        "all_issued": "All issued",
+        "digital": "Digital"
+      }
+    },
+    "section": {
+      "identification": "Identification",
+      "classification": "Classification",
+      "cover": "Cover",
+      "description": "Description"
+    },
+    "issue": {
+      "title": "Issue book",
+      "book_search": "Search for a book",
+      "scan_qr": "Scan QR",
+      "borrower": "Borrower",
+      "borrower_type": {
+        "student": "Student",
+        "staff": "Staff"
+      },
+      "due_date": "Due date",
+      "success": "Book issued successfully",
+      "limit_reached": "Borrowing limit reached",
+      "not_available": "Book not available"
+    },
+    "return": {
+      "title": "Return book",
+      "search_borrower": "Search borrower…",
+      "condition": {
+        "good": "Good",
+        "damaged": "Damaged",
+        "lost": "Lost"
+      },
+      "fine": "Fine",
+      "fine_paid": "Fine paid",
+      "success": "Return recorded"
+    },
+    "overdue": {
+      "title": "Overdue books",
+      "days": "d overdue",
+      "fine_accrued": "Fine accrued",
+      "send_reminder": "Remind",
+      "send_all_reminders": "Send all reminders",
+      "reminder_sent": "Reminder sent",
+      "all_reminders_sent": "All reminders sent",
+      "empty": "No overdue items",
+      "empty_subtitle": "All books returned on time"
+    },
+    "history": {
+      "title": "History",
+      "current": "Current loans",
+      "empty": "No loans",
+      "empty_subtitle": "No loans for this user"
+    },
+    "categories": {
+      "title": "Categories",
+      "add": "Add category"
+    },
+    "settings": {
+      "title": "Library settings",
+      "max_student": "Max books / student",
+      "max_staff": "Max books / staff",
+      "loan_days": "Loan duration (days)",
+      "fine_per_day": "Fine per day",
+      "reminder_days": "Reminder before due (days)"
+    }
+  },
+  "academic_years": {
+    "title": "Academic Years",
+    "add": "Add academic year",
+    "edit": "Edit academic year",
+    "current": "Current",
+    "name": "Year name (e.g. 2025-2026)",
+    "start": "Start date",
+    "end": "End date",
+    "set_current": "Set as current",
+    "set_current_success": "Academic year updated",
+    "empty": "No academic years",
+    "enrollment_open": "Enrollment open",
+    "enrollment_updated": "Enrollment status updated",
+    "capacity": "Max capacity"
+  },
+  "inventory": {
+    "title": "Inventory",
+    "tabs": {
+      "assets": "Assets",
+      "stock": "Stock",
+      "maintenance": "Maintenance"
+    }
+  },
+  "assets": {
+    "title": "Assets",
+    "add": "Add asset",
+    "edit": "Edit asset",
+    "delete": "Delete",
+    "search": "Search assets...",
+    "code": "Asset code",
+    "brand": "Brand",
+    "model": "Model",
+    "serial": "Serial number",
+    "purchase_date": "Purchase date",
+    "purchase_price": "Purchase price",
+    "current_value": "Current value",
+    "supplier": "Supplier",
+    "location": "Location",
+    "location_room": "Room",
+    "location_building": "Building",
+    "assigned_to": "Assigned to",
+    "unassigned": "Unassigned",
+    "warranty": "Warranty",
+    "warranty_expired": "EXPIRED",
+    "warranty_days_remaining": "days remaining",
+    "assign": {
+      "title": "Assign",
+      "to_user": "To a user",
+      "to_room": "To a room",
+      "confirm": "Confirm assignment"
+    },
+    "condition": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair",
+      "needs_repair": "Needs repair",
+      "damaged": "Damaged",
+      "disposed": "Disposed"
+    },
+    "status": {
+      "available": "Available",
+      "in_use": "In use",
+      "under_maintenance": "Under maintenance",
+      "disposed": "Disposed"
+    },
+    "qr": {
+      "show": "Show QR code",
+      "scan": "Scan QR code"
+    },
+    "maintenance_history": "Maintenance history",
+    "empty": {
+      "title": "No assets",
+      "subtitle": "Add assets to the inventory"
+    }
+  },
+  "stock": {
+    "title": "Stock",
+    "add": "Add item",
+    "edit": "Edit item",
+    "search": "Search items...",
+    "item_code": "Item code",
+    "unit": {
+      "piece": "Piece",
+      "box": "Box",
+      "ream": "Ream",
+      "litre": "Litre",
+      "kg": "Kg",
+      "other": "Other"
+    },
+    "quantity_current": "Current quantity",
+    "quantity_minimum": "Minimum quantity",
+    "quantity_reorder": "Reorder quantity",
+    "unit_price": "Unit price",
+    "shelf": "Shelf location",
+    "low_stock_alert": "Low stock",
+    "low_stock_count": "Low stock items",
+    "value_total": "Total stock value",
+    "transaction": {
+      "title": "Transactions",
+      "in": "In",
+      "out": "Out",
+      "adjustment": "Adjustment",
+      "return": "Return",
+      "quantity_after": "Quantity after transaction",
+      "warning_below_min": "Quantity will be below minimum",
+      "error_negative": "Quantity cannot be negative",
+      "reason": "Reason",
+      "reference": "Reference",
+      "success": "Transaction recorded"
+    },
+    "empty": {
+      "title": "No stock items",
+      "subtitle": "Add items to your stock"
+    }
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "new_request": "New request",
+    "asset": "Asset",
+    "issue": "Issue description",
+    "assigned_to": "Assigned to",
+    "estimated_cost": "Estimated cost",
+    "actual_cost": "Actual cost",
+    "resolve": {
+      "success": "Maintenance resolved"
+    },
+    "resolve_confirm": "Confirm resolution",
+    "resolution_notes": "Resolution notes",
+    "final_condition": "Final condition",
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "critical": "Critical"
+    },
+    "status": {
+      "pending": "Pending",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "empty": {
+      "title": "No requests",
+      "subtitle": "No pending maintenance requests"
+    },
+    "create": {
+      "success": "Maintenance request created"
+    }
+  },
+  "subscription": {
+    "title": "My Subscription",
+    "current_plan": "Current Plan",
+    "status": {
+      "active": "Active",
+      "trial": "Free Trial",
+      "expired": "Expired",
+      "suspended": "Suspended"
+    },
+    "expires_on": "Expires on",
+    "days_remaining": "days remaining",
+    "upgrade": "Upgrade",
+    "renew": "Renew",
+    "contact_support": "Contact Support",
+    "usage": {
+      "students": "Students",
+      "teachers": "Teachers",
+      "storage": "Storage"
+    },
+    "billing": {
+      "monthly": "Monthly",
+      "annual": "Annual",
+      "annual_discount": "2 months free"
+    },
+    "payment": {
+      "card": "Credit Card",
+      "paypal": "PayPal",
+      "bank": "Bank Transfer"
+    },
+    "confirm": "Confirm Subscription",
+    "success": {
+      "title": "Subscription Activated!",
+      "message": "Your subscription has been activated successfully."
+    },
+    "invoice": {
+      "title": "Invoices",
+      "download": "Download",
+      "status": {
+        "paid": "Paid",
+        "pending": "Pending",
+        "overdue": "Overdue",
+        "cancelled": "Cancelled"
+      }
+    },
+    "banner": {
+      "trial": "Free Trial",
+      "expiring": "Your subscription expires in",
+      "expired": "Subscription expired. Access restricted.",
+      "renew_cta": "Renew"
+    }
+  },
+  "plans": {
+    "title": "Plans",
+    "choose": "Choose",
+    "current": "Current",
+    "popular": "Popular",
+    "unlimited": "Unlimited",
+    "per_month": "/ month",
+    "per_year": "/ year",
+    "features": "Included Features",
+    "limits": {
+      "students": "Max Students",
+      "teachers": "Max Teachers",
+      "storage": "Storage"
+    },
+    "feature": {
+      "attendance": "Attendance",
+      "timetable": "Timetable",
+      "exams": "Exams",
+      "report_cards": "Report Cards",
+      "fees": "Fees",
+      "hr": "HR / Payroll",
+      "library": "Library",
+      "inventory": "Inventory",
+      "chat": "Messaging",
+      "ai": "AI Analytics",
+      "admissions": "Admissions",
+      "lms": "Online Courses"
+    }
+  },
+  "feature_gate": {
+    "locked": "Feature Locked",
+    "available_in": "Available in Pro plan and above",
+    "upgrade_now": "Upgrade Now"
+  },
+  "analytics": {
+    "title": "AI Analytics",
+    "empty": "No analytics data available",
+    "hero": {
+      "title": "AI-Powered School Insights",
+      "subtitle": "Track trends, generate reports, and ask the assistant."
+    },
+    "kpi": {
+      "students": "Students",
+      "teachers": "Teachers",
+      "attendance": "Attendance",
+      "exams": "Exam Average",
+      "fees": "Collection Rate",
+      "risks": "Active Risks"
+    },
+    "trend": {
+      "title": "Attendance Trend"
+    },
+    "risks": {
+      "title": "AI Risk Alerts",
+      "empty": "No risk signals detected",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "reports": {
+      "title": "Generated Reports",
+      "empty": "No reports generated yet"
+    },
+    "report": {
+      "detail": "Report Details",
+      "summary": "Executive Summary",
+      "recommendations": "Recommendations",
+      "status": {
+        "queued": "Queued",
+        "processing": "Processing",
+        "ready": "Ready",
+        "failed": "Failed"
+      }
+    },
+    "generate": {
+      "title": "Generate AI Report",
+      "cta": "Generate",
+      "focus_areas": "Focus Areas"
+    },
+    "period": {
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "yearly": "Yearly",
+      "custom": "Custom",
+      "start": "Start Date",
+      "end": "End Date"
+    },
+    "generation": {
+      "in_progress": "AI report generation in progress",
+      "subtitle": "Building trends, risk signals, and strategic recommendations.",
+      "started": "Generation started successfully",
+      "failed": "Failed to generate report"
+    },
+    "chat": {
+      "title": "AI Assistant",
+      "ai": "AI Assistant",
+      "empty": "Start by asking a question about your school data.",
+      "placeholder": "Ask the assistant...",
+      "generating": "Generating response",
+      "generating_subtitle": "Analyzing your data context and preparing recommendations."
+    }
+  },
+  "super_admin": {
+    "title": "Super Administrator",
+    "dashboard": "Dashboard",
+    "schools": {
+      "title": "Schools",
+      "suspend": "Suspend",
+      "activate": "Activate",
+      "delete": "Delete School",
+      "delete_confirm": "Are you sure you want to delete this school?",
+      "change_plan": "Change Plan",
+      "manual_sub": "Manual Subscription"
+    },
+    "revenue": {
+      "title": "Revenue",
+      "mrr": "MRR",
+      "arr": "ARR",
+      "churn": "Churn",
+      "growth": "Growth"
+    },
+    "plans": {
+      "title": "Plan Management",
+      "add": "New Plan",
+      "archive": "Archive Plan"
+    },
+    "subscriptions": {
+      "title": "Subscriptions",
+      "extend": "Extend",
+      "manual": "Manual Subscription",
+      "expiring_soon": "expiring in 7 days"
+    },
+    "usage": {
+      "students": "Students",
+      "teachers": "Teachers",
+      "storage": "Storage Used",
+      "active_users": "Active Users Today"
+    },
+    "nav": {
+      "section_dashboard": "DASHBOARD",
+      "section_subscriptions": "SUBSCRIPTIONS",
+      "plan_mgmt": "Plan management",
+      "subscriber_mgmt": "Subscriber management",
+      "section_platform": "PLATFORM",
+      "section_course": "COURSE",
+      "section_exam": "EXAMS",
+      "section_coupon": "COUPONS",
+      "section_banner": "BANNER",
+      "banner_mgmt": "Banner management",
+      "soon": "Coming soon",
+      "fullscreen": "Fullscreen",
+      "fullscreen_web_hint": "On the web, use F11 or your browser menu for fullscreen."
+    },
+    "settings": {
+      "sheet_title": "Quick settings",
+      "notif_subtitle": "Channels and event types",
+      "language": "Interface language"
+    },
+    "dashboard_ready": {
+      "refresh_page": "Refresh page",
+      "top_selling": "Top selling courses (latest 5)",
+      "view_all_courses": "View all courses",
+      "demo_course_actions": "Demo: these actions will connect to the LMS catalog.",
+      "col_id": "ID",
+      "col_course": "Course",
+      "col_category": "Category",
+      "col_views": "Views",
+      "col_price": "Price",
+      "col_instructor": "Instructor",
+      "col_action": "Action"
+    }
+  },
+  "fees_module": {
+    "title": "Fees",
+    "list": "Fee accounts",
+    "student_detail": "Student fees",
+    "student": "Student",
+    "class_label": "Class",
+    "balance": "Balance",
+    "total_due": "Total due",
+    "total_paid": "Total paid",
+    "status_label": "Status",
+    "actions": "Actions",
+    "view": "View",
+    "charges": "Charges",
+    "payment_history": "Payment history",
+    "record_payment": "Record payment",
+    "amount": "Amount",
+    "amount_required": "Amount is required",
+    "amount_invalid": "Enter a valid amount",
+    "method": "Method",
+    "reference": "Reference",
+    "notes": "Notes",
+    "invoice": "Invoice / receipt",
+    "receipt_no": "Receipt no.",
+    "date": "Date",
+    "payment_saved": "Payment recorded",
+    "search_hint": "Search students…",
+    "amount_over_max": "Amount cannot exceed the remaining balance",
+    "remaining_balance": "Remaining balance: {amount} {currency}",
+    "page_info": "Page {current} / {total}",
+    "page_prev": "Previous page",
+    "page_next": "Next page",
+    "preview_pdf": "Preview PDF",
+    "share_pdf": "Share PDF",
+    "empty": "No fee accounts yet",
+    "error_load": "Could not load fees",
+    "load_more": "Load more",
+    "status": {
+      "paid": "Paid",
+      "pending": "Pending",
+      "overdue": "Overdue",
+      "partial": "Partial"
+    },
+    "payment_methods": {
+      "cash": "Cash",
+      "card": "Card",
+      "transfer": "Bank transfer",
+      "bank_transfer": "Bank transfer",
+      "check": "Check"
+    }
+  },
+  "school_admin_more": {
+    "title": "More",
+    "section_school": "School",
+    "section_app": "Application",
+    "profile": "Profile",
+    "school_info": "School information",
+    "school_info_sub": "Name, address, and contacts",
+    "users": "User management",
+    "users_sub": "Teachers and staff",
+    "theme": "Light theme",
+    "theme_sub": "Toggle dark mode from the main app or here",
+    "language": "Language",
+    "subscription": "Subscription & billing"
+  },
+  "school_info": {
+    "field_name": "School name",
+    "field_logo": "Logo URL",
+    "field_address": "Address",
+    "field_phone": "Phone",
+    "field_email": "Email",
+    "field_website": "Website",
+    "edit": "Edit",
+    "exit_edit": "Cancel editing",
+    "save_success": "School information saved"
+  },
+  "student_courses": {
+    "title": "Your courses",
+    "subtitle": "Enrolled courses and materials are managed in the main learning app. Use the dashboard for shortcuts, or return to the LMS home from the main menu."
+  },
+  "admin_v2": {
+    "nav": {
+      "etudiants": "Students",
+      "enseignants": "Teachers",
+      "school_levels": "School level",
+      "subjects_referentiel": "Subjects",
+      "groupes": "Groups",
+      "paiements": "Payroll",
+      "emploi_du_temps": "Timetable",
+      "presences": "Attendance",
+      "depenses": "Expense management",
+      "abonnements": "Subscriptions",
+      "frais": "Fees",
+      "rapports": "Reports",
+      "formations": "Courses",
+      "packs": "Packs",
+      "notifications": "Notifications",
+      "centre": "My center",
+      "parametres_app": "App settings",
+      "etudiants_partis": "Departed students"
+    },
+    "etudiants": {
+      "search": "Search a student...",
+      "empty_title": "No students",
+      "empty_subtitle": "Add your first student",
+      "form_title": "Student form",
+      "nom_prenom": "Full name",
+      "nom_parent": "Parent full name",
+      "telephone": "Phone",
+      "date_inscription": "Registration date",
+      "niveau": "Level",
+      "niveau_section_primaire": "Primary education (الابتدائي)",
+      "niveau_section_college": "Lower secondary (الإعدادي)",
+      "niveau_section_secondaire": "Upper secondary (الثانوي)",
+      "niveau_section_tronc": "Common core (Tronc commun)",
+      "niveau_section_bac1": "1st year Baccalaureate",
+      "niveau_section_bac2": "2nd year Baccalaureate",
+      "niveau_section_superieur": "Higher education",
+      "groupe": "Group",
+      "pack": "Pack",
+      "tabs": {
+        "profil": "Profile",
+        "paiements": "Payments",
+        "presences": "Attendance",
+        "rapports": "Reports"
+      }
+    },
+    "enseignants": {
+      "empty_title": "No teachers",
+      "empty_subtitle": "Add your first teacher",
+      "form_title": "Teacher form",
+      "detail_title": "Teacher details",
+      "nom_prenom": "Full name",
+      "telephone": "Phone",
+      "specialite": "Speciality",
+      "salaire": "Salary",
+      "tabs": {
+        "profil": "Profile",
+        "planning": "Planning",
+        "etudiants": "Students"
+      }
+    },
+    "groupes": {
+      "empty_title": "No groups",
+      "empty_subtitle": "Create your first group",
+      "form_title": "Group form",
+      "nom": "Group name",
+      "niveau": "Level",
+      "matiere": "Subject",
+      "enseignant": "Teacher",
+      "type_cours": "Course type"
+    },
+    "paiements": {
+      "empty_title": "No payments",
+      "empty_subtitle": "No payment data available",
+      "form_title": "Record payment",
+      "montant_du": "Amount due",
+      "montant_paye": "Amount paid"
+    },
+    "seances": {
+      "empty_title": "No sessions",
+      "empty_subtitle": "Add a new session",
+      "form_title": "New session",
+      "emploi_title": "Timetable",
+      "groupe": "Group",
+      "enseignant": "Teacher",
+      "matiere": "Subject",
+      "date": "Date",
+      "heure_debut": "Start time",
+      "heure_fin": "End time",
+      "lieu_ou_lien": "Location or meeting link"
+    },
+    "presences": {
+      "mark_title": "Mark attendance",
+      "rapport_title": "Attendance report",
+      "empty_title": "No attendance records",
+      "empty_subtitle": "No data available",
+      "tous_presents": "Mark all present",
+      "present": "Present",
+      "absent": "Absent",
+      "retard": "Late",
+      "success": "Attendance saved",
+      "export_pdf": "Export PDF"
+    },
+    "depenses": {
+      "empty_title": "No expenses",
+      "empty_subtitle": "Add your first expense",
+      "form_title": "New expense",
+      "montant": "Amount",
+      "description": "Description",
+      "total_depenses": "Total expenses",
+      "total_revenus": "Total revenue",
+      "loyer": "Rent",
+      "salaires": "Salaries",
+      "materiel": "Equipment",
+      "electricite": "Electricity",
+      "internet": "Internet",
+      "autre": "Other"
+    },
+    "rapports": {
+      "title": "Student reports",
+      "commentaire": "Teacher comment",
+      "recommandations": "Recommendations",
+      "preview_pdf": "Preview PDF",
+      "generate_pdf": "Generate PDF",
+      "save_send": "Save and send",
+      "empty_title": "No reports",
+      "empty_subtitle": "Create the first report",
+      "sent": "Sent",
+      "not_sent": "Not sent"
+    },
+    "dashboard": {
+      "bonjour": "Hello",
+      "welcome_line": "Welcome {name}",
+      "current_date_label": "Current date",
+      "welcome_tagline_month": "Overview of your centre’s performance this month",
+      "metric_paid_month_count": "Paid this month",
+      "metric_teachers_total": "Teachers",
+      "metric_students_total": "Total students",
+      "metric_revenue_month": "Monthly revenue",
+      "metric_absences_month": "Absences this month",
+      "metric_unpaid_month": "Unpaid",
+      "metric_training_revenue": "Training revenue",
+      "metric_training_enrolled": "Training enrollments",
+      "metric_active_trainings": "Active trainings",
+      "insight_financial_title": "Financial summary",
+      "insight_collected": "Amount collected",
+      "insight_remaining": "Amount remaining",
+      "insight_expected": "Amount expected",
+      "insight_new_regs_title": "New registrations",
+      "insight_new_regs_empty": "No new registrations",
+      "insight_recent_pay_title": "Recent payments",
+      "insight_recent_pay_empty": "No payments this month",
+      "insight_recent_pay_summary": "{amount} collected this month",
+      "departed_card_title": "Students who left",
+      "departed_card_empty": "No departed students",
+      "view_all": "See all",
+      "empty_title": "Dashboard unavailable",
+      "empty_subtitle": "Please retry",
+      "metric_active_courses": "Active courses",
+      "metric_enrollments": "Course enrollments",
+      "metric_students": "Students",
+      "metric_students_active": "Active students",
+      "metric_collected_month": "Collected this month",
+      "metric_instructors": "Instructors",
+      "metric_transactions": "Transaction total",
+      "metric_reviews": "Submitted reviews",
+      "row_centre_title": "Centre indicators",
+      "row_lms_title": "LMS & online courses",
+      "metric_payments_month": "Payments (month)",
+      "metric_sessions_today": "Sessions today",
+      "metric_lms_revenue": "LMS revenue",
+      "metric_subscriptions_active": "Active subscriptions",
+      "stats_section_title": "Course & user statistics",
+      "school_stats_title": "School statistics",
+      "kpi_hint_paid_month": "paid their fees",
+      "kpi_hint_teachers": "teachers at the centre",
+      "kpi_hint_students": "enrolled students",
+      "kpi_hint_revenue_month": "total collected",
+      "kpi_hint_absences": "absences recorded",
+      "kpi_hint_unpaid": "payment overdue",
+      "kpi_hint_lms_revenue": "total paid (LMS)",
+      "kpi_hint_enrollments": "course enrollments",
+      "kpi_hint_active_courses": "active courses",
+      "range_daily": "Daily",
+      "range_monthly": "Monthly",
+      "range_yearly": "Yearly",
+      "chart_course_overview": "Activity overview",
+      "chart_revenue_monthly": "Monthly revenue",
+      "chart_levels": "Breakdown by level",
+      "chart_new_users": "Headcount overview",
+      "chart_empty": "No data for this period yet",
+      "donut_students": "Students",
+      "donut_teachers": "Teachers",
+      "donut_courses": "Courses",
+      "donut_enrollments": "Enrollments",
+      "top_selling_title": "Top courses (latest 5)",
+      "view_all_courses": "View all courses",
+      "col_id": "ID",
+      "col_course": "Course",
+      "col_category": "Category",
+      "col_views": "Enrolled",
+      "col_price": "Price",
+      "col_instructor": "Instructor",
+      "table_empty": "No course to display",
+      "sessions_table_empty": "No sessions scheduled for today",
+      "top_students_title": "Top 5 students",
+      "top_instructors_title": "Top 5 instructors",
+      "buy_courses": "Enrolled courses: {n}",
+      "total_courses_btn": "Courses: {n}",
+      "instructor_rating_placeholder": "0.0 (0)",
+      "top_list_empty": "No data",
+      "alert_payment_delay_title": "Late or pending payments",
+      "alert_payment_delay_sub": "{count} record(s) need your attention.",
+      "alert_presence_unmarked_title": "Unmarked attendance",
+      "alert_presence_unmarked_sub": "{count} session(s) today without attendance marked.",
+      "recent_courses_title": "Most recent courses (5)",
+      "sessions_today_title": "Today’s sessions",
+      "view_all_sessions": "View all →",
+      "col_groupe": "Group",
+      "col_matiere": "Subject",
+      "col_heure": "Time",
+      "col_status": "Status",
+      "seance_status_programmee": "Scheduled",
+      "seance_status_effectuee": "Completed",
+      "seance_status_annulee": "Cancelled"
+    },
+    "stats": {
+      "etudiants": "Active students",
+      "enseignants": "Teachers",
+      "paiements_mois": "Payments this month",
+      "seances_aujourdhui": "Sessions today",
+      "collecte": "Collected this month",
+      "presence": "Attendance rate"
+    },
+    "formations": {
+      "all": "All",
+      "title": "Courses",
+      "form_title": "New course",
+      "titre": "Title",
+      "description": "Description",
+      "type": "Type",
+      "prix": "Price",
+      "duree": "Duration (h)",
+      "statut": "Status",
+      "lien_live": "Live link",
+      "video_url": "Video URL",
+      "enseignant_id": "Teacher ID",
+      "matiere_id": "Subject ID",
+      "niveau_id": "Level ID",
+      "brouillon": "Draft",
+      "publie": "Published",
+      "archive": "Archived",
+      "empty_title": "No course",
+      "empty_subtitle": "Create your first course"
+    },
+    "packs": {
+      "title": "Packs",
+      "form_title": "New pack",
+      "detail_title": "Pack details",
+      "nom": "Name",
+      "niveau": "Level",
+      "categorie": "Category",
+      "prix": "Price",
+      "duree": "Duration (h)",
+      "description": "Description",
+      "formations": "Courses",
+      "etudiants": "Students",
+      "assign_etudiant_id": "Student ID",
+      "assign_button": "Assign to student",
+      "empty_title": "No pack",
+      "empty_subtitle": "No pack for this level"
+    },
+    "notifications": {
+      "title": "Send notification",
+      "titre": "Title",
+      "corps": "Message",
+      "type": "Type",
+      "destinataires": "Recipients",
+      "envoyer": "Send",
+      "empty_title": "No notification",
+      "empty_subtitle": "History is empty"
+    },
+    "parametres": {
+      "title": "Center settings",
+      "nom": "Center name",
+      "slogan": "Slogan",
+      "adresse": "Address",
+      "telephone": "Phone",
+      "email": "Email",
+      "frais_inscription_defaut": "Default registration fee",
+      "montant_mensuel_defaut": "Default monthly amount",
+      "jour_limite_paiement": "Payment due day",
+      "envoi_rappels_auto": "Auto reminders",
+      "langue_defaut": "Default language",
+      "annee_scolaire_courante": "Current school year"
+    }
+  },
+  "prof_v2": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "etudiants": "My students",
+      "seances": "My sessions",
+      "live": "Live",
+      "presences": "Attendance",
+      "rapports": "Reports"
+    },
+    "dashboard": {
+      "bonjour": "Hello, Prof",
+      "mes_etudiants": "My students",
+      "seances_aujourdhui": "Today's sessions",
+      "presences_a_marquer": "Attendance to mark",
+      "prochaine_seance": "Next session"
+    },
+    "etudiants": {
+      "search": "Search student",
+      "empty_title": "No students",
+      "empty_subtitle": "No assigned students"
+    },
+    "seances": {
+      "empty_title": "No sessions",
+      "empty_subtitle": "No scheduled sessions"
+    },
+    "presences": {
+      "empty_title": "No attendance to mark",
+      "empty_subtitle": "All up to date"
+    },
+    "paiements": {
+      "read_only": "Read-only view"
+    },
+    "rapports": {
+      "empty_title": "No students",
+      "empty_subtitle": "No reports to generate",
+      "generer": "Generate"
+    }
+  },
+  "etudiant_v2": {
+    "nav": {
+      "dashboard": "Home",
+      "seances": "My classes",
+      "formations": "Courses",
+      "live": "Live",
+      "paiements": "Payments",
+      "rapports": "Reports"
+    },
+    "dashboard": {
+      "bonjour": "Hello",
+      "rejoindre": "Join",
+      "paiement_mois": "This month payment",
+      "notifications": "Notifications"
+    },
+    "seances": {
+      "empty_title": "No classes",
+      "empty_subtitle": "No classes this week"
+    },
+    "paiements": {
+      "empty_title": "No payments",
+      "empty_subtitle": "No payment history",
+      "recu_pdf": "Receipt PDF"
+    },
+    "presences": {
+      "empty_title": "No attendance",
+      "empty_subtitle": "No data",
+      "taux": "Attendance rate"
+    },
+    "rapports": {
+      "empty_title": "No reports",
+      "empty_subtitle": "No received reports",
+      "pdf": "PDF"
+    },
+    "formations": {
+      "title": "My courses"
+    },
+    "notifications": {
+      "empty_title": "No notifications",
+      "empty_subtitle": "You're up to date"
+    },
+    "packs": {
+      "title": "My packs",
+      "formations": "courses",
+      "empty_title": "No assigned pack",
+      "empty_subtitle": "Browse the catalog"
+    },
+    "catalogue": {
+      "title": "Packs catalog",
+      "reserve": "Reserve this pack",
+      "empty_title": "Empty catalog",
+      "empty_subtitle": "No available pack"
+    }
+  },
+  "packs": {
+    "categories": {
+      "litteraire": "Literary",
+      "sciences": "Sciences",
+      "economie": "Economics",
+      "technique": "Technical",
+      "electronique": "Electronics",
+      "medecine": "Medicine",
+      "ingenierie": "Engineering",
+      "pharmacie": "Pharmacy",
+      "agriculture": "Agriculture",
+      "biologie": "Biology",
+      "physique": "Physics",
+      "chimie": "Chemistry",
+      "math": "Mathematics",
+      "autre": "Other"
+    },
+    "niveaux": {
+      "primaire": "Primary",
+      "college": "Middle school",
+      "lycee": "High school",
+      "universite": "University"
+    }
+  },
+  "export": {
+    "pdf": "PDF",
+    "excel": "Excel",
+    "downloading": "Generating export...",
+    "success": "Export ready",
+    "error": "Export failed",
+    "etudiants": "Students export",
+    "paiements": "Payments export",
+    "presences": "Attendance export",
+    "depenses": "Expenses export",
+    "rapport_general": "General report"
+  },
+  "etudiants": {
+    "partis": {
+      "title": "Departed students",
+      "motif": "Departure reason",
+      "date_depart": "Departure date",
+      "solde_final": "Final balance",
+      "reactiver": "Reactivate",
+      "marquer": "Mark as departed",
+      "motifs": {
+        "fin_scolarite": "School completed",
+        "demenagement": "Moved away",
+        "insatisfaction": "Unsatisfied",
+        "financier": "Financial",
+        "autre": "Other"
+      }
+    }
+  },
+  "rappels": {
+    "title": "Automatic reminders",
+    "paiements": "Send payment reminders",
+    "absences": "Send absence reminders",
+    "envoyer": "Send",
+    "confirm": "Confirm sending",
+    "result": "reminders sent",
+    "historique": "Reminders history"
+  },
+  "lms": {
+    "nav": {
+      "online_courses": "Online courses",
+      "course_mgmt": "Course management",
+      "exam_mgmt": "Exams & quizzes",
+      "coupon_mgmt": "Coupons"
+    },
+    "categories": {
+      "title": "Categories",
+      "new": "New category",
+      "search_hint": "Search…",
+      "refresh": "Refresh page",
+      "col_title": "Title",
+      "col_featured": "Featured",
+      "col_color": "Color",
+      "col_status": "Status",
+      "col_action": "Action",
+      "featured_yes": "Yes",
+      "status_active": "Active",
+      "reorder": "Reorder",
+      "form": {
+        "title": "Category title",
+        "title_hint": "Enter title",
+        "color": "Background color",
+        "selected_color": "Selected color",
+        "icon": "Category icon",
+        "upload_hint": "Click or drop image here",
+        "featured_home": "Feature on homepage",
+        "create": "Create category",
+        "save": "Save",
+        "edit_title": "Edit category"
+      }
+    },
+    "courses": {
+      "title": "Courses",
+      "soon": "Coming soon",
+      "select_for_chapters": "Select a course to manage chapters",
+      "search_hint": "Search…",
+      "breadcrumb_select": "Select course (chapters)",
+      "col_thumb": "Thumbnail",
+      "col_name": "Course name",
+      "col_category": "Category",
+      "col_price": "Price",
+      "view_chapters": "View chapters",
+      "showing": "Showing {from} to {to} of {total} results",
+      "mad_suffix": " MAD"
+    },
+    "chapters": {
+      "title": "Chapters",
+      "soon": "Coming soon",
+      "list_title": "Chapter list",
+      "breadcrumb_list": "Chapter list",
+      "select_course_hint": "No courses match your search.",
+      "appbar_for_course": "Chapter — {course}",
+      "new": "New chapter",
+      "search_hint": "Search chapter…",
+      "col_number": "#",
+      "col_title": "Chapter title",
+      "col_sequence": "Sequence",
+      "col_contents": "Number of contents",
+      "col_action": "Action",
+      "delete_confirm": "Delete this chapter?",
+      "course_not_found": "Course not found",
+      "form": {
+        "new_title": "New chapter",
+        "edit_title": "Edit chapter",
+        "chapter_title": "Title",
+        "chapter_title_hint": "Enter chapter title",
+        "sequence": "Sequence",
+        "sequence_hint": "Display order",
+        "content_count": "Number of contents",
+        "content_count_hint": "Lessons / media count",
+        "create": "Create",
+        "save": "Save"
+      }
+    },
+    "exams": {
+      "title": "Exams",
+      "subtitle_student": "For learners to practise and demonstrate what they know.",
+      "select_course_title": "Select a course to manage exams",
+      "breadcrumb_select_course": "Select course (exams)",
+      "search_course_hint": "Search course…",
+      "select_course_empty": "No courses match your search.",
+      "view_exams": "View exams",
+      "for_course_title": "Exams — {course}",
+      "breadcrumb_list": "Exam list",
+      "new": "New exam",
+      "search_hint": "Search exam…",
+      "none": "No exams for this course.",
+      "delete_confirm": "Delete this exam?",
+      "col_number": "#",
+      "col_title": "Exam title",
+      "col_questions": "Total questions",
+      "col_duration": "Duration",
+      "col_mark_per_q": "Mark per question",
+      "col_pass": "Pass marks",
+      "duration_minutes": "{n} min",
+      "form": {
+        "new_title": "Create exam",
+        "edit_title": "Edit exam",
+        "breadcrumb_new": "New exam",
+        "breadcrumb_edit": "Edit exam",
+        "course": "Course",
+        "exam_title": "Exam title",
+        "exam_title_hint": "Enter exam title",
+        "duration": "Duration (minutes)",
+        "duration_hint": "Exam duration in minutes",
+        "mark_per_question": "Marks per question",
+        "mark_per_question_hint": "e.g. 2",
+        "pass_marks": "Pass marks",
+        "pass_marks_hint": "Minimum total to pass",
+        "questions_header": "Questions",
+        "add_mcq": "Add multiple choice",
+        "add_tf": "Add true/false",
+        "question_label": "Question",
+        "question_text": "Question text",
+        "question_text_hint": "Enter question text",
+        "option_hint": "Option text",
+        "correct": "Correct",
+        "tf_true": "True",
+        "tf_false": "False",
+        "create": "Create",
+        "save": "Save",
+        "validation": "Check title, duration, and marks.",
+        "question_invalid": "Each question must be complete (all options and at least one correct answer).",
+        "need_question": "Add at least one question.",
+        "pass_too_high": "Pass marks cannot exceed the maximum possible score."
+      }
+    },
+    "quizzes": {
+      "title": "Quizzes",
+      "subtitle_student": "Short checks to reinforce learning along the way.",
+      "select_course_title": "Select a course to manage quizzes",
+      "breadcrumb_select_course": "Select course (quizzes)",
+      "select_course_empty": "No courses match your search.",
+      "view_quizzes": "View quiz",
+      "for_course_title": "Quizzes — {course}",
+      "breadcrumb_list": "Course quizzes",
+      "new": "New quiz",
+      "search_hint": "Search quiz…",
+      "none": "No quizzes for this course.",
+      "delete_confirm": "Delete this quiz?",
+      "form": {
+        "new_title": "Create quiz",
+        "edit_title": "Edit quiz",
+        "breadcrumb_new": "New quiz",
+        "breadcrumb_edit": "Edit quiz"
+      }
+    },
+    "coupons": {
+      "title": "Coupons",
+      "list_title": "Coupon list",
+      "new": "New coupon",
+      "breadcrumb_list": "Coupons",
+      "search_hint": "Search code…",
+      "none": "No coupons available.",
+      "delete_confirm": "Delete this coupon?",
+      "col_number": "#",
+      "col_code": "Code",
+      "col_discount_type": "Discount type",
+      "col_discount": "Discount",
+      "col_active": "Active",
+      "active_yes": "Yes",
+      "active_no": "No",
+      "discount_fixed": "Fixed amount (MAD)",
+      "discount_percent": "Percentage (%)",
+      "scope_global": "Global coupon",
+      "scope_course": "Course specific",
+      "form": {
+        "new_title": "Create coupon",
+        "edit_title": "Edit coupon",
+        "breadcrumb_new": "New coupon",
+        "breadcrumb_edit": "Edit coupon",
+        "code": "Coupon code",
+        "code_hint": "e.g. SUMMER2025",
+        "discount_type": "Discount type",
+        "discount_amount": "Discount amount",
+        "discount_amount_hint": "Amount in MAD or percent",
+        "valid_from": "Valid from",
+        "valid_until": "Valid until",
+        "date_placeholder": "dd/mm/yyyy",
+        "coupon_type": "Coupon type",
+        "course": "Course",
+        "active": "Active coupon",
+        "create": "Create coupon",
+        "save": "Save",
+        "err_code": "Enter a coupon code.",
+        "err_discount": "Enter a valid amount or percentage.",
+        "err_percent_max": "Percentage cannot exceed 100%.",
+        "err_dates": "Pick both dates.",
+        "err_date_order": "End date must be on or after start date.",
+        "err_course": "Select a course for a course-specific coupon.",
+        "err_duplicate": "This code already exists."
+      }
+    }
+  },
+  "admin_ui": {
+    "breadcrumb": {
+      "sep": "›",
+      "dashboard": "Dashboard",
+      "courses": "Courses",
+      "categories": "Categories",
+      "formations": "Courses",
+      "students": "Students",
+      "new": "New",
+      "edit": "Edit",
+      "monthly_payments": "Payroll",
+      "seances": "Sessions",
+      "emploi": "Timetable",
+      "presences": "Attendance",
+      "depenses": "Expense management",
+      "packs": "Course packs",
+      "plans": "Subscription plans",
+      "rapports": "Reports",
+      "notifications": "Notifications",
+      "parametres": "Settings",
+      "partis": "Former students",
+      "new_student": "New student",
+      "referentiel": "Levels & subjects",
+      "school_levels": "School level",
+      "subjects_list": "Subjects"
+    },
+    "topbar": {
+      "my_profile": "My profile",
+      "settings": "Settings"
+    },
+    "table": {
+      "showing": "Showing {from}-{to} of {total} results",
+      "results": "results",
+      "previous": "Previous",
+      "next": "Next",
+      "col_index": "#",
+      "col_id": "ID",
+      "col_status": "Status",
+      "col_action": "Actions"
+    },
+    "refresh": "Refresh page",
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "reorder": "Reorder",
+      "pdf": "PDF",
+      "receipt": "Receipt"
+    },
+    "status": {
+      "actif": "Active",
+      "inactif": "Inactive",
+      "attente": "Pending",
+      "paye": "Paid",
+      "partiel": "Partial",
+      "retard": "Overdue",
+      "approuve": "Approved",
+      "refuse": "Rejected",
+      "parti": "Left",
+      "brouillon": "Draft",
+      "suspendu": "Suspended",
+      "expire": "Expired"
+    },
+    "filters": {
+      "all": "All"
+    },
+    "seance": {
+      "statut_programmee": "Scheduled",
+      "statut_effectuee": "Completed",
+      "statut_annulee": "Cancelled"
+    },
+    "form": {
+      "tabs": {
+        "fr": "FR",
+        "en": "EN",
+        "ar": "AR"
+      },
+      "create": "Create",
+      "cancel": "Cancel",
+      "save": "Save",
+      "publish": "Approve and publish",
+      "delete": "Delete"
+    },
+    "plans": {
+      "breadcrumb": "Subscription plans",
+      "publish_base_hint": "Publish or unpublish base subscription plans for this centre. When published, these plans apply across the system.",
+      "filter_level": "Filter by level",
+      "trash": "Trash",
+      "trash_title": "Deleted plans",
+      "trash_empty": "Trash is empty",
+      "restore": "Restore",
+      "col_hash": "#",
+      "col_title": "Title",
+      "col_price": "Price",
+      "col_plan": "Plan",
+      "col_status": "Status",
+      "type_monthly": "Monthly",
+      "type_yearly": "Yearly",
+      "type_quarterly": "Quarterly",
+      "type_semester": "Semester",
+      "type_lifetime": "Lifetime",
+      "status_active": "Active",
+      "status_inactive": "Inactive",
+      "field_course": "Course (reference)",
+      "field_course_hint": "Choose an option",
+      "field_title": "Plan title",
+      "field_plan_type": "Plan type",
+      "field_duration_days": "Duration (days)",
+      "hint_duration_days": "Whole days only.",
+      "field_course_limit": "Course limit",
+      "features_label": "Features",
+      "feature_hint": "Enter a feature",
+      "add_features": "+ New features",
+      "active_plan": "Active plan",
+      "is_featured": "Featured",
+      "create": "Create",
+      "char_count": "Characters: {n} / {max}",
+      "err_title": "Plan title is required.",
+      "err_title_max": "Title cannot exceed 60 characters.",
+      "err_desc_max": "Description is too long.",
+      "err_features": "Add at least one feature."
+    },
+    "categories": {
+      "new": "New category",
+      "search": "Search categories…",
+      "title": "Title",
+      "featured": "Featured",
+      "color": "Color",
+      "yes": "Yes",
+      "no": "No",
+      "delete_title": "Delete category",
+      "delete_message": "This cannot be undone.",
+      "title_fr": "Title (FR)",
+      "title_en": "Title (EN)",
+      "title_ar": "Title (AR)",
+      "title_fr_required": "Title (FR) is required.",
+      "bg_color": "Background color",
+      "selected_color": "Selected color:",
+      "icon": "Category icon",
+      "icon_hint": "Image URL (HTTPS)",
+      "icon_size_hint": "Recommended 150×150 px.",
+      "featured_home": "Feature on homepage",
+      "active": "Active",
+      "create": "Create category",
+      "section_info": "Category information",
+      "field_title": "Category title",
+      "upload_icon": "Upload icon",
+      "upload_icon_hint": "PNG, JPG or SVG — preview after upload.",
+      "saved_ok": "Category saved."
+    },
+    "cours": {
+      "add_formation": "+ Add a course",
+      "search_hint": "Search a course",
+      "filter_month": "Month",
+      "empty": "No courses match these filters.",
+      "delete_title": "Delete this course?",
+      "delete_msg": "This cannot be undone.",
+      "deleted_ok": "Course deleted.",
+      "saved_ok": "Course saved.",
+      "col_nom_formation": "Course name",
+      "col_enseignant": "Instructor",
+      "col_date_debut": "Start date",
+      "col_date_fin": "End date",
+      "col_places": "Available seats",
+      "col_prix": "Price",
+      "status_ouverte": "Open",
+      "status_terminee": "Completed",
+      "status_annulee": "Cancelled",
+      "section_info": "Information",
+      "section_plan": "Schedule",
+      "section_details": "Details",
+      "field_nom": "Course name",
+      "field_pct": "Instructor share (%)",
+      "field_date_debut": "Start date",
+      "field_date_fin": "End date",
+      "field_places": "Available seats",
+      "field_prix": "Price",
+      "desc_required": "Description is required.",
+      "refs_required": "Select instructor, subject, and level."
+    },
+    "formations": {
+      "new": "New course",
+      "search": "Search courses…",
+      "restore": "Archives / restore",
+      "restore_one": "Restore",
+      "delete_title": "Archive course",
+      "delete_msg": "The course will be archived.",
+      "col_free_paid": "Free / Paid",
+      "col_course": "Course",
+      "col_price": "Price",
+      "col_teacher": "Instructor",
+      "free": "Free",
+      "paid": "Paid",
+      "section_media": "Media",
+      "section_info": "General information",
+      "thumbnail": "Thumbnail (350×200, JPG, PNG)",
+      "thumbnail_hint": "Thumbnail URL",
+      "video_live": "Video or live link",
+      "video_hint": "Video URL (MP4, MPEG)",
+      "live_hint": "Zoom / Google Meet link",
+      "title_fr": "Title (FR)",
+      "title_en": "Title (EN)",
+      "title_ar": "Title (AR)",
+      "category": "Category",
+      "no_category": "No category",
+      "teacher": "Instructor",
+      "subject": "Subject",
+      "level": "School level",
+      "price_reg": "Regular price",
+      "validity": "Validity (end)",
+      "type_course": "Course type",
+      "duration_h": "Duration (hours)",
+      "outline": "Course outline",
+      "outline_item": "Outline item",
+      "add_outline": "Add line",
+      "description": "Description",
+      "rich_description": "Rich description",
+      "title_required": "Title is required."
+    },
+    "etudiants": {
+      "new": "New student",
+      "search": "Search students…",
+      "col_numero": "Student no.",
+      "col_name": "Name",
+      "col_parent": "Parent name",
+      "col_level": "Level",
+      "col_group": "Group",
+      "col_type_cours": "Course type",
+      "col_enrolled": "Enrollment",
+      "left_link": "Former students",
+      "delete_confirm": "Remove this student from the active list? They will be marked as left.",
+      "deleted_ok": "Student updated."
+    },
+    "paiements": {
+      "title": "Monthly payments",
+      "search": "Search payments…",
+      "record": "Record payment",
+      "filter_month": "Month",
+      "filter_year": "Year",
+      "filter_status": "Status",
+      "col_period": "Month / year",
+      "col_du": "Due",
+      "col_paid": "Paid",
+      "sum_due": "Total due",
+      "sum_collected": "Collected",
+      "sum_pending": "Pending",
+      "sum_overdue": "Overdue",
+      "student": "Student",
+      "section_student": "Student",
+      "section_period": "Period and amounts",
+      "section_payment": "Payment",
+      "mode": "Payment method",
+      "date_pay": "Payment date",
+      "notes": "Notes",
+      "status_preview": "Status:",
+      "preview_paid": "Paid",
+      "preview_partial": "Partial",
+      "preview_retard": "Overdue",
+      "save_print": "Save"
+    },
+    "gestion_paie": {
+      "title": "Payroll management",
+      "breadcrumb": "Payroll management",
+      "btn_generer": "Generate payroll",
+      "btn_masse": "Bulk generation",
+      "list_title": "Payroll list",
+      "search": "Search",
+      "export": "Export",
+      "sum_total": "Total payrolls",
+      "sum_pending": "Pending",
+      "sum_approved": "Approved",
+      "sum_amount": "Total amount",
+      "empty_title": "No payroll found",
+      "empty_subtitle": "Generate payroll for a period or run bulk generation.",
+      "col_enseignant": "TEACHER",
+      "col_periode": "PERIOD",
+      "col_heures": "HOURS",
+      "col_brut": "GROSS SALARY",
+      "col_deductions": "DEDUCTIONS",
+      "col_net": "NET SALARY",
+      "approve": "Approve",
+      "refuse": "Reject",
+      "dialog_generer_title": "Generate payroll",
+      "generer_ok": "Payroll created.",
+      "generer_err": "Could not generate (period may already exist or server error).",
+      "masse_title": "Bulk generation",
+      "masse_body": "Create missing payroll slips for all active teachers — {mois}/{annee}?",
+      "masse_confirm": "Confirm",
+      "masse_ok": "{n} slip(s) created."
+    },
+    "abonnements": {
+      "title": "Subscriptions",
+      "bc_payment": "Payment",
+      "list_card_title": "Subscription list",
+      "empty": "No records found",
+      "add": "Add",
+      "export": "Export",
+      "deleted_records": "Deleted records",
+      "filter": "Filter",
+      "search_hint": "Search…",
+      "col_frais": "FEES",
+      "col_etudiant": "STUDENT",
+      "col_parent": "PARENT",
+      "col_annee": "ACADEMIC YEAR",
+      "col_tarif": "PRICING",
+      "col_statut": "STATUS",
+      "col_action": "ACTION",
+      "tarif_mensuel": "Monthly",
+      "tarif_trimestriel": "Quarterly",
+      "tarif_annuel": "Yearly",
+      "delete_confirm": "Delete this subscription?",
+      "delete_ok": "Subscription deleted.",
+      "restore": "Restore",
+      "trash_title": "Deleted records",
+      "trash_empty": "No deleted subscriptions.",
+      "export_title": "Select fields to export",
+      "export_id": "ID",
+      "export_nom": "Name",
+      "export_statut": "Status",
+      "export_etudiant": "Student",
+      "export_representant": "Representative",
+      "export_frais": "Fees",
+      "export_montant": "Amount",
+      "export_academic_year_key": "Academic year (key)",
+      "export_annee": "Year",
+      "export_created": "Created at",
+      "export_updated": "Updated at",
+      "dialog_add_title": "Add a subscription",
+      "dialog_edit_title": "Edit subscription",
+      "field_frais": "Fees",
+      "field_frais_hint": "Select fees",
+      "field_etudiant": "Student",
+      "field_etudiant_hint": "Select a student",
+      "field_etudiant_help": "Select a student for this subscription",
+      "tax_label": "Tax",
+      "remise_label": "Discount",
+      "type_taxe": "Tax type",
+      "type_remise": "Discount type",
+      "tax_computed": "Tax computed: {amount}",
+      "remise_computed": "Discount computed: {amount}",
+      "summary_title": "Amount summary",
+      "summary_subtotal": "Subtotal",
+      "summary_tax": "Tax",
+      "summary_remise": "Discount",
+      "summary_total": "Total",
+      "remark": "Notes",
+      "remark_hint": "Add any notes for this subscription…",
+      "submit_add": "Add subscription",
+      "submit_edit": "Save changes",
+      "create_ok": "Subscription created.",
+      "update_ok": "Subscription updated.",
+      "err_select_frais_etudiant": "Select fees and student."
+    },
+    "frais": {
+      "title": "Fees",
+      "list_card_title": "Fees list",
+      "empty": "No records found",
+      "add": "Add",
+      "import": "Import",
+      "export": "Export",
+      "deleted_records": "Deleted records",
+      "filter": "Filter",
+      "search_hint": "Search…",
+      "col_name": "FEE NAME",
+      "col_type": "FEE TYPE",
+      "col_amount": "AMOUNT",
+      "col_action": "ACTION",
+      "type_once": "One-time",
+      "type_weekly": "Weekly",
+      "type_monthly": "Monthly",
+      "type_quarterly": "Quarterly",
+      "type_bi_yearly": "Semester",
+      "type_yearly": "Yearly",
+      "delete_confirm": "Delete this fee?",
+      "delete_ok": "Fee deleted.",
+      "restore": "Restore",
+      "trash_title": "Deleted records",
+      "trash_empty": "No deleted fees.",
+      "export_title": "Select fields to export",
+      "export_name": "Fee name",
+      "export_type": "Fee type",
+      "export_amount": "Amount",
+      "dialog_add_title": "Add a fee",
+      "dialog_edit_title": "Edit fee",
+      "field_name": "Fee name",
+      "field_name_hint": "Enter the fee name",
+      "field_type": "Fee type",
+      "field_amount": "Amount",
+      "submit_add": "Add fee",
+      "submit_edit": "Save changes",
+      "create_ok": "Fee created.",
+      "update_ok": "Fee updated.",
+      "import_ok": "{count} fee(s) imported.",
+      "import_error": "Unable to import the file.",
+      "import_empty": "The selected file is empty.",
+      "err_name_required": "Fee name is required.",
+      "err_amount_required": "Amount is required.",
+      "err_amount_invalid": "Enter a valid amount."
+    },
+    "seances": {
+      "title": "Sessions",
+      "new": "New session",
+      "search": "Search…",
+      "filter_group": "Group",
+      "filter_teacher": "Teacher",
+      "col_group": "Group",
+      "col_subject": "Subject",
+      "col_teacher": "Teacher",
+      "col_date": "Date",
+      "col_time": "Time",
+      "col_type": "Type",
+      "col_flags": "Flags"
+    },
+    "enseignants": {
+      "search": "Search teachers…",
+      "col_specialite": "Specialty",
+      "col_teacher": "Teacher",
+      "col_matieres": "Subjects",
+      "col_contrat": "Contract",
+      "delete_confirm": "Remove this teacher? Their user account will be deactivated.",
+      "deleted_ok": "Teacher removed."
+    },
+    "groupes": {
+      "search": "Search groups…",
+      "col_nom": "Group name",
+      "col_niveau": "Level",
+      "col_type": "Course type",
+      "col_enseignant": "Teacher",
+      "col_capacite": "Capacity",
+      "col_students": "Students",
+      "delete_confirm": "Delete this group permanently?",
+      "deleted_ok": "Group deleted.",
+      "preview_title": "Group preview"
+    },
+    "enseignant_form": {
+      "section_profile": "Profile",
+      "section_identity": "Identity",
+      "section_account": "Account",
+      "section_pro": "Professional profile",
+      "section_assign": "Subjects & levels",
+      "nom": "Last name",
+      "prenom": "First name",
+      "nom_error": "Enter the last name.",
+      "prenom_error": "Enter the first name.",
+      "phone_label": "Phone number",
+      "add_photo": "Add photo",
+      "photo_url_optional": "Photo link (optional)",
+      "photo_url": "Photo (URL)",
+      "salaire_mode": "Pay basis",
+      "salaire_mode_mensuel": "Monthly",
+      "salaire_mode_horaire": "Hourly",
+      "assign_niveau": "School level",
+      "assign_matiere": "Subject",
+      "matiere_none": "— Select a subject —",
+      "assign_matiere_hint": "Choose a level to show matching subjects.",
+      "assign_line": "Row {n}",
+      "assign_row_add": "Add level / subjects",
+      "assign_row_remove": "Remove this row",
+      "niveau_none": "— Select a level —",
+      "email_invite_hint": "A password is generated automatically for new teachers.",
+      "contrat": "Contract type",
+      "contrat_none": "Not set",
+      "contrat_cdi": "Permanent (CDI)",
+      "contrat_cdd": "Fixed-term (CDD)",
+      "contrat_vacataire": "Adjunct",
+      "contrat_freelance": "Freelance",
+      "niveaux": "School levels",
+      "matieres": "Subjects",
+      "matieres_hint": "Select at least one level to load matching subjects.",
+      "create": "Create teacher"
+    },
+    "enseignant_detail": {
+      "section_contact": "Contact",
+      "section_pro": "Professional",
+      "section_assign": "Assignments",
+      "salaire": "Salary",
+      "salaire_suffix_mensuel": "MAD / month",
+      "salaire_suffix_horaire": "MAD / h",
+      "contrat": "Contract",
+      "assign_empty": "No subject assignments yet.",
+      "planning_empty": "No sessions this week.",
+      "planning_empty_sub": "Try another week or schedule sessions.",
+      "etudiants_empty": "No students in this teacher’s groups.",
+      "etudiants_empty_sub": "Students appear when a group is assigned to this teacher.",
+      "col_date": "Date",
+      "col_heure": "Time"
+    },
+    "groupe_form": {
+      "section_info": "Group information",
+      "section_general": "General",
+      "section_mode": "Teaching mode",
+      "nom_groupe": "Group name",
+      "nom_required": "Enter at least 2 characters for the group name.",
+      "matiere_none": "No subject",
+      "enseignant_none": "No teacher",
+      "capacite": "Capacity",
+      "capacite_groupe": "Group capacity",
+      "date_inscription": "Start date",
+      "date_fin": "End date",
+      "niveau_none": "— Select a level —",
+      "niveau_required": "Level is required.",
+      "create": "Create group"
+    },
+    "etudiant_form": {
+      "section_personal": "Personal information",
+      "section_school": "Schooling",
+      "section_financial": "Billing",
+      "nom_prenom": "Full name",
+      "nom_famille": "Last name",
+      "prenom": "First name",
+      "prenom_error": "Enter at least 2 characters for the first name.",
+      "telephone": "Phone number",
+      "phone_invalid": "Invalid or incomplete phone number.",
+      "nom_parent": "Parent name",
+      "date_inscription": "Enrollment date",
+      "matieres": "Subjects",
+      "matiere_none": "— Select a subject —",
+      "matieres_hint": "Select a level to load subjects.",
+      "type_cours": "Course type",
+      "type_presentiel": "On-site",
+      "type_distance": "Distance learning",
+      "type_domicile": "At home",
+      "type_individuel": "One-to-one",
+      "type_groupe": "Group class",
+      "type_live": "Live class",
+      "groupe_filiere": "Track / subject (group class)",
+      "frais": "Registration fee",
+      "mensuel": "Monthly amount",
+      "mad_suffix": "MAD",
+      "preview_numero": "Student No.: {num}",
+      "create": "Create student",
+      "create_student_account": "Create student account"
+    },
+    "etudiant_detail": {
+      "tab_profil": "Profile",
+      "tab_paiements": "Payments",
+      "tab_presences": "Attendance",
+      "tab_rapports": "Reports",
+      "numero": "Student No.",
+      "date_inscription": "Enrollment date",
+      "type_cours": "Course type",
+      "frais": "Registration fee",
+      "mensuel": "Monthly amount",
+      "edit_profile": "Edit profile",
+      "add_payment": "Record payment",
+      "col_mois": "Month",
+      "col_date": "Date",
+      "col_periode": "Period",
+      "col_seance": "Session",
+      "taux_presence": "Attendance rate"
+    },
+    "gestion_depense": {
+      "title": "Expense management",
+      "breadcrumb": "Expense management",
+      "download_pdf": "Download PDF",
+      "kpi_benefice": "Net profit",
+      "kpi_revenus": "Monthly revenue",
+      "kpi_depenses": "Total expenses",
+      "cat_autre": "Other expenses",
+      "cat_electricite": "Electricity",
+      "cat_internet": "Internet",
+      "cat_frais_employes": "Employee costs",
+      "cat_frais_enseignants": "Teacher costs",
+      "cat_loyer": "Rent",
+      "list_title_prefix": "Expense list —",
+      "list_empty": "No expenses recorded this month",
+      "form_title": "+ Add a new expense",
+      "field_type": "Expense type",
+      "field_amount": "Amount (DH)",
+      "amount_hint": "Enter amount",
+      "btn_add": "Add expense",
+      "add_ok": "Expense added.",
+      "err_montant": "Enter a valid amount.",
+      "delete_confirm": "Delete this expense?",
+      "chart_title": "Expense comparison with previous months",
+      "chart_empty": "Not enough data for the chart."
+    },
+    "depenses": {
+      "title": "Expense management",
+      "breadcrumb": "Expense management",
+      "new": "New expense",
+      "card_depenses": "Expenses",
+      "card_revenus": "Income",
+      "card_solde": "Net balance",
+      "filter_category": "Category",
+      "col_category": "Category",
+      "col_desc": "Description",
+      "col_amount": "Amount",
+      "col_date": "Date",
+      "col_by": "Added by",
+      "delete_confirm": "Delete this expense?",
+      "edit_soon": "Editing coming soon.",
+      "category_title": "Category",
+      "field_amount": "Amount",
+      "field_date": "Date",
+      "receipt_upload": "Drop receipt photo or tap to upload"
+    },
+    "packs": {
+      "title": "Course packs",
+      "breadcrumb": "Course packs",
+      "new": "New pack",
+      "col_category": "Category",
+      "col_price": "Price",
+      "col_formations": "Included courses",
+      "col_students": "Students",
+      "edit_soon": "Editing coming soon.",
+      "delete_confirm": "Delete this pack?",
+      "niveau_group": "Level",
+      "field_category": "Category",
+      "cat_litteraire": "Arts",
+      "cat_scientifique": "Science",
+      "cat_mixte": "Mixed",
+      "included_formations": "Included courses",
+      "create": "Create pack"
+    },
+    "emploi": {
+      "breadcrumb": "Timetable",
+      "prev_week": "Previous week",
+      "next_week": "Next week",
+      "export_pdf": "Export PDF",
+      "export_soon": "PDF export coming soon.",
+      "legend_seance": "Session",
+      "legend_done": "Completed",
+      "edit_seance": "Edit session",
+      "filter_groupe": "Group"
+    },
+    "presences": {
+      "mark": {
+        "breadcrumb": "Attendance",
+        "title_short": "Take attendance",
+        "groupe": "Group",
+        "matiere": "Subject",
+        "enseignant": "Teacher",
+        "date": "Date",
+        "heure": "Time",
+        "success_count": "{n} attendance records saved",
+        "summary_p": "Present: {n}",
+        "summary_a": "Absent: {n}",
+        "summary_r": "Late: {n}",
+        "validate": "Submit attendance"
+      },
+      "rapport": {
+        "breadcrumb": "Monthly report",
+        "groupe": "Group",
+        "avg": "Average rate",
+        "presents": "Present",
+        "absents": "Absent",
+        "col_p": "P",
+        "col_a": "A",
+        "col_r": "L",
+        "col_rate": "Rate %"
+      }
+    },
+    "rapport": {
+      "title_student": "Student report",
+      "nom": "Name",
+      "periode": "Period",
+      "stat_presence": "Attendance this month: {p}%",
+      "preview_pdf": "Preview PDF",
+      "download_pdf": "Download PDF",
+      "send_student": "Send to student",
+      "sent_ok": "Report sent."
+    },
+    "notifications": {
+      "breadcrumb": "Notifications",
+      "field_title": "Title",
+      "field_body": "Message body",
+      "types": "Type",
+      "type_paiement_rappel": "Payment reminder",
+      "type_rapport_disponible": "Report available",
+      "type_seance_programmee": "Scheduled session",
+      "type_absence_signalee": "Absence reported",
+      "type_annonce_generale": "General announcement",
+      "dest_all": "Everyone",
+      "dest_profs": "All teachers",
+      "dest_etudiants": "All students",
+      "dest_custom": "Select…",
+      "send_now": "Send now",
+      "sent_ok": "Notification sent.",
+      "history_title": "Notification history",
+      "col_type": "Type",
+      "col_dest": "Recipients",
+      "col_sent": "Sent"
+    },
+    "referentiel": {
+      "tab_levels": "School levels",
+      "tab_subjects": "Subjects",
+      "list_levels_title": "Level list",
+      "list_subjects_title": "Subject list",
+      "seed_morocco": "Load Morocco reference data",
+      "seed_done": "Reference data updated.",
+      "seed_error": "Could not load reference data.",
+      "empty_hint": "No data yet: use the button above or add entries manually.",
+      "empty_hint_subjects": "No subjects yet: load the Morocco reference data or add subjects.",
+      "nom_fr": "Label (FR)",
+      "nom_ar": "Label (AR)",
+      "groupe": "Cycle",
+      "ordre": "Order",
+      "subsection": "High-school subsection (1 common core, 2 1st year bac, 3 2nd year bac)",
+      "subsection_short": "Subsection",
+      "add_level": "Add level",
+      "edit_level": "Edit level",
+      "add_subject": "Add subject",
+      "edit_subject": "Edit subject",
+      "nom": "Name",
+      "categorie": "Category",
+      "delete_subject_confirm": "Delete this subject?",
+      "delete_level_confirm": "Delete this level? Levels in use by groups or courses cannot be removed.",
+      "load_error": "Load error.",
+      "save_error": "Could not save.",
+      "col_id": "ID",
+      "refresh": "Refresh"
+    },
+    "parametres": {
+      "breadcrumb": "Settings",
+      "tabs": {
+        "centre": "Centre",
+        "financier": "Financial",
+        "application": "Application",
+        "utilisateurs": "Users",
+        "rappels": "Reminders"
+      },
+      "centre": {
+        "website": "Website",
+        "colors": "Theme colours"
+      },
+      "financier": {
+        "jour_limite": "Payment due day"
+      },
+      "app": {
+        "version": "App version: {v}",
+        "theme_title": "Theme",
+        "theme_subtitle": "Choose the admin panel appearance mode.",
+        "theme_mode": "Display mode",
+        "theme_system": "System",
+        "theme_light": "Light",
+        "theme_dark": "Dark",
+        "languages_title": "Languages",
+        "languages_subtitle": "Add and manage supported languages by code.",
+        "languages_total": "{count} languages total",
+        "languages_new": "New Language",
+        "languages_col_flag": "FLAG",
+        "languages_col_name": "NAME",
+        "languages_col_code": "CODE",
+        "languages_col_status": "STATUS",
+        "languages_col_actions": "ACTIONS",
+        "languages_status_active": "Active",
+        "languages_status_inactive": "Inactive",
+        "languages_delete": "Delete language",
+        "languages_dialog_title": "New Language",
+        "languages_dialog_name": "Language Name",
+        "languages_dialog_name_hint": "English",
+        "languages_dialog_name_required": "Language name is required.",
+        "languages_dialog_code": "Language Code",
+        "languages_dialog_code_hint": "ISO 639-1 code, e.g. en, fr, ar",
+        "languages_dialog_code_invalid": "Use a valid language code (2 to 5 letters).",
+        "languages_dialog_code_exists": "This language code already exists.",
+        "languages_dialog_flag": "Flag",
+        "languages_dialog_flag_hint": "US, FR, SA…",
+        "languages_dialog_active": "Active",
+        "languages_dialog_submit": "Add Language",
+        "languages_dialog_cancel": "Cancel"
+      },
+      "users": {
+        "search": "Search users",
+        "reset": "Reset password"
+      },
+      "rappels": {
+        "auto": "Automatic reminders",
+        "col_type": "Type",
+        "col_errors": "Errors"
+      }
+    },
+    "partis": {
+      "title": "Former students",
+      "breadcrumb": "Former students",
+      "back_active": "← Active students",
+      "col_depart": "Left on",
+      "col_motif": "Reason",
+      "col_solde": "Balance",
+      "reactivate_title": "Reactivate student",
+      "reactivate_msg": "Reactivate {name}?",
+      "reactivate_ok": "Reactivate",
+      "reactivated_ok": "Student reactivated."
+    },
+    "shell": {
+      "dashboard": "Dashboard",
+      "admin": "Administration",
+      "etudiants": "Students",
+      "etudiant_new": "New student",
+      "etudiant_edit": "Edit student",
+      "etudiant_detail": "Student profile",
+      "etudiants_partis": "Former students",
+      "etudiants_presence": "Attendance",
+      "enseignants": "Teachers",
+      "enseignant_new": "New teacher",
+      "enseignant_edit": "Edit teacher",
+      "enseignant_detail": "Teacher profile",
+      "niveaux_matieres": "Levels and subjects",
+      "niveaux_scolaires": "School level",
+      "matieres_referentiel": "Subjects",
+      "groupes": "Groups",
+      "groupe_new": "New group",
+      "groupe_edit": "Edit group",
+      "paiements": "Payroll",
+      "abonnements": "Subscriptions",
+      "frais": "Fees",
+      "paiement_etudiant": "Tuition payment",
+      "seances": "Sessions",
+      "seance_new": "New session",
+      "emploi": "Timetable",
+      "presences": "Attendance",
+      "presence_marquer": "Mark attendance",
+      "presence_rapport": "Attendance report",
+      "depenses": "Expense management",
+      "depense_new": "New expense",
+      "rapports": "Reports",
+      "formations": "Courses",
+      "formation_new": "New course",
+      "formation_edit": "Edit course",
+      "cours": "Courses",
+      "cours_new": "New course",
+      "cours_edit": "Edit course",
+      "categories": "Categories",
+      "categorie_new": "New category",
+      "categorie_edit": "Edit category",
+      "packs": "Packs",
+      "pack_new": "Create new plan",
+      "plans_list": "Subscription plans",
+      "pack_detail": "Plan details",
+      "pack_edit": "Edit plan",
+      "notifications": "Notifications",
+      "rappels": "Reminders",
+      "parametres": "My centre",
+      "parametres_app": "App settings",
+      "languages": "Languages",
+      "support": "Support",
+      "role_admin": "Administrator",
+      "language": "Language",
+      "expand_sidebar": "Expand menu",
+      "collapse_sidebar": "Collapse menu",
+      "user": "User",
+      "welcome_back": "Welcome back, {name}",
+      "welcome_hi": "Welcome Admin",
+      "welcome_center_tagline": "Run your centre of excellence",
+      "welcome_subtitle": "Monitor your centre analytics and statistics.",
+      "theme_dark": "Dark mode",
+      "theme_light": "Light mode",
+      "settings": "Settings"
+    },
+    "nav": {
+      "section_dashboard": "DASHBOARD",
+      "section_tableau": "DASHBOARD",
+      "section_gestion_centre": "CENTRE",
+      "dashboard": "Dashboard",
+      "section_subscriptions": "SUBSCRIPTIONS",
+      "plan_mgmt": "Plan management",
+      "plan_list": "Plan list",
+      "plan_create": "Create new plan",
+      "subscriber_mgmt": "Subscriber management",
+      "section_course_ready": "COURSE",
+      "exam_mgmt": "Exam management",
+      "coupon_mgmt": "Coupon management",
+      "section_banner": "BANNER",
+      "banner_mgmt": "Banner management",
+      "section_student": "STUDENT",
+      "section_people": "TEACHERS",
+      "reminders": "Payment reminders",
+      "section_centre": "CENTRE",
+      "teachers_subjects": "Teachers & subjects",
+      "school_levels": "School level",
+      "subjects_referentiel": "Subjects",
+      "students": "Students",
+      "students_all": "All students",
+      "students_presence": "Attendance",
+      "students_left": "Former students",
+      "groups": "Groups",
+      "section_courses": "COURSES",
+      "course_mgmt": "Course management",
+      "lms_courses": "LMS courses",
+      "exams_quiz": "Exams & quizzes",
+      "promo_codes": "Promo codes",
+      "lms_subscriptions": "Subscriptions",
+      "schools": "Schools",
+      "categories": "Categories",
+      "cours_centre": "Courses",
+      "formations": "Courses",
+      "live_courses": "📡 Live classes",
+      "chapters": "Chapters",
+      "course_packs": "Course packs",
+      "lms_mgmt": "🎓 LMS management",
+      "lms_mgmt_subtitle": "Online courses, videos…",
+      "section_academic": "ACADEMIC",
+      "timetable": "Timetable",
+      "attendance": "Attendance",
+      "reports": "Reports",
+      "section_finance": "FINANCE",
+      "monthly_payments": "Payroll",
+      "fees": "Fees",
+      "expenses": "Expense management",
+      "section_comm": "COMMUNICATION",
+      "notifications": "Notifications",
+      "section_admin": "ADMINISTRATION",
+      "my_centre": "My centre",
+      "app_settings": "App settings",
+      "languages": "Languages",
+      "support": "Support",
+      "soon": "Coming soon"
+    },
+    "support": {
+      "new_ticket": "New Ticket",
+      "search": "Search",
+      "search_hint": "Ticket # or subject...",
+      "status": "Status",
+      "priority": "Priority",
+      "category": "Category",
+      "all_statuses": "All Statuses",
+      "all_priorities": "All Priorities",
+      "all_categories": "All Categories",
+      "status_open": "Open",
+      "status_in_progress": "In Progress",
+      "status_pending": "Waiting for Reply",
+      "status_resolved": "Resolved",
+      "status_closed": "Closed",
+      "priority_high": "High",
+      "priority_medium": "Medium",
+      "priority_low": "Low",
+      "category_billing": "Billing & Payments",
+      "category_technical": "Technical Issue",
+      "category_account": "Account & Access",
+      "category_data": "Data & Reports",
+      "category_feature": "Feature Request",
+      "category_training": "Training & Guide",
+      "category_integration": "Integration",
+      "category_general": "General Request",
+      "table_subject": "Subject",
+      "table_created": "Created",
+      "empty_title": "No tickets",
+      "empty_subtitle": "Create your first support ticket to get help from our team.",
+      "subject": "Subject",
+      "subject_hint": "Brief description of your issue",
+      "description": "Description",
+      "description_hint": "Please describe your issue in detail...",
+      "attachments": "Attachments",
+      "submit": "Submit Ticket",
+      "required": "This field is required."
+    },
+    "settings": {
+      "tabs": {
+        "establishment": "Establishment",
+        "account": "Edit account",
+        "payments": "Payments & banking",
+        "users": "Users & admins",
+        "security": "Security"
+      },
+      "saved": "Settings saved.",
+      "default_payment_method_1": "Bank card",
+      "default_payment_method_2": "Bank transfer",
+      "establishment": {
+        "title": "Establishment settings",
+        "subtitle": "Configure the general information shown in the admin panel.",
+        "school_name": "Establishment name",
+        "address": "Address",
+        "phone": "Phone",
+        "email": "Email"
+      },
+      "account": {
+        "title": "Edit administrator account",
+        "subtitle": "Update your identity and access details (Settings > Edit account > Admin panel).",
+        "last_name": "Last name",
+        "first_name": "First name",
+        "email": "Email address",
+        "password": "New password",
+        "path_hint": "Path: Settings > Edit account > Admin panel",
+        "update": "Update account"
+      },
+      "payments": {
+        "title": "Payment methods and bank details",
+        "subtitle": "Add accepted payment methods and your establishment bank information.",
+        "add_method": "Add a payment method",
+        "bank_name": "Bank name",
+        "account_holder": "Account holder",
+        "iban": "IBAN",
+        "swift": "SWIFT/BIC",
+        "save": "Save bank details"
+      },
+      "users": {
+        "title": "Admin panel user management",
+        "subtitle": "Add or remove users and administrators who can manage the admin panel.",
+        "name": "Full name",
+        "email": "Email",
+        "role": "Role",
+        "role_admin": "Administrator",
+        "role_user": "User"
+      },
+      "security": {
+        "title": "Session and security",
+        "subtitle": "Use the button below to sign out from your current session."
+      }
+    }
+  },
+  "formations": {
+    "form": {
+      "section_media": "Media",
+      "section_course_info": "Course information",
+      "media": {
+        "thumbnail": "Thumbnail",
+        "thumbnail_hint": "(350×200, JPG, JPEG, PNG)",
+        "choose_file": "Choose a file",
+        "video": "Video (MP4, MPEG, MOV)",
+        "video_hint": "Paste a public MP4 URL for preview",
+        "uploading": "Uploading…"
+      },
+      "section2": {
+        "title": "Course title",
+        "category": "Category",
+        "instructor": "Instructor",
+        "price_regular": "Regular price",
+        "price_promo": "Promotional price",
+        "price_promo_optional": "Optional",
+        "date": "Course date",
+        "char_count": "Characters: {n}/80"
+      },
+      "section3": {
+        "title": "Course outline",
+        "outline_placeholder": "Enter an outline point…",
+        "add_outline": "Add outline point"
+      },
+      "section4": {
+        "title": "About the course (Section {n})",
+        "about_title": "About the course",
+        "field_title": "Title",
+        "description": "Description",
+        "add_description": "Add new description",
+        "remove_description": "Remove this section"
+      },
+      "publish_checkbox": "Approve and publish",
+      "create_button": "Create",
+      "update_button": "Save"
+    }
+  },
+  "live": {
+    "title": "Live classes",
+    "add": "Add live class",
+    "edit": "Edit live class",
+    "status": {
+      "scheduled": "Scheduled",
+      "live": "Live",
+      "finished": "Finished",
+      "cancelled": "Cancelled",
+      "offline": "Offline"
+    },
+    "badge": {
+      "live": "LIVE",
+      "soon": "Soon"
+    },
+    "stats": {
+      "live_now": "Live now",
+      "scheduled": "Scheduled",
+      "finished": "Finished"
+    },
+    "form": {
+      "section_media": "Media",
+      "section_info": "Information",
+      "section_settings": "Settings",
+      "title": "Title",
+      "teacher": "Teacher",
+      "niveau": "Level",
+      "matiere": "Subject",
+      "start_date": "Start date & time",
+      "end_date": "End date & time",
+      "max_participants": "Max participants",
+      "stream_key": "Stream key",
+      "playback_url": "Playback URL (.m3u8)",
+      "rtmp_url": "RTMP ingest URL",
+      "copy": "Copy",
+      "copied": "Copied",
+      "regenerate_stream_key": "Regenerate stream key",
+      "channel_name": "Channel name",
+      "description": "Description",
+      "status": "Status",
+      "create_submit": "Create live class",
+      "thumbnail_hint": "Upload thumbnail (350×200, JPG, PNG)*"
+    },
+    "player": {
+      "waiting": "Waiting for the teacher…",
+      "live_badge": "LIVE",
+      "participants": "Participants",
+      "leave": "Leave",
+      "end_course": "End class",
+      "mute": "Mic",
+      "camera": "Camera",
+      "screen_share": "Screen share",
+      "error": {
+        "no_internet": "No internet connection",
+        "token_expired": "Video session expired, reconnecting…",
+        "permissions": "Allow camera and microphone in settings",
+        "offline": "This live stream is currently offline."
+      }
+    },
+    "enroll": "Enroll",
+    "enrolled": "Enrolled ✓",
+    "join": "Join",
+    "join_disabled": "Unavailable",
+    "notification": {
+      "reminder": "Live class reminder",
+      "started": "Class has started",
+      "finished": "Class has ended"
+    },
+    "col": {
+      "num": "#",
+      "title": "Title",
+      "teacher": "Teacher",
+      "niveau": "Level",
+      "date": "Start date",
+      "participants": "Participants",
+      "status": "Status"
+    },
+    "action": {
+      "start": "Start",
+      "end": "End",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete"
+    }
+  },
+  "timetable": {
+    "title": "📅 Timetable",
+    "page_title": "Timetable",
+    "breadcrumb_current": "Timetable",
+    "subtitle": "Weekly schedule management",
+    "week_prev": "Previous week",
+    "week_next": "Next week",
+    "add_session": "Add session",
+    "download_pdf": "Download PDF",
+    "delete_all": "Delete all",
+    "delete_all_confirm": "Delete all sessions shown for this week? This cannot be undone.",
+    "week_nav": "Week of {start} – {end}",
+    "chip_filter_all": "All",
+    "duration_label": "Duration: {h}",
+    "hours_unit": "{n} hours",
+    "hours_unit_one": "1 hour",
+    "list_count": "{n}",
+    "empty_cell_hint": "Add",
+    "type_presentiel": "On-site",
+    "type_distance": "Remote",
+    "type_domicile": "At home",
+    "type_individuel": "Individual",
+    "type_groupe": "Group",
+    "filter": {
+      "teacher": "Teacher",
+      "teacher_all": "All teachers",
+      "matiere": "Subjects",
+      "matiere_all": "All subjects",
+      "date": "Date"
+    },
+    "grid": {
+      "title": "📅 Weekly schedule"
+    },
+    "list": {
+      "title": "Session list",
+      "empty_hint": "No sessions for this week and the current filters."
+    },
+    "hours": {
+      "label": "⏰ Time"
+    },
+    "session": {
+      "date": "Date",
+      "course_type": "Course type",
+      "form_subtitle": "Set the date, course type, subject, teacher and times.",
+      "matiere": "Subject",
+      "teacher": "Teacher",
+      "start": "Start",
+      "end": "End",
+      "duration": "Duration",
+      "day": "Day",
+      "type": "Type",
+      "groupe": "Group",
+      "add": "Add session",
+      "edit": "Edit session",
+      "delete": "Delete session",
+      "add_title": "Add session",
+      "detail_title": "Session details"
+    },
+    "conflict": {
+      "teacher_busy": "Conflict: teacher is already busy",
+      "slot_full": "Busy slot (3 or more sessions)"
+    },
+    "pdf": {
+      "title": "Weekly timetable",
+      "title_ar": "Weekly timetable (AR)",
+      "date": "Date",
+      "legend": "Legend",
+      "centre_subtitle": "Tutoring centre",
+      "footer_phone": "Tel.",
+      "footer_social": "Social"
+    },
+    "days": {
+      "sunday": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday"
+    }
+  },
+  "niveaux": {
+    "title": "Levels",
+    "list": "Levels list",
+    "add": "Add",
+    "export": "Export",
+    "deleted_records": "Deleted records",
+    "col": {
+      "nom": "NAME",
+      "academic_levels": "ACADEMIC LEVELS",
+      "groupes": "GROUPS",
+      "apprenants": "LEARNERS",
+      "actions": "ACTIONS"
+    },
+    "no_groupe": "No group",
+    "no_apprenant": "No learner",
+    "add_niveau": "Add",
+    "chip_levels_count": "{n} levels",
+    "count_groupes": "{n} groups",
+    "count_apprenants": "{n} learners",
+    "filter": "Filter",
+    "filter_hint": "Search by name…",
+    "filter_btn": "Filter",
+    "row_per_page": "Row Per Page",
+    "entries": "Entries",
+    "all_rows": "All",
+    "prev": "Prev",
+    "next": "Next",
+    "trash_empty": "No deleted records to display."
+  },
+  "matieres": {
+    "list_title": "Subjects list",
+    "list": "Subjects list",
+    "breadcrumb_academic": "Academic",
+    "add": "Add",
+    "export": "Export",
+    "deleted_records": "Deleted records",
+    "col": {
+      "nom": "NAME",
+      "sous_sujets": "SUB-TOPICS",
+      "enseignants": "TEACHERS",
+      "sessions": "SESSIONS",
+      "actions": "ACTION"
+    },
+    "no_enseignant": "No teacher",
+    "no_session": "No session",
+    "add_sous_sujet": "Add a sub-topic",
+    "sous_sujet_hint": "Sub-topic name",
+    "count_enseignants": "{n} teachers",
+    "count_sessions": "{n} sessions",
+    "filter": "Filter",
+    "filter_hint": "Search by name…",
+    "filter_btn": "Filter",
+    "row_per_page": "Row Per Page",
+    "entries": "Entries",
+    "all_rows": "All",
+    "prev": "Prev",
+    "next": "Next",
+    "trash_empty": "No deleted records to display.",
+    "import": {
+      "title": "Import subjects",
+      "instructions": "Import instructions",
+      "download_template": "Download template",
+      "select_file": "Select file",
+      "choose_file": "Choose file",
+      "no_file_chosen": "No file chosen",
+      "submit": "Import",
+      "action": "Import",
+      "rule1": "Download the template first",
+      "rule2": "Fill in subject information",
+      "rule3": "Name is required",
+      "rule4": "Empty rows will be ignored",
+      "empty": "The file is empty.",
+      "no_file": "Please select a file.",
+      "result": "Import finished: {ok} succeeded, {err} failed."
+    }
+  },
+  "export_dialog": {
+    "title": "Select fields to export",
+    "cancel": "Cancel",
+    "pdf": "Export PDF",
+    "excel": "Export Excel",
+    "csv": "Export CSV",
+    "field": {
+      "nom": "Name",
+      "sous_sujets": "Sub-topics",
+      "count_sous_sujets": "Number of sub-topics",
+      "apprenants": "Number of learners"
+    }
+  },
+  "presences_absence": {
+    "tab": {
+      "daily": "Daily view",
+      "monthly": "Monthly report"
+    },
+    "monthly": {
+      "download_report": "Download monthly report"
+    },
+    "stats": {
+      "present_title": "Present today",
+      "absent_title": "Absent today",
+      "late_title": "Late today",
+      "student_one": "student",
+      "student_other": "students"
+    },
+    "register_title": "Register student status",
+    "search_hint": "Search student...",
+    "list_title": "Attendance list — {date}",
+    "empty_day": "No records for today",
+    "col": {
+      "status": "Status"
+    },
+    "status": {
+      "none": "Not recorded",
+      "present": "Present",
+      "absent": "Absent",
+      "retard": "Late"
+    },
+    "daily": {
+      "pdf_title": "Daily attendance"
+    },
+    "no_seance_for_day": "No session on this date for this student — create a session or mark from a session."
+  },
+  "depenses": {
+    "title": "Expenses",
+    "benefice_net": "Net profit",
+    "revenus_mois": "Monthly revenue",
+    "total_depenses": "Total expenses",
+    "categories": {
+      "loyer": "Rent",
+      "electricite": "Electricity",
+      "internet": "Internet",
+      "frais_employes": "Staff costs",
+      "frais_enseignants": "Teacher fees",
+      "autres": "Other expenses",
+      "autre": "Other expenses"
+    },
+    "liste": {
+      "title": "Expense list -",
+      "empty": "No expenses recorded this month"
+    },
+    "form": {
+      "title": "+ Add a new expense",
+      "type": "Expense type",
+      "montant": "Amount (DH)",
+      "description": "Description",
+      "description_hint": "Description (optional)",
+      "date": "Date",
+      "submit": "Add expense",
+      "amount_placeholder": "Enter amount",
+      "error_amount": "Enter a valid amount.",
+      "success": "Expense saved."
+    },
+    "chart": {
+      "title": "Expense comparison with previous months",
+      "empty": "Not enough data for the chart."
+    },
+    "pdf": {
+      "download": "Download PDF",
+      "title": "Expense report",
+      "by_category": "By category",
+      "list_section": "Expense list"
+    },
+    "delete_confirm": "Delete this expense?"
+  }
+}

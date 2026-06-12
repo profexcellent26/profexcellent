@@ -1,0 +1,20 @@
+.access-page { background: #f8fafc; color: #0f172a; }
+.access-main { display: flex; flex-direction: column; gap: 64px; padding-top: var(--header-height); padding-bottom: 64px; }
+.access-hero {
+  width: 100vw; margin-left: calc(50% - 50vw); background: #fff8f0;
+  border-top: 1px solid #f3dfcc; border-bottom: 1px solid #f3dfcc;
+  padding: clamp(34px, 4vw, 56px) clamp(24px, 7vw, 96px);
+  display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 36px;
+}
+.access-kicker { margin: 0 0 10px; color: #4f46e5; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; }
+.access-hero h1 { margin: 0; font-size: clamp(34px, 5.2vw, 56px); line-height: 1.05; }
+.access-hero p { margin: 14px 0 20px; color: #334155; line-height: 1.7; }
+.access-hero-media img { width: 100%; max-width: 420px; margin-left: auto; display: block; filter: drop-shadow(0 14px 24px rgba(15, 23, 42, .14)); }
+.access-section { max-width: 1200px; margin: 0 auto; width: 100%; padding: 0 24px; }
+.access-section-head { max-width: 860px; }
+.access-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.access-grid article { border: 1px solid #d9e3f2; border-radius: 16px; background: #fff; padding: 22px; box-shadow: 0 8px 24px rgba(79, 70, 229, 0.08); }
+.access-grid h3 { margin: 0 0 10px; color: #1e1b4b; }
+.access-grid p { margin: 0; color: #334155; line-height: 1.6; }
+@media (max-width: 1024px) { .access-hero { grid-template-columns: 1fr; } .access-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 768px) { .access-grid { grid-template-columns: 1fr; } .access-section { padding: 0 14px; } .access-hero { padding: 26px 16px; } }

@@ -1,0 +1,21 @@
+School admin hybrid UI (single Flutter codebase, role + breakpoint strategies):
+
+  app/lib/features/shared/school_admin/
+
+  shared/responsive/
+    breakpoints.dart       — mobile / tablet / desktop thresholds
+    responsive_builder.dart — ResponsiveBuilder widget
+
+  teacher/presentation/
+    layouts/
+      teacher_web_layout.dart    — web-first (rail + content)
+      teacher_mobile_layout.dart — mobile-first (Scaffold)
+    widgets/
+      teacher_hybrid_scaffold.dart — wires ResponsiveBuilder for teacher
+    screens/
+      teacher_presentation_screens.dart — placeholder for future migrations
+
+  student/presentation/layouts/student_mobile_layout.dart
+  parent/presentation/layouts/parent_mobile_layout.dart
+
+  Barrel: app/lib/features/shared/school_admin/school_admin.dart

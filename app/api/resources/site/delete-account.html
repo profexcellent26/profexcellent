@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <style>
+    :root { --primary: #1e5a8a; --danger: #b42318; --text: #1a1a2e; --muted: #5c6370; --bg: #f4f7fb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--text); background: var(--bg); line-height: 1.7; }
+    .wrap { max-width: 48rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { color: var(--primary); font-size: 1.75rem; margin-bottom: 1rem; }
+    h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; color: var(--primary); }
+    p, li { margin-bottom: 0.75rem; }
+    ol { padding-left: 1.35rem; }
+    a { color: #2d8bc9; }
+    .back { display: inline-block; margin-bottom: 1.5rem; text-decoration: none; font-weight: 600; }
+    .notice { background: #fff4f4; border: 1px solid #fecdca; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.5rem 0; color: var(--danger); }
+    .box { background: #fff; border-radius: 10px; padding: 1.25rem; box-shadow: 0 2px 12px rgba(0,0,0,.06); margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← Accueil ProfExcellent</a>
+    <h1>{{heading}}</h1>
+
+    <p>Vous pouvez demander la suppression de votre compte ProfExcellent et des données personnelles associées. Cette action est en général <strong>irréversible</strong>.</p>
+
+    <div class="notice">
+      <strong>Important :</strong> si votre compte est géré par un centre de formation, contactez d'abord l'administration de votre établissement. Le centre peut être responsable du traitement de vos données scolaires.
+    </div>
+
+    <h2>Comment demander la suppression</h2>
+    <ol>
+      <li>Envoyez un e-mail à <a href="mailto:profexcellent.contact@gmail.com">profexcellent.contact@gmail.com</a> depuis l'adresse associée à votre compte.</li>
+      <li>Indiquez l'objet : <strong>Demande de suppression de compte</strong>.</li>
+      <li>Précisez : nom complet, e-mail du compte, rôle (élève, parent, enseignant, admin) et nom du centre si applicable.</li>
+      <li>Nous traiterons votre demande sous <strong>30 jours</strong> et vous confirmerons par e-mail.</li>
+    </ol>
+
+    <div class="box">
+      <h2>Données supprimées</h2>
+      <p>Profil utilisateur, jetons de session, préférences et données liées à votre compte applicatif, sous réserve des obligations légales de conservation (facturation, registres scolaires tenus par le centre).</p>
+
+      <h2>Données conservées</h2>
+      <p>Certains journaux techniques anonymisés ou archives légales peuvent être conservés pour la sécurité ou la conformité, pendant la durée minimale requise par la loi.</p>
+    </div>
+
+    <p style="margin-top:2rem">Questions : <a href="mailto:profexcellent.contact@gmail.com">profexcellent.contact@gmail.com</a> · <a href="/privacy-policy">Politique de confidentialité</a></p>
+  </div>
+</body>
+</html>

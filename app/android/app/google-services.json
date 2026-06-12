@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "421104701933",
+    "project_id": "profexcellent-app",
+    "storage_bucket": "profexcellent-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421104701933:android:97356f9c812cf1c3c017e4",
+        "android_client_info": {
+          "package_name": "com.profexcellent.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421104701933-0bqij3prjom0smqgp9cr038jcr68rjk3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.profexcellent.app",
+            "certificate_hash": "6bf355e39032598d61c0df939dab2081e10dd0c0"
+          }
+        },
+        {
+          "client_id": "421104701933-pg3skjrmem1sj9pnv3jk9554nc8fcjqr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2uId958poIRe6RuHCwpjN20vTavzKJT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421104701933-pg3skjrmem1sj9pnv3jk9554nc8fcjqr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "421104701933-lmq6ql3a8kh4852lhgd4pb8cuojg7t3k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.profexcellent.profexcellentTe"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421104701933:android:31a941216c3cd04ec017e4",
+        "android_client_info": {
+          "package_name": "com.profexcellent.profexcellent_teacher"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "421104701933-pg3skjrmem1sj9pnv3jk9554nc8fcjqr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2uId958poIRe6RuHCwpjN20vTavzKJT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "421104701933-pg3skjrmem1sj9pnv3jk9554nc8fcjqr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "421104701933-lmq6ql3a8kh4852lhgd4pb8cuojg7t3k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.profexcellent.profexcellentTe"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

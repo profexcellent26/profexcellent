@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="a" x1="8" y1="14" x2="56" y2="48">
+      <stop stop-color="#64748b"/><stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="b" x1="14" y1="20" x2="50" y2="44">
+      <stop stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="c" x1="24" y1="26" x2="40" y2="38">
+      <stop stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity=".16"/></filter>
+  </defs>
+  <g filter="url(#s)">
+    <rect x="6" y="12" width="52" height="34" rx="3" fill="url(#a)"/>
+    <rect x="9" y="15" width="46" height="26" rx="1.5" fill="url(#b)"/>
+    <circle cx="32" cy="28" r="8" fill="url(#c)" opacity=".9"/>
+    <circle cx="32" cy="28" r="3" fill="#e0e7ff" fill-opacity=".9"/>
+    <rect x="28" y="46" width="8" height="3" rx="1" fill="#64748b"/>
+    <rect x="22" y="49" width="20" height="4" rx="1" fill="#94a3b8"/>
+  </g>
+</svg>

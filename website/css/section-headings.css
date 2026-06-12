@@ -1,0 +1,144 @@
+/* Titres de section animés (entrée + reflet + ligne) — réutilisable sur toute la page d’accueil */
+
+.section-head {
+  text-align: center;
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0;
+  transform: translateY(22px);
+  filter: blur(4px);
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.7s ease;
+}
+
+.section-head.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+/* Alignement début de ligne (hero : gauche en LTR, droite en RTL) */
+.section-head--left {
+  text-align: start;
+  margin-left: 0;
+  margin-right: 0;
+  max-width: none;
+}
+
+.section-head__title {
+  margin: 0;
+  font-size: clamp(1.15rem, 2.8vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+  color: #0f172a;
+  background: linear-gradient(120deg, #0f172a 0%, #0f172a 42%, #4f46e5 50%, #0f172a 58%, #0f172a 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: section-head-shine 5s ease-in-out infinite;
+}
+
+.section-head.is-visible .section-head__title {
+  animation-play-state: running;
+}
+
+/* Hero — titre principal */
+.section-head__title--display {
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  max-width: 680px;
+}
+
+/* Savoir-faire — titre large */
+.section-head__title--promo {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+/* Activités */
+.section-head__title--activities {
+  font-size: clamp(26px, 3.5vw, 36px);
+  letter-spacing: -0.03em;
+}
+
+@keyframes section-head-shine {
+  0%,
+  100% {
+    background-position: 100% center;
+  }
+  50% {
+    background-position: 0% center;
+  }
+}
+
+.section-head__line {
+  height: 3px;
+  width: min(280px, 70%);
+  margin: 20px auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #4f46e5, #6366f1, #4f46e5, transparent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+.section-head--left .section-head__line {
+  margin-inline-start: 0;
+  margin-inline-end: auto;
+}
+
+.section-head__line--tight {
+  margin-top: 16px;
+}
+
+.section-head.is-visible .section-head__line {
+  transform: scaleX(1);
+}
+
+/* Titre « matières » — page d’accueil (même gabarit que Savoir-faire) */
+.matieres-home {
+  padding: 72px 24px 64px;
+  background: #fff;
+}
+
+.matieres-home-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.matieres-home-header {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.matieres-home-title {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-head {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+
+  .section-head__title {
+    color: #0f172a;
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    animation: none;
+  }
+
+  .section-head__line {
+    transform: scaleX(1);
+    transition: none;
+  }
+}

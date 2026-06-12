@@ -1,0 +1,1385 @@
+{
+  "app": {
+    "name": "ProfExcellent",
+    "loading": "Chargement...",
+    "error": {
+      "generic": "Une erreur est survenue",
+      "network": "Problème de connexion",
+      "server": "Erreur serveur",
+      "permission_denied": "Vous n'avez pas l'autorisation d'accéder à ce contenu",
+      "permission_denied_hint": "Contactez l'administrateur de votre établissement si vous avez besoin d'un accès.",
+      "server_support": "Nous n'avons pas pu traiter cette demande",
+      "server_support_detail": "Réessayez plus tard ou contactez le support si le problème persiste."
+    },
+    "offline_cache_banner": "Données enregistrées affichées — reconnectez-vous pour actualiser",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "all": "Tous",
+    "active": "Actif",
+    "inactive": "Inactif",
+    "yes": "Oui",
+    "no": "Non",
+    "back": "Retour",
+    "next": "Suivant",
+    "done": "Terminé",
+    "camera": "Appareil photo",
+    "gallery": "Galerie",
+    "empty": {
+      "title": "Aucune donnée",
+      "subtitle": "Il n'y a rien à afficher pour le moment"
+    }
+  },
+  "auth": {
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "forgot_password": "Mot de passe oublié",
+    "login_title": "Bienvenue",
+    "login_subtitle": "Connectez-vous à votre espace",
+    "sign_in": "Se connecter",
+    "or_continue": "ou continuer avec",
+    "tagline": "Plateforme éducative tout-en-un",
+    "send_code": "Envoyer le code",
+    "otp_label": "Code à 6 chiffres",
+    "new_password": "Nouveau mot de passe",
+    "confirm_password": "Confirmer le mot de passe",
+    "reset_success": "Mot de passe mis à jour",
+    "reset_success_subtitle": "Vous pouvez maintenant vous connecter avec votre nouveau mot de passe.",
+    "recovery_title": "Réinitialiser le mot de passe",
+    "recovery_subtitle": "Saisissez votre e-mail pour recevoir un code",
+    "recovery_step_otp": "Saisissez le code envoyé par e-mail",
+    "recovery_step_password": "Choisissez un nouveau mot de passe sécurisé",
+    "code_sent_hint": "Si un compte existe, vous recevrez un code sous peu.",
+    "email_required": "L'e-mail est requis",
+    "invalid_email": "Saisissez une adresse e-mail valide",
+    "otp_required": "Le code est requis",
+    "otp_invalid_length": "Saisissez le code à 6 chiffres",
+    "password_min": "Au moins 8 caractères",
+    "password_mismatch": "Les mots de passe ne correspondent pas",
+    "back_to_login": "Retour à la connexion",
+    "resend_code": "Renvoyer le code",
+    "session_expired": "Session expirée — veuillez vous reconnecter"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "students": "Élèves",
+    "teachers": "Enseignants",
+    "attendance": "Présences",
+    "exams": "Examens",
+    "fees": "Frais",
+    "library": "Bibliothèque",
+    "chat": "Messages",
+    "settings": "Paramètres",
+    "notifications": "Notifications",
+    "schools": "Écoles",
+    "subscriptions": "Abonnements",
+    "analytics": "Analytique",
+    "courses": "Cours",
+    "schedule": "Emploi du temps",
+    "grades": "Notes",
+    "more": "Plus",
+    "my_students": "Mes élèves",
+    "academic": "Académique",
+    "timetable": "Emploi du temps"
+  },
+  "roles": {
+    "super_admin": "Super admin",
+    "school_admin": "Admin école",
+    "teacher": "Enseignant",
+    "student": "Élève",
+    "parent": "Parent",
+    "staff": "Personnel"
+  },
+  "dashboard": {
+    "shell_title": "Espace {role}",
+    "welcome": "Bienvenue dans l’espace {role}",
+    "open_prof": "Espace école ProfExcellent"
+  },
+  "students": {
+    "title": "Élèves",
+    "add_manual": "Ajouter manuellement",
+    "import_file": "Importer un fichier",
+    "my_students": "Mes élèves",
+    "add_new": "Nouvel élève",
+    "search_placeholder": "Rechercher un élève...",
+    "filter": {
+      "all": "Tous",
+      "active": "Actifs",
+      "inactive": "Inactifs",
+      "by_class": "Par classe"
+    },
+    "status": {
+      "graduated": "Diplômé"
+    },
+    "document": {
+      "birth_cert": "Acte de naissance",
+      "id": "Pièce d’identité",
+      "photo": "Photo",
+      "other": "Autre"
+    },
+    "empty": {
+      "title": "Aucun élève",
+      "subtitle": "Ajoutez ou importez des élèves"
+    },
+    "import": {
+      "title": "Importer des élèves",
+      "preview": "Aperçu",
+      "success": "{count} élèves importés",
+      "errors": "{count} lignes en erreur",
+      "csv_only": "Veuillez sélectionner un fichier CSV pour l’aperçu."
+    },
+    "detail": {
+      "tabs": {
+        "info": "Infos",
+        "parent": "Parents",
+        "documents": "Documents",
+        "history": "Historique"
+      },
+      "download_id_card": "Télécharger la carte élève",
+      "enrollment": "Inscription",
+      "updated": "Dernière mise à jour"
+    },
+    "form": {
+      "section": {
+        "photo": "Photo",
+        "personal": "Informations personnelles",
+        "parent": "Parents",
+        "class": "Classe",
+        "documents": "Documents"
+      },
+      "first_name": "Prénom",
+      "last_name": "Nom",
+      "gender": "Genre",
+      "gender_male": "Garçon",
+      "gender_female": "Fille",
+      "dob": "Date de naissance",
+      "address": "Adresse",
+      "medical_notes": "Notes médicales",
+      "father_name": "Nom du père",
+      "mother_name": "Nom de la mère",
+      "phone_primary": "Téléphone principal",
+      "phone_secondary": "Téléphone secondaire",
+      "parent_email": "E-mail parent",
+      "occupation": "Profession",
+      "class_label": "Classe",
+      "academic_year": "Année scolaire",
+      "save": "Enregistrer l'élève"
+    },
+    "delete": {
+      "confirm": {
+        "title": "Supprimer l'élève ?",
+        "message": "Cette action peut être annulée côté serveur."
+      },
+      "success": "Élève supprimé"
+    },
+    "create": {
+      "success": "Élève créé"
+    },
+    "update": {
+      "success": "Élève mis à jour"
+    }
+  },
+  "classes": {
+    "title": "Classes",
+    "add": "Nouvelle classe",
+    "empty": "Aucune classe"
+  },
+  "timetable": {
+    "title": "Emploi du temps",
+    "week_view": "Semaine",
+    "day_view": "Jour",
+    "no_class": "Aucun cours",
+    "add_slot": "Ajouter un créneau",
+    "edit_slot": "Modifier le créneau",
+    "delete_slot": "Supprimer le créneau",
+    "export_pdf": "Exporter en PDF",
+    "conflict": {
+      "title": "Conflit d’emploi du temps",
+      "teacher_busy": "L’enseignant est déjà occupé",
+      "room_busy": "La salle est déjà réservée",
+      "class_busy": "La classe a déjà un cours"
+    },
+    "slot": {
+      "day": "Jour",
+      "start_time": "Heure de début",
+      "end_time": "Heure de fin",
+      "subject": "Matière",
+      "teacher": "Enseignant",
+      "room": "Salle"
+    },
+    "substitution": {
+      "title": "Remplacements",
+      "assign": "Remplaçant",
+      "reason": "Motif",
+      "notify_sent": "Notification envoyée au remplaçant (FCM)"
+    }
+  },
+  "subjects": {
+    "title": "Matières",
+    "name": "Nom",
+    "code": "Code",
+    "description": "Description",
+    "add": "Ajouter une matière",
+    "color": "Couleur",
+    "empty": "Aucune matière"
+  },
+  "rooms": {
+    "title": "Salles",
+    "add": "Ajouter une salle",
+    "capacity": "Capacité",
+    "type_label": "Type",
+    "floor": "Étage",
+    "building": "Bâtiment",
+    "empty": "Aucune salle",
+    "type": {
+      "classroom": "Classe",
+      "lab": "Laboratoire",
+      "gym": "Gymnase",
+      "library": "Bibliothèque"
+    }
+  },
+  "days": {
+    "monday": "Lun",
+    "tuesday": "Mar",
+    "wednesday": "Mer",
+    "thursday": "Jeu",
+    "friday": "Ven",
+    "saturday": "Sam"
+  },
+  "attendance": {
+    "title": "Présences",
+    "mark": "Faire l’appel",
+    "mark_all_present": "Marquer tous présents",
+    "submit": "Valider l’appel",
+    "session": {
+      "open": "Ouvrir une séance",
+      "already_marked": "Déjà pointé"
+    },
+    "status": {
+      "present": "Présent",
+      "absent": "Absent",
+      "late": "Retard",
+      "excused": "Excusé"
+    },
+    "arrival_time": "Heure d’arrivée",
+    "excuse_reason": "Motif",
+    "summary": {
+      "present_count": "Présents : {count}",
+      "absent_count": "Absents : {count}",
+      "late_count": "Retards : {count}"
+    },
+    "confirm": {
+      "title": "Valider l’appel ?",
+      "message": "Les parents des absents seront notifiés."
+    },
+    "success": {
+      "marked": "Présences enregistrées",
+      "parents_notified": "{count} parents notifiés"
+    },
+    "calendar": {
+      "title": "Calendrier de présence"
+    },
+    "statistics": {
+      "rate": "Taux de présence",
+      "total_absent": "Absences totales",
+      "total_late": "Retards totaux",
+      "trend": "Tendance"
+    },
+    "at_risk": {
+      "title": "Élèves à risque",
+      "below_threshold": "Sous le seuil"
+    },
+    "report": {
+      "title": "Rapport de présence",
+      "export_pdf": "Exporter PDF",
+      "export_excel": "Exporter Excel",
+      "class_comparison": "Comparaison des classes",
+      "most_absent": "Les plus absents"
+    },
+    "threshold": {
+      "alert": "Attention : présence faible"
+    },
+    "notification_sent": "Notification envoyée aux parents",
+    "history": {
+      "title": "Historique"
+    },
+    "select_class": "Choisir une classe",
+    "no_session": "Aucune séance à cette date",
+    "classes_pending": "Classes non pointées aujourd’hui",
+    "today_rate": "Taux de présence du jour",
+    "export_opened": "Export ouvert",
+    "excel_unavailable": "Export Excel indisponible"
+  },
+  "exams": {
+    "title": "Examens",
+    "schedule": "Planifier",
+    "upcoming": "À venir",
+    "completed": "Terminés",
+    "pending_grades": "Notes à saisir",
+    "type": {
+      "exam": "Examen",
+      "quiz": "Quiz",
+      "homework": "Devoir",
+      "oral": "Oral",
+      "project": "Projet"
+    },
+    "status": {
+      "scheduled": "Planifié",
+      "ongoing": "En cours",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    },
+    "form": {
+      "subject": "Matière",
+      "type": "Type",
+      "class": "Classe",
+      "date": "Date",
+      "time": "Heure",
+      "room": "Salle",
+      "duration": "Durée (min)",
+      "max_score": "Note max",
+      "weight": "Coefficient %",
+      "period": "Période"
+    },
+    "marks": {
+      "title": "Saisie des notes",
+      "enter": "Saisir les notes",
+      "save_draft": "Enregistrer le brouillon",
+      "publish": {
+        "label": "Publier",
+        "confirm": "Publier les résultats ?",
+        "notify_count": "{count} élèves et parents seront notifiés"
+      },
+      "absent": "Absent",
+      "comment": "Commentaire",
+      "progress": "{done} / {total} notés"
+    },
+    "list": {
+      "empty": "Aucun examen",
+      "enter_marks": "Saisir les notes",
+      "student_count": "{count} élèves"
+    },
+    "draft_saved": "Brouillon enregistré localement"
+  },
+  "gradebook": {
+    "title": "Bulletin",
+    "average": "Moyenne",
+    "rank": "Rang",
+    "trend": {
+      "up": "En hausse",
+      "down": "En baisse",
+      "stable": "Stable"
+    },
+    "subject": {
+      "detail": "Détail matière"
+    },
+    "class": {
+      "title": "Bulletin de classe",
+      "pass_rate": "Taux de réussite",
+      "highest": "Meilleure note",
+      "lowest": "Note la plus basse"
+    },
+    "export_pdf": "Exporter PDF",
+    "export_excel": "Exporter Excel",
+    "labels": {
+      "excellent": "Excellent",
+      "good": "Bien",
+      "average": "Moyen",
+      "fail": "Insuffisant"
+    },
+    "empty": "Aucune note",
+    "upcoming_exams": "Examens à venir",
+    "overall": "Moyenne générale"
+  },
+  "periods": {
+    "title": "Périodes",
+    "semester": "Semestre",
+    "trimester": "Trimestre",
+    "add": "Ajouter une période"
+  },
+  "dashboard_cards": {
+    "student_timetable": "Mon emploi du temps",
+    "parent_timetable": "Emploi du temps",
+    "teacher_today_call": "Appel du jour",
+    "admin_attendance": "Présences du jour",
+    "student_attendance_month": "Présence du mois",
+    "parent_calendar": "Voir le calendrier",
+    "parent_today_status": "Aujourd’hui",
+    "admin_pass_rates": "Taux de réussite par classe",
+    "student_grades": "Mes notes",
+    "parent_grades": "Notes de l’enfant",
+    "next_exam": "Prochain examen",
+    "pending_marks": "Notes à saisir"
+  },
+  "teachers": {
+    "title": "Enseignants",
+    "add": "Ajouter un enseignant",
+    "edit": "Modifier l'enseignant",
+    "delete": {
+      "confirm": {
+        "title": "Supprimer l'enseignant ?",
+        "message": "L'enseignant sera désactivé."
+      },
+      "success": "Enseignant supprimé"
+    },
+    "search": "Rechercher un enseignant...",
+    "filter": {
+      "all": "Tous",
+      "active": "Actifs",
+      "on_leave": "En congé",
+      "inactive": "Inactifs"
+    },
+    "employee_id": "Matricule",
+    "specialization": "Spécialisation",
+    "experience": "Expérience (ans)",
+    "contract_type": "Type de contrat",
+    "contract": {
+      "permanent": "Titulaire",
+      "contract": "Contractuel",
+      "part_time": "Temps partiel"
+    },
+    "join_date": "Date d'embauche",
+    "bio": "Biographie",
+    "empty": {
+      "title": "Aucun enseignant",
+      "subtitle": "Ajoutez votre premier enseignant"
+    },
+    "tabs": {
+      "profile": "Profil",
+      "classes": "Classes",
+      "stats": "Statistiques",
+      "documents": "Documents"
+    },
+    "assignments": {
+      "title": "Gestion des affectations",
+      "manage": "Gérer les affectations",
+      "subject": "Matière",
+      "classes": "Classes",
+      "save": "Enregistrer les affectations",
+      "empty": "Aucune affectation pour cette année"
+    },
+    "performance": {
+      "rating": "évaluations",
+      "students_count": "Élèves enseignés",
+      "classes_count": "Classes",
+      "exam_completion": "Taux de correction",
+      "attendance_rate": "Taux de présence"
+    },
+    "documents": {
+      "cv": "CV",
+      "diploma": "Diplôme",
+      "contract": "Contrat",
+      "id": "Pièce d'identité",
+      "other": "Autre",
+      "upload": "Téléverser un document",
+      "empty": "Aucun document téléversé"
+    },
+    "portal": {
+      "title": "Mon espace",
+      "my_classes": "Mes classes",
+      "my_students": "Mes élèves",
+      "my_schedule": "Mon emploi du temps",
+      "my_performance": "Mes statistiques"
+    },
+    "form": {
+      "account_section": "Compte utilisateur",
+      "professional_section": "Profil professionnel",
+      "subjects_section": "Matières enseignées",
+      "password_auto_generated": "Un mot de passe sera généré automatiquement et envoyé par e-mail."
+    },
+    "create": {
+      "success": "Enseignant créé"
+    },
+    "update": {
+      "success": "Enseignant mis à jour"
+    }
+  },
+  "hr": {
+    "title": "RH",
+    "staff": {
+      "title": "Personnel",
+      "add": "Ajouter un agent",
+      "edit": "Modifier l'agent",
+      "delete": {
+        "confirm": {
+          "title": "Supprimer l'agent ?",
+          "message": "L'agent sera désactivé."
+        },
+        "success": "Agent supprimé"
+      },
+      "search": "Rechercher le personnel...",
+      "employee_id": "Matricule",
+      "job_title": "Poste",
+      "department": {
+        "administration": "Administration",
+        "accounting": "Comptabilité",
+        "maintenance": "Maintenance",
+        "security": "Sécurité",
+        "canteen": "Cantine",
+        "other": "Autre"
+      },
+      "empty": {
+        "title": "Aucun agent",
+        "subtitle": "Ajoutez votre premier agent"
+      },
+      "create": {
+        "success": "Agent créé"
+      },
+      "update": {
+        "success": "Agent mis à jour"
+      }
+    },
+    "attendance": {
+      "title": "Présences",
+      "date": "Date",
+      "mark_all_present": "Tout présent",
+      "already_marked": "Présences déjà enregistrées pour cette date",
+      "saved": "Présences enregistrées",
+      "employee_type": {
+        "all": "Tous",
+        "staff": "Personnel",
+        "teachers": "Enseignants"
+      }
+    },
+    "leave": {
+      "title": "Congés",
+      "request": "Demander un congé",
+      "history": "Historique des congés",
+      "submitted": "Demande de congé soumise",
+      "approved": "Demande approuvée",
+      "rejected": "Demande rejetée",
+      "select_type": "Veuillez sélectionner un type de congé",
+      "select_dates": "Veuillez sélectionner les dates",
+      "days_calculated": "Jours calculés",
+      "empty": {
+        "subtitle": "Aucune demande de congé"
+      },
+      "type": {
+        "annual": "Congé annuel",
+        "sick": "Congé maladie",
+        "maternity": "Congé maternité",
+        "paternity": "Congé paternité",
+        "emergency": "Congé d'urgence",
+        "unpaid": "Congé sans solde"
+      },
+      "balance": {
+        "entitled": "Droit",
+        "used": "Utilisé",
+        "remaining": "Restant"
+      },
+      "status": {
+        "pending": "En attente",
+        "approved": "Approuvé",
+        "rejected": "Rejeté",
+        "cancelled": "Annulé"
+      },
+      "review": {
+        "approve": "Approuver",
+        "reject": "Rejeter",
+        "note": "Note de révision"
+      }
+    },
+    "payroll": {
+      "title": "Paie",
+      "run": "Lancer la paie",
+      "run_preview": "Générer la paie pour",
+      "run_confirm": "Confirmer",
+      "run_success": "Paie générée",
+      "history": "Historique de paie",
+      "approve": "Approuver",
+      "approve_success": "Paie approuvée",
+      "send_all": "Envoyer les fiches de paie",
+      "send_all_confirm": "fiches de paie seront envoyées par email",
+      "sent_success": "Fiches de paie envoyées",
+      "status": {
+        "draft": "Brouillon",
+        "approved": "Approuvé",
+        "paid": "Payé"
+      },
+      "total_gross": "Brut",
+      "total_deductions": "Retenues",
+      "total_net": "Net",
+      "empty": {
+        "title": "Aucun calcul de paie",
+        "subtitle": "Lancez le calcul pour générer les fiches"
+      }
+    },
+    "payslip": {
+      "title": "Fiches de paie",
+      "download": "Téléchargement de la fiche…",
+      "share": "Partage de la fiche…",
+      "earnings": "Gains",
+      "deductions": "Retenues",
+      "net_salary": "Salaire Net",
+      "working_days": "Jours ouvrés",
+      "present_days": "Jours présents",
+      "absent_days": "Jours absents",
+      "empty": "Aucune fiche de paie disponible"
+    },
+    "salary": {
+      "structure": "Structure salariale",
+      "structure_created": "Structure salariale créée",
+      "base": "Salaire de base",
+      "components": "Composantes",
+      "add_component": "Ajouter une composante",
+      "no_components": "Aucune composante définie",
+      "empty": {
+        "title": "Aucune structure salariale",
+        "subtitle": "Créez une structure salariale"
+      },
+      "component": {
+        "fixed": "Montant fixe",
+        "percentage": "Pourcentage du salaire de base",
+        "earning": "Gain",
+        "deduction": "Retenue"
+      }
+    }
+  },
+  "admissions": {
+    "title": "Candidatures",
+    "dashboard": "Tableau de bord des admissions",
+    "search": "Rechercher par nom ou numéro…",
+    "open": "Inscriptions ouvertes",
+    "closed": "Inscriptions fermées",
+    "empty": {
+      "title": "Aucune candidature",
+      "subtitle": "Aucune candidature pour le moment"
+    },
+    "applicant": "Informations élève",
+    "previous_school": "École précédente",
+    "medical": "Santé & besoins spéciaux",
+    "medical_notes": "Notes médicales",
+    "special_needs": "Besoins spéciaux",
+    "occupation": "Profession",
+    "referral_source": "Comment avez-vous connu l'école ?",
+    "app_number": "Numéro de dossier",
+    "applied_for": "Classe demandée",
+    "days_ago": "j",
+    "status_updated": "Statut mis à jour",
+    "docs": {
+      "checklist": "Documents requis",
+      "empty": "Aucun document téléversé",
+      "upload": "Téléverser"
+    },
+    "doc_type": {
+      "birth_cert": "Acte de naissance",
+      "report_card": "Bulletin scolaire",
+      "photo": "Photo d'identité",
+      "id": "Pièce d'identité",
+      "medical": "Certificat médical",
+      "other": "Autre"
+    },
+    "stats": {
+      "total": "Total",
+      "under_review": "En révision",
+      "interviews": "Entretiens",
+      "accepted": "Acceptés",
+      "rejected": "Rejetés",
+      "enrolled": "Inscrits"
+    },
+    "status": {
+      "submitted": "Soumis",
+      "under_review": "En révision",
+      "interview_scheduled": "Entretien planifié",
+      "accepted": "Accepté",
+      "rejected": "Rejeté",
+      "enrolled": "Inscrit",
+      "waitlisted": "Liste d'attente"
+    },
+    "tabs": {
+      "dossier": "Dossier",
+      "documents": "Documents",
+      "interview": "Entretien",
+      "decision": "Décision"
+    },
+    "interview": {
+      "schedule": "Planifier l'entretien",
+      "scheduled": "Entretien planifié",
+      "history": "Historique des entretiens",
+      "location": "Lieu",
+      "notes": "Notes",
+      "record_result": "Enregistrer le résultat",
+      "result_recorded": "Résultat enregistré",
+      "result": {
+        "pending": "En attente",
+        "passed": "Réussi",
+        "failed": "Échoué"
+      }
+    },
+    "decision": {
+      "title": "Décision",
+      "accept": "Accepter",
+      "reject": "Rejeter",
+      "waitlist": "Liste d'attente",
+      "reason": "Motif",
+      "assign_class": "Classe assignée",
+      "saved": "Décision enregistrée",
+      "preview_accept": "Un email de félicitations sera envoyé aux parents.",
+      "preview_reject": "Un email de rejet sera envoyé aux parents.",
+      "preview_waitlist": "L'élève sera ajouté à la liste d'attente.",
+      "accepted": "Accepté",
+      "rejected": "Rejeté",
+      "waitlisted": "Liste d'attente"
+    },
+    "enroll": {
+      "button": "Inscrire l'élève",
+      "confirm": "Confirmer l'inscription ? Un compte étudiant sera créé.",
+      "success": "Élève inscrit avec succès"
+    },
+    "letter": {
+      "download": "Télécharger la lettre"
+    },
+    "public": {
+      "title": "Inscription en ligne",
+      "step1": "Élève",
+      "step2": "Parents",
+      "step3": "Documents",
+      "step4": "Confirmation",
+      "success": {
+        "title": "Candidature soumise !",
+        "app_number": "Votre numéro de dossier :",
+        "message": "Nous vous contacterons sous 48h pour confirmer votre dossier."
+      },
+      "referral": {
+        "online": "En ligne",
+        "walk_in": "Visite directe",
+        "referral": "Recommandation",
+        "social": "Réseaux sociaux"
+      }
+    }
+  },
+  "chat": {
+    "title": "Messages",
+    "new_chat": "Nouvelle conversation",
+    "search_placeholder": "Rechercher…",
+    "empty": {
+      "title": "Aucun message",
+      "subtitle": "Commencez une conversation"
+    },
+    "message": {
+      "deleted": "Message supprimé",
+      "copy": "Copier",
+      "delete": "Supprimer"
+    },
+    "type": {
+      "text": "Texte",
+      "image": "Image",
+      "file": "Fichier"
+    },
+    "input": {
+      "placeholder": "Écrire un message…",
+      "send": "Envoyer",
+      "attach": "Joindre"
+    },
+    "group": {
+      "create": "Créer un chat de classe",
+      "class_chat": "Chat de classe"
+    },
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "unread": "Non lu",
+    "read": "Lu",
+    "new_group": "Nouveau groupe",
+    "now": "Maintenant",
+    "min_ago": "min",
+    "h_ago": "h",
+    "d_ago": "j"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "mark_all_read": "Tout lire",
+    "empty": {
+      "title": "Aucune notification",
+      "subtitle": "Vous êtes à jour !"
+    },
+    "group": {
+      "today": "Aujourd'hui",
+      "this_week": "Cette semaine",
+      "older": "Plus ancien"
+    },
+    "types": {
+      "attendance_absent": "Absence",
+      "exam_result": "Résultat d'examen",
+      "fee_due": "Frais à payer",
+      "fee_overdue": "Frais en retard",
+      "new_message": "Nouveau message",
+      "announcement": "Annonce",
+      "leave_approved": "Congé approuvé",
+      "leave_rejected": "Congé refusé",
+      "admission_update": "Mise à jour admission",
+      "report_card": "Bulletin scolaire"
+    }
+  },
+  "announcements": {
+    "title": "Annonces",
+    "create": "Créer une annonce",
+    "body": "Contenu",
+    "image_url": "URL de l'image (optionnel)",
+    "target": {
+      "all": "Toute l'école",
+      "role": "Par rôle",
+      "class": "Par classe"
+    },
+    "target_role_value": "Rôle cible",
+    "target_class_value": "Classe cible",
+    "priority": {
+      "title": "Priorité",
+      "normal": "Normal",
+      "high": "Élevée",
+      "urgent": "Urgente"
+    },
+    "publish": {
+      "confirm": "Publier et envoyer aux destinataires ?",
+      "recipients": "destinataires"
+    },
+    "draft": "Brouillon",
+    "archive": "Archiver",
+    "expires_at": "Expire le",
+    "empty": {
+      "title": "Aucune annonce",
+      "subtitle": "Aucune annonce publiée"
+    }
+  },
+  "notification_prefs": {
+    "title": "Préférences de notifications",
+    "channel": {
+      "fcm": "Push",
+      "sms": "SMS",
+      "email": "Email"
+    },
+    "events": {
+      "attendance_absent": "Absence",
+      "exam_result": "Résultats",
+      "fee_due": "Frais",
+      "new_message": "Messages",
+      "announcement": "Annonces",
+      "leave_approved": "Congés",
+      "admission_update": "Admissions",
+      "report_card": "Bulletins"
+    },
+    "save": "Enregistrer"
+  },
+  "library": {
+    "title": "Bibliothèque",
+    "catalog": "Catalogue",
+    "empty": {
+      "title": "Aucun livre",
+      "subtitle": "Ajoutez des livres au catalogue"
+    },
+    "stats": {
+      "total": "Livres",
+      "available": "Disponibles",
+      "issued": "Empruntés",
+      "overdue": "En retard"
+    },
+    "book": {
+      "title": "Titre",
+      "author": "Auteur",
+      "publisher": "Éditeur",
+      "isbn": "ISBN",
+      "edition": "Édition",
+      "year": "Année",
+      "language": "Langue",
+      "shelf": "Étagère",
+      "copies_total": "Total exemplaires",
+      "copies_available": "disponibles",
+      "description": "Description",
+      "digital": "Numérique",
+      "digital_url": "URL du livre numérique",
+      "cover_url": "URL de couverture",
+      "read_online": "Lire en ligne",
+      "add": "Ajouter un livre",
+      "edit": "Modifier le livre",
+      "search": "Rechercher un livre…",
+      "delete_confirm": "Confirmer la suppression de ce livre ?",
+      "deleted": "Livre supprimé",
+      "status": {
+        "discontinued": "Hors catalogue"
+      },
+      "availability": {
+        "available": "Disponible",
+        "all_issued": "Tous empruntés",
+        "digital": "Numérique"
+      }
+    },
+    "section": {
+      "identification": "Identification",
+      "classification": "Classification",
+      "cover": "Couverture",
+      "description": "Description"
+    },
+    "issue": {
+      "title": "Emprunter",
+      "book_search": "Rechercher un livre",
+      "scan_qr": "Scanner QR",
+      "borrower": "Emprunteur",
+      "borrower_type": {
+        "student": "Élève",
+        "staff": "Personnel"
+      },
+      "due_date": "Date de retour",
+      "success": "Livre emprunté avec succès",
+      "limit_reached": "Limite d'emprunts atteinte",
+      "not_available": "Livre non disponible"
+    },
+    "return": {
+      "title": "Retourner",
+      "search_borrower": "Rechercher emprunteur…",
+      "condition": {
+        "good": "Bon état",
+        "damaged": "Endommagé",
+        "lost": "Perdu"
+      },
+      "fine": "Amende",
+      "fine_paid": "Amende payée",
+      "success": "Retour enregistré"
+    },
+    "overdue": {
+      "title": "Livres en retard",
+      "days": "j de retard",
+      "fine_accrued": "Amende cumulée",
+      "send_reminder": "Rappel",
+      "send_all_reminders": "Envoyer rappels",
+      "reminder_sent": "Rappel envoyé",
+      "all_reminders_sent": "Tous les rappels envoyés",
+      "empty": "Aucun retard",
+      "empty_subtitle": "Tous les livres sont rendus à temps"
+    },
+    "history": {
+      "title": "Historique",
+      "current": "Emprunts en cours",
+      "empty": "Aucun emprunt",
+      "empty_subtitle": "Aucun emprunt pour cet utilisateur"
+    },
+    "categories": {
+      "title": "Catégories",
+      "add": "Ajouter une catégorie"
+    },
+    "settings": {
+      "title": "Paramètres bibliothèque",
+      "max_student": "Livres max / élève",
+      "max_staff": "Livres max / personnel",
+      "loan_days": "Durée d'emprunt (jours)",
+      "fine_per_day": "Amende par jour",
+      "reminder_days": "Rappel avant échéance (jours)"
+    }
+  },
+  "academic_years": {
+    "title": "Années académiques",
+    "add": "Ajouter une année",
+    "edit": "Modifier l'année",
+    "current": "Actuelle",
+    "name": "Nom de l'année (ex : 2025-2026)",
+    "start": "Date de début",
+    "end": "Date de fin",
+    "set_current": "Définir comme actuelle",
+    "set_current_success": "Année académique mise à jour",
+    "empty": "Aucune année académique",
+    "enrollment_open": "Inscriptions ouvertes",
+    "enrollment_updated": "Statut des inscriptions mis à jour",
+    "capacity": "Capacité maximale"
+  },
+  "inventory": {
+    "title": "Inventaire",
+    "tabs": {
+      "assets": "Équipements",
+      "stock": "Stock",
+      "maintenance": "Maintenance"
+    }
+  },
+  "assets": {
+    "title": "Équipements",
+    "add": "Ajouter un équipement",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "search": "Rechercher un équipement...",
+    "code": "Code équipement",
+    "brand": "Marque",
+    "model": "Modèle",
+    "serial": "Numéro de série",
+    "purchase_date": "Date d'achat",
+    "purchase_price": "Prix d'achat",
+    "current_value": "Valeur actuelle",
+    "supplier": "Fournisseur",
+    "location": "Localisation",
+    "location_room": "Salle",
+    "location_building": "Bâtiment",
+    "assigned_to": "Assigné à",
+    "unassigned": "Non assigné",
+    "warranty": "Garantie",
+    "warranty_expired": "EXPIRÉE",
+    "warranty_days_remaining": "jours restants",
+    "assign": {
+      "title": "Assigner",
+      "to_user": "À un utilisateur",
+      "to_room": "À une salle",
+      "confirm": "Confirmer l'assignation"
+    },
+    "condition": {
+      "excellent": "Excellent",
+      "good": "Bon",
+      "fair": "Passable",
+      "needs_repair": "Réparation",
+      "damaged": "Endommagé",
+      "disposed": "Mis au rebut"
+    },
+    "status": {
+      "available": "Disponible",
+      "in_use": "En service",
+      "under_maintenance": "En maintenance",
+      "disposed": "Hors service"
+    },
+    "qr": {
+      "show": "Afficher le QR code",
+      "scan": "Scanner un QR code"
+    },
+    "maintenance_history": "Historique maintenance",
+    "empty": {
+      "title": "Aucun équipement",
+      "subtitle": "Ajoutez des équipements à l'inventaire"
+    }
+  },
+  "stock": {
+    "title": "Stock",
+    "add": "Ajouter un article",
+    "edit": "Modifier l'article",
+    "search": "Rechercher un article...",
+    "item_code": "Code article",
+    "unit": {
+      "piece": "Pièce",
+      "box": "Boîte",
+      "ream": "Rame",
+      "litre": "Litre",
+      "kg": "Kg",
+      "other": "Autre"
+    },
+    "quantity_current": "Quantité actuelle",
+    "quantity_minimum": "Quantité minimale",
+    "quantity_reorder": "Quantité de réapprovisionnement",
+    "unit_price": "Prix unitaire",
+    "shelf": "Emplacement",
+    "low_stock_alert": "Stock faible",
+    "low_stock_count": "Articles en stock faible",
+    "value_total": "Valeur totale du stock",
+    "transaction": {
+      "title": "Transactions",
+      "in": "Entrée",
+      "out": "Sortie",
+      "adjustment": "Ajustement",
+      "return": "Retour",
+      "quantity_after": "Quantité après transaction",
+      "warning_below_min": "La quantité sera inférieure au minimum",
+      "error_negative": "La quantité ne peut pas être négative",
+      "reason": "Raison",
+      "reference": "Référence",
+      "success": "Transaction enregistrée"
+    },
+    "empty": {
+      "title": "Aucun article en stock",
+      "subtitle": "Ajoutez des articles à votre stock"
+    }
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "new_request": "Nouvelle demande",
+    "asset": "Équipement",
+    "issue": "Description du problème",
+    "assigned_to": "Assigné à",
+    "estimated_cost": "Coût estimé",
+    "actual_cost": "Coût réel",
+    "resolve": {
+      "success": "Maintenance résolue"
+    },
+    "resolve_confirm": "Confirmer la résolution",
+    "resolution_notes": "Notes de résolution",
+    "final_condition": "État final",
+    "priority": {
+      "low": "Faible",
+      "medium": "Moyen",
+      "high": "Élevé",
+      "critical": "Critique"
+    },
+    "status": {
+      "pending": "En attente",
+      "in_progress": "En cours",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    },
+    "empty": {
+      "title": "Aucune demande",
+      "subtitle": "Aucune demande de maintenance en cours"
+    },
+    "create": {
+      "success": "Demande de maintenance créée"
+    }
+  },
+  "subscription": {
+    "title": "Mon abonnement",
+    "current_plan": "Plan actuel",
+    "status": {
+      "active": "Actif",
+      "trial": "Essai gratuit",
+      "expired": "Expiré",
+      "suspended": "Suspendu"
+    },
+    "expires_on": "Expire le",
+    "days_remaining": "jours restants",
+    "upgrade": "Mettre à niveau",
+    "renew": "Renouveler",
+    "contact_support": "Contacter le support",
+    "usage": {
+      "students": "Élèves",
+      "teachers": "Enseignants",
+      "storage": "Stockage"
+    },
+    "billing": {
+      "monthly": "Mensuel",
+      "annual": "Annuel",
+      "annual_discount": "2 mois offerts"
+    },
+    "payment": {
+      "card": "Carte bancaire",
+      "paypal": "PayPal",
+      "bank": "Virement bancaire"
+    },
+    "confirm": "Confirmer l'abonnement",
+    "success": {
+      "title": "Abonnement activé !",
+      "message": "Votre abonnement a été activé avec succès."
+    },
+    "invoice": {
+      "title": "Factures",
+      "download": "Télécharger",
+      "status": {
+        "paid": "Payée",
+        "pending": "En attente",
+        "overdue": "En retard",
+        "cancelled": "Annulée"
+      }
+    },
+    "banner": {
+      "trial": "Essai gratuit",
+      "expiring": "Votre abonnement expire dans",
+      "expired": "Abonnement expiré. Accès limité.",
+      "renew_cta": "Renouveler"
+    }
+  },
+  "plans": {
+    "title": "Plans",
+    "choose": "Choisir",
+    "current": "Actuel",
+    "popular": "Populaire",
+    "unlimited": "Illimité",
+    "per_month": "/ mois",
+    "per_year": "/ an",
+    "features": "Fonctionnalités incluses",
+    "limits": {
+      "students": "Élèves max",
+      "teachers": "Enseignants max",
+      "storage": "Stockage"
+    },
+    "feature": {
+      "attendance": "Présences",
+      "timetable": "Emploi du temps",
+      "exams": "Examens",
+      "report_cards": "Bulletins",
+      "fees": "Paiements",
+      "hr": "RH / Paie",
+      "library": "Bibliothèque",
+      "inventory": "Inventaire",
+      "chat": "Messagerie",
+      "ai": "Analyses IA",
+      "admissions": "Admissions",
+      "lms": "Cours en ligne"
+    }
+  },
+  "feature_gate": {
+    "locked": "Fonctionnalité verrouillée",
+    "available_in": "Disponible dans le plan Pro et supérieur",
+    "upgrade_now": "Mettre à niveau"
+  },
+  "analytics": {
+    "title": "Analytique IA",
+    "empty": "Aucune donnée analytique disponible",
+    "hero": {
+      "title": "Insights scolaires propulsés par l'IA",
+      "subtitle": "Suivez les tendances, générez des rapports et interrogez l'assistant."
+    },
+    "kpi": {
+      "students": "Élèves",
+      "teachers": "Enseignants",
+      "attendance": "Présence",
+      "exams": "Moyenne examens",
+      "fees": "Taux de recouvrement",
+      "risks": "Risques actifs"
+    },
+    "trend": {
+      "title": "Tendance de présence"
+    },
+    "risks": {
+      "title": "Alertes risques IA",
+      "empty": "Aucun signal de risque détecté",
+      "low": "Faible",
+      "medium": "Moyen",
+      "high": "Élevé"
+    },
+    "reports": {
+      "title": "Rapports générés",
+      "empty": "Aucun rapport généré pour le moment"
+    },
+    "report": {
+      "detail": "Détail du rapport",
+      "summary": "Résumé exécutif",
+      "recommendations": "Recommandations",
+      "status": {
+        "queued": "En file",
+        "processing": "En traitement",
+        "ready": "Prêt",
+        "failed": "Échec"
+      }
+    },
+    "generate": {
+      "title": "Générer un rapport IA",
+      "cta": "Générer",
+      "focus_areas": "Axes d'analyse"
+    },
+    "period": {
+      "weekly": "Hebdomadaire",
+      "monthly": "Mensuel",
+      "quarterly": "Trimestriel",
+      "yearly": "Annuel",
+      "custom": "Personnalisé",
+      "start": "Date début",
+      "end": "Date fin"
+    },
+    "generation": {
+      "in_progress": "Génération du rapport IA en cours",
+      "subtitle": "Construction des tendances, signaux de risque et recommandations stratégiques.",
+      "started": "Génération lancée avec succès",
+      "failed": "Échec de la génération du rapport"
+    },
+    "chat": {
+      "title": "Assistant IA",
+      "ai": "Assistant IA",
+      "empty": "Commencez par poser une question sur les données de votre école.",
+      "placeholder": "Posez votre question à l'assistant...",
+      "generating": "Génération de la réponse",
+      "generating_subtitle": "Analyse du contexte de vos données et préparation des recommandations."
+    }
+  },
+  "super_admin": {
+    "title": "Super Administrateur",
+    "dashboard": "Tableau de bord",
+    "schools": {
+      "title": "Écoles",
+      "suspend": "Suspendre",
+      "activate": "Activer",
+      "delete": "Supprimer l'école",
+      "delete_confirm": "Êtes-vous sûr de vouloir supprimer cette école ?",
+      "change_plan": "Changer de plan",
+      "manual_sub": "Abonnement manuel"
+    },
+    "revenue": {
+      "title": "Revenus",
+      "mrr": "MRR",
+      "arr": "ARR",
+      "churn": "Churn",
+      "growth": "Croissance"
+    },
+    "plans": {
+      "title": "Gestion des plans",
+      "add": "Nouveau plan",
+      "archive": "Archiver le plan"
+    },
+    "subscriptions": {
+      "title": "Abonnements",
+      "extend": "Prolonger",
+      "manual": "Abonnement manuel",
+      "expiring_soon": "expirent dans 7 jours"
+    },
+    "usage": {
+      "students": "Élèves",
+      "teachers": "Enseignants",
+      "storage": "Stockage utilisé",
+      "active_users": "Utilisateurs actifs aujourd'hui"
+    }
+  },
+  "fees_module": {
+    "title": "Frais",
+    "list": "Comptes de frais",
+    "student_detail": "Frais de l'élève",
+    "student": "Élève",
+    "class_label": "Classe",
+    "balance": "Solde",
+    "total_due": "Total dû",
+    "total_paid": "Total payé",
+    "status_label": "Statut",
+    "actions": "Actions",
+    "view": "Voir",
+    "charges": "Charges",
+    "payment_history": "Historique des paiements",
+    "record_payment": "Enregistrer un paiement",
+    "amount": "Montant",
+    "amount_required": "Le montant est requis",
+    "amount_invalid": "Saisissez un montant valide",
+    "method": "Méthode",
+    "reference": "Référence",
+    "notes": "Notes",
+    "invoice": "Facture / reçu",
+    "receipt_no": "N° de reçu",
+    "date": "Date",
+    "payment_saved": "Paiement enregistré",
+    "search_hint": "Rechercher un élève…",
+    "amount_over_max": "Le montant ne peut pas dépasser le solde restant",
+    "remaining_balance": "Solde restant : {amount} {currency}",
+    "page_info": "Page {current} / {total}",
+    "page_prev": "Page précédente",
+    "page_next": "Page suivante",
+    "preview_pdf": "Aperçu PDF",
+    "share_pdf": "Partager le PDF",
+    "empty": "Aucun compte de frais",
+    "error_load": "Impossible de charger les frais",
+    "load_more": "Charger plus",
+    "status": {
+      "paid": "Payé",
+      "pending": "En attente",
+      "overdue": "En retard",
+      "partial": "Partiel"
+    },
+    "payment_methods": {
+      "cash": "Espèces",
+      "card": "Carte",
+      "transfer": "Virement",
+      "bank_transfer": "Virement bancaire",
+      "check": "Chèque"
+    }
+  },
+  "school_admin_more": {
+    "title": "Plus",
+    "section_school": "École",
+    "section_app": "Application",
+    "profile": "Profil",
+    "school_info": "Informations de l'établissement",
+    "school_info_sub": "Nom, adresse et contacts",
+    "coming_school": "L'édition du profil établissement sera disponible prochainement.",
+    "users": "Gestion des utilisateurs",
+    "users_sub": "Enseignants et personnel",
+    "theme": "Thème clair",
+    "theme_sub": "Activez le mode sombre depuis l'application principale ou ici",
+    "language": "Langue",
+    "subscription": "Abonnement et facturation",
+    "coming": "Bientôt"
+  },
+  "student_courses": {
+    "title": "Vos cours",
+    "subtitle": "Les cours et supports sont gérés dans l'application principale. Utilisez le tableau de bord ou retournez à l'accueil LMS depuis le menu."
+  }
+}

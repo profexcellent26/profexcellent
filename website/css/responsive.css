@@ -1,0 +1,107 @@
+@media (max-width: 1024px) {
+  .header-actions .outline-btn {
+    display: none;
+  }
+
+  .hero-content .section-head__title--display {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 56px;
+  }
+
+  .site-header {
+    height: 56px;
+  }
+
+  .header-inner {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .mobile-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    background: #fff;
+  }
+
+  .logo-desktop {
+    display: none;
+  }
+
+  .logo-mobile {
+    display: block;
+  }
+
+  .main-nav,
+  .header-actions .outline-btn,
+  .header-actions .language-selector,
+  .header-actions .user-menu {
+    display: none;
+  }
+
+  .header-actions {
+    margin-left: auto;
+    gap: 4px;
+  }
+
+  .help-panel {
+    width: 100%;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding-top: 16px;
+  }
+
+  .hero-image {
+    order: -1;
+    max-height: 300px;
+    justify-content: center;
+  }
+
+  .hero-image .hero-img {
+    width: 100%;
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-content {
+    margin-top: 24px;
+    padding-top: 0;
+  }
+
+  .hero-content .section-head__title--display {
+    font-size: 32px;
+  }
+
+  .hero-content .section-head p {
+    font-size: 16px;
+  }
+
+  .hero-cards {
+    grid-template-columns: 1fr;
+    margin-top: 12px;
+    padding-bottom: 24px;
+  }
+
+  .card-students,
+  .card-teachers {
+    padding: 24px;
+  }
+
+  .search-suggestions {
+    padding-top: 0;
+  }
+}

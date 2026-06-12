@@ -1,0 +1,3456 @@
+{
+  "app": {
+    "name": "ProfExcellent",
+    "loading": "جاري التحميل...",
+    "error": {
+      "generic": "حدث خطأ",
+      "network": "خطأ في الشبكة",
+      "server": "خطأ في الخادم",
+      "permission_denied": "ليس لديك صلاحية لعرض هذا المحتوى",
+      "permission_denied_hint": "تواصل مع مسؤول المدرسة إذا كنت بحاجة إلى صلاحية.",
+      "server_support": "تعذّر إكمال الطلب",
+      "server_support_detail": "يرجى المحاولة لاحقاً أو التواصل مع الدعم إذا استمرت المشكلة."
+    },
+    "offline_cache_banner": "عرض بيانات محفوظة — اتصل بالإنترنت للتحديث",
+    "retry": "إعادة المحاولة",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "add": "إضافة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "all": "الكل",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "yes": "نعم",
+    "no": "لا",
+    "back": "رجوع",
+    "next": "التالي",
+    "done": "تم",
+    "camera": "الكاميرا",
+    "gallery": "المعرض",
+    "empty": {
+      "title": "لا توجد بيانات",
+      "subtitle": "لا يوجد شيء لعرضه حالياً"
+    }
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "forgot_password": "نسيت كلمة المرور",
+    "login_title": "مرحباً",
+    "login_subtitle": "سجّل الدخول إلى مساحتك",
+    "login_split_subtitle": "يرجى إدخال بيانات الاعتماد",
+    "hero_headline": "مؤسستك في متناول يديك دائماً",
+    "hero_body": "سجّل الدخول للوصول إلى مساحتك وإدارة مركزك بسهولة.",
+    "hero_feature_1": "إدارة المتعلمين والمعلمين",
+    "hero_feature_2": "جداول الحضور والمواعيد في مكان واحد",
+    "hero_feature_3": "إشعارات فورية",
+    "hero_feature_4": "يعمل على الجوال وسطح المكتب",
+    "remember_me": "تذكرني",
+    "copyright": "جميع الحقوق محفوظة © {year} — {app}",
+    "email_placeholder": "example@email.com",
+    "sign_in": "دخول",
+    "or_continue": "أو تابع باستخدام",
+    "tagline": "منصة تعليمية متكاملة",
+    "send_code": "إرسال الرمز",
+    "otp_label": "رمز مكوّن من 6 أرقام",
+    "new_password": "كلمة مرور جديدة",
+    "confirm_password": "تأكيد كلمة المرور",
+    "reset_success": "تم تحديث كلمة المرور",
+    "reset_success_subtitle": "يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة.",
+    "recovery_title": "إعادة تعيين كلمة المرور",
+    "recovery_subtitle": "أدخل بريدك الإلكتروني لاستلام رمز التحقق",
+    "recovery_step_otp": "أدخل الرمز الذي أرسلناه إلى بريدك",
+    "recovery_step_password": "اختر كلمة مرور جديدة قوية",
+    "code_sent_hint": "إذا وُجد حساب لهذا العنوان، ستصلك رسالة قريباً.",
+    "email_required": "البريد الإلكتروني مطلوب",
+    "invalid_email": "أدخل بريداً إلكترونياً صالحاً",
+    "otp_required": "الرمز مطلوب",
+    "otp_invalid_length": "أدخل الرمز المكوّن من 6 أرقام",
+    "password_min": "استخدم 8 أحرف على الأقل",
+    "password_mismatch": "كلمتا المرور غير متطابقتين",
+    "back_to_login": "العودة لتسجيل الدخول",
+    "resend_code": "إعادة إرسال الرمز",
+    "session_expired": "انتهت الجلسة — يرجى تسجيل الدخول مجدداً"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "students": "الطلاب",
+    "teachers": "المعلمون",
+    "attendance": "الحضور",
+    "exams": "الامتحانات",
+    "fees": "الرسوم",
+    "library": "المكتبة",
+    "chat": "الدردشة",
+    "settings": "الإعدادات",
+    "notifications": "الإشعارات",
+    "schools": "المدارس",
+    "subscriptions": "الاشتراكات",
+    "analytics": "التحليلات",
+    "courses": "الدورات",
+    "schedule": "الجدول",
+    "grades": "الدرجات",
+    "more": "المزيد",
+    "my_students": "طلابي",
+    "academic": "أكاديمي",
+    "timetable": "الجدول الزمني"
+  },
+  "roles": {
+    "super_admin": "مشرف عام",
+    "school_admin": "مدير المدرسة",
+    "teacher": "معلم",
+    "student": "طالب",
+    "parent": "ولي الأمر",
+    "staff": "موظف"
+  },
+  "dashboard": {
+    "shell_title": "مساحة {role}",
+    "welcome": "مرحباً بك في مساحة {role}",
+    "open_prof": "مساحة المدرسة ProfExcellent"
+  },
+  "students": {
+    "title": "الطلاب",
+    "add_manual": "إضافة يدوية",
+    "import_file": "استيراد ملف",
+    "my_students": "طلابي",
+    "add_new": "طالب جديد",
+    "search_placeholder": "ابحث عن طالب...",
+    "filter": {
+      "all": "الكل",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "by_class": "حسب الصف"
+    },
+    "status": {
+      "graduated": "متخرج"
+    },
+    "document": {
+      "birth_cert": "شهادة الميلاد",
+      "id": "إثبات الهوية",
+      "photo": "صورة",
+      "other": "أخرى"
+    },
+    "empty": {
+      "title": "لا يوجد طلاب",
+      "subtitle": "أضف أو استورد الطلاب"
+    },
+    "import": {
+      "title": "استيراد الطلاب",
+      "preview": "معاينة",
+      "success": "تم استيراد {count} طالباً",
+      "errors": "{count} صفوف بها أخطاء",
+      "csv_only": "يرجى اختيار ملف CSV للمعاينة."
+    },
+    "detail": {
+      "tabs": {
+        "info": "معلومات",
+        "parent": "أولياء الأمور",
+        "documents": "مستندات",
+        "history": "السجل"
+      },
+      "download_id_card": "تحميل بطاقة الطالب",
+      "enrollment": "التسجيل",
+      "updated": "آخر تحديث"
+    },
+    "form": {
+      "section": {
+        "photo": "الصورة",
+        "personal": "المعلومات الشخصية",
+        "parent": "أولياء الأمور",
+        "class": "الصف",
+        "documents": "المستندات"
+      },
+      "first_name": "الاسم الأول",
+      "last_name": "اسم العائلة",
+      "gender": "الجنس",
+      "gender_male": "ذكر",
+      "gender_female": "أنثى",
+      "dob": "تاريخ الميلاد",
+      "address": "العنوان",
+      "medical_notes": "ملاحظات طبية",
+      "father_name": "اسم الأب",
+      "mother_name": "اسم الأم",
+      "phone_primary": "الهاتف الأساسي",
+      "phone_secondary": "الهاتف الثانوي",
+      "parent_email": "بريد ولي الأمر",
+      "occupation": "المهنة",
+      "class_label": "الصف",
+      "academic_year": "السنة الدراسية",
+      "save": "حفظ الطالب"
+    },
+    "delete": {
+      "confirm": {
+        "title": "حذف الطالب؟",
+        "message": "قد يكون قابلاً للاستعادة من الخادم."
+      },
+      "success": "تم حذف الطالب"
+    },
+    "create": {
+      "success": "تم إنشاء الطالب"
+    },
+    "update": {
+      "success": "تم تحديث الطالب"
+    }
+  },
+  "classes": {
+    "title": "الصفوف",
+    "add": "صف جديد",
+    "empty": "لا توجد صفوف"
+  },
+  "timetable": {
+    "title": "الجدول الزمني",
+    "week_view": "أسبوع",
+    "day_view": "يوم",
+    "no_class": "لا حصة",
+    "add_slot": "إضافة حصة",
+    "edit_slot": "تعديل الحصة",
+    "delete_slot": "حذف الحصة",
+    "export_pdf": "تصدير PDF",
+    "conflict": {
+      "title": "تعارض في الجدول",
+      "teacher_busy": "المعلم مشغول",
+      "room_busy": "القاعة محجوزة",
+      "class_busy": "الصف لديه حصة أخرى"
+    },
+    "slot": {
+      "day": "اليوم",
+      "start_time": "بداية",
+      "end_time": "نهاية",
+      "subject": "المادة",
+      "teacher": "المعلم",
+      "room": "القاعة"
+    },
+    "substitution": {
+      "title": "الإحلال",
+      "assign": "المعوض",
+      "reason": "السبب",
+      "notify_sent": "تم إشعار المعوض (FCM)"
+    }
+  },
+  "subjects": {
+    "title": "المواد",
+    "name": "الاسم",
+    "code": "الرمز",
+    "description": "الوصف",
+    "add": "إضافة مادة",
+    "color": "اللون",
+    "empty": "لا مواد"
+  },
+  "rooms": {
+    "title": "القاعات",
+    "add": "إضافة قاعة",
+    "capacity": "السعة",
+    "type_label": "النوع",
+    "floor": "الطابق",
+    "building": "المبنى",
+    "empty": "لا قاعات",
+    "type": {
+      "classroom": "صف دراسي",
+      "lab": "مختبر",
+      "gym": "صالة رياضية",
+      "library": "مكتبة"
+    }
+  },
+  "days": {
+    "monday": "الإثنين",
+    "tuesday": "الثلاثاء",
+    "wednesday": "الأربعاء",
+    "thursday": "الخميس",
+    "friday": "الجمعة",
+    "saturday": "السبت"
+  },
+  "attendance": {
+    "title": "الحضور",
+    "mark": "تسجيل الحضور",
+    "mark_all_present": "تعليم الكل حاضراً",
+    "submit": "إرسال الحضور",
+    "session": {
+      "open": "فتح جلسة",
+      "already_marked": "تم التسجيل مسبقاً"
+    },
+    "status": {
+      "present": "حاضر",
+      "absent": "غائب",
+      "late": "متأخر",
+      "excused": "معذور"
+    },
+    "arrival_time": "وقت الوصول",
+    "excuse_reason": "السبب",
+    "summary": {
+      "present_count": "حاضر: {count}",
+      "absent_count": "غائب: {count}",
+      "late_count": "متأخر: {count}"
+    },
+    "confirm": {
+      "title": "إرسال الحضور؟",
+      "message": "سيتم إشعار أولياء أمور الغائبين."
+    },
+    "success": {
+      "marked": "تم حفظ الحضور",
+      "parents_notified": "تم إشعار {count} ولي أمر"
+    },
+    "calendar": {
+      "title": "تقويم الحضور"
+    },
+    "statistics": {
+      "rate": "نسبة الحضور",
+      "total_absent": "إجمالي الغياب",
+      "total_late": "إجمالي التأخر",
+      "trend": "الاتجاه"
+    },
+    "at_risk": {
+      "title": "طلاب معرّضون",
+      "below_threshold": "دون الحد الأدنى"
+    },
+    "report": {
+      "title": "تقرير الحضور",
+      "export_pdf": "تصدير PDF",
+      "export_excel": "تصدير Excel",
+      "class_comparison": "مقارنة الصفوف",
+      "most_absent": "الأكثر غياباً"
+    },
+    "threshold": {
+      "alert": "تنبيه: حضور منخفض"
+    },
+    "notification_sent": "تم إشعار أولياء الأمور",
+    "history": {
+      "title": "السجل"
+    },
+    "select_class": "اختر صفاً",
+    "no_session": "لا جلسة لهذا التاريخ",
+    "classes_pending": "صفوف لم يُسجّل حضورها اليوم",
+    "today_rate": "نسبة الحضور اليوم",
+    "export_opened": "تم فتح التصدير",
+    "excel_unavailable": "تصدير Excel غير متاح"
+  },
+  "exams": {
+    "title": "الامتحانات",
+    "schedule": "جدولة",
+    "upcoming": "قادمة",
+    "completed": "مكتملة",
+    "pending_grades": "درجات بانتظار الإدخال",
+    "type": {
+      "exam": "امتحان",
+      "quiz": "اختبار قصير",
+      "homework": "واجب",
+      "oral": "شفهي",
+      "project": "مشروع"
+    },
+    "status": {
+      "scheduled": "مجدول",
+      "ongoing": "جاري",
+      "completed": "مكتمل",
+      "cancelled": "ملغى"
+    },
+    "form": {
+      "subject": "المادة",
+      "type": "النوع",
+      "class": "الصف",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "room": "القاعة",
+      "duration": "المدة (د)",
+      "max_score": "الدرجة القصوى",
+      "weight": "الوزن %",
+      "period": "الفترة"
+    },
+    "marks": {
+      "title": "إدخال الدرجات",
+      "enter": "إدخال الدرجات",
+      "save_draft": "حفظ مسودة",
+      "publish": {
+        "label": "نشر",
+        "confirm": "نشر النتائج؟",
+        "notify_count": "سيتم إشعار {count} طالباً وولي أمر"
+      },
+      "absent": "غائب",
+      "comment": "تعليق",
+      "progress": "{done} / {total} مُقيَّم"
+    },
+    "list": {
+      "empty": "لا امتحانات",
+      "enter_marks": "إدخال الدرجات",
+      "student_count": "{count} طالب"
+    },
+    "draft_saved": "تم حفظ المسودة محلياً"
+  },
+  "gradebook": {
+    "title": "سجل الدرجات",
+    "average": "المعدل",
+    "rank": "الترتيب",
+    "trend": {
+      "up": "تحسن",
+      "down": "تراجع",
+      "stable": "مستقر"
+    },
+    "subject": {
+      "detail": "تفاصيل المادة"
+    },
+    "class": {
+      "title": "سجل الصف",
+      "pass_rate": "نسبة النجاح",
+      "highest": "أعلى درجة",
+      "lowest": "أدنى درجة"
+    },
+    "export_pdf": "تصدير PDF",
+    "export_excel": "تصدير Excel",
+    "labels": {
+      "excellent": "ممتاز",
+      "good": "جيد",
+      "average": "مقبول",
+      "fail": "راسب"
+    },
+    "empty": "لا بيانات درجات",
+    "upcoming_exams": "امتحانات قادمة",
+    "overall": "المعدل العام"
+  },
+  "periods": {
+    "title": "الفترات",
+    "semester": "فصل دراسي",
+    "trimester": "ثلث",
+    "add": "إضافة فترة"
+  },
+  "dashboard_cards": {
+    "student_timetable": "جدولي",
+    "parent_timetable": "الجدول الزمني",
+    "teacher_today_call": "حضور اليوم",
+    "admin_attendance": "حضور اليوم",
+    "student_attendance_month": "حضور هذا الشهر",
+    "parent_calendar": "عرض التقويم",
+    "parent_today_status": "اليوم",
+    "admin_pass_rates": "نسب نجاح الصفوف",
+    "student_grades": "درجاتي",
+    "parent_grades": "درجات الطفل",
+    "next_exam": "الامتحان القادم",
+    "pending_marks": "درجات بانتظار الإدخال"
+  },
+  "teachers": {
+    "title": "المعلمون",
+    "add": "إضافة معلم",
+    "edit": "تعديل المعلم",
+    "delete": {
+      "confirm": {
+        "title": "حذف المعلم؟",
+        "message": "سيتم تعطيل حساب المعلم."
+      },
+      "success": "تم حذف المعلم"
+    },
+    "search": "ابحث عن معلم...",
+    "filter": {
+      "all": "الكل",
+      "active": "نشطون",
+      "on_leave": "في إجازة",
+      "inactive": "غير نشطين"
+    },
+    "employee_id": "رقم الموظف",
+    "specialization": "التخصص",
+    "experience": "الخبرة (سنوات)",
+    "contract_type": "نوع العقد",
+    "contract": {
+      "permanent": "دائم",
+      "contract": "متعاقد",
+      "part_time": "دوام جزئي"
+    },
+    "join_date": "تاريخ التعيين",
+    "bio": "السيرة الذاتية",
+    "empty": {
+      "title": "لا يوجد معلمون",
+      "subtitle": "أضف أول معلم"
+    },
+    "tabs": {
+      "profile": "الملف الشخصي",
+      "classes": "الصفوف",
+      "stats": "الإحصاءات",
+      "documents": "المستندات"
+    },
+    "assignments": {
+      "title": "إدارة التكليفات",
+      "manage": "إدارة التكليفات",
+      "subject": "المادة",
+      "classes": "الصفوف",
+      "save": "حفظ التكليفات",
+      "empty": "لا تكليفات لهذه السنة"
+    },
+    "performance": {
+      "rating": "تقييمات",
+      "students_count": "الطلاب المُدرَّسون",
+      "classes_count": "الصفوف",
+      "exam_completion": "معدل التصحيح",
+      "attendance_rate": "نسبة الحضور"
+    },
+    "documents": {
+      "cv": "السيرة الذاتية",
+      "diploma": "الشهادة",
+      "contract": "العقد",
+      "id": "إثبات الهوية",
+      "other": "أخرى",
+      "upload": "رفع مستند",
+      "empty": "لم يتم رفع أي مستندات"
+    },
+    "portal": {
+      "title": "بوابتي",
+      "my_classes": "صفوفي",
+      "my_students": "طلابي",
+      "my_schedule": "جدولي الزمني",
+      "my_performance": "إحصاءاتي"
+    },
+    "form": {
+      "account_section": "حساب المستخدم",
+      "professional_section": "الملف المهني",
+      "subjects_section": "المواد المُدرَّسة",
+      "password_auto_generated": "سيتم توليد كلمة المرور تلقائياً وإرسالها بالبريد الإلكتروني."
+    },
+    "create": {
+      "success": "تم إنشاء المعلم"
+    },
+    "update": {
+      "success": "تم تحديث المعلم"
+    }
+  },
+  "hr": {
+    "title": "الموارد البشرية",
+    "staff": {
+      "title": "الموظفون",
+      "add": "إضافة موظف",
+      "edit": "تعديل الموظف",
+      "delete": {
+        "confirm": {
+          "title": "حذف الموظف؟",
+          "message": "سيتم تعطيل حساب الموظف."
+        },
+        "success": "تم حذف الموظف"
+      },
+      "search": "البحث عن موظف...",
+      "employee_id": "رقم الموظف",
+      "job_title": "المسمى الوظيفي",
+      "department": {
+        "administration": "الإدارة",
+        "accounting": "المحاسبة",
+        "maintenance": "الصيانة",
+        "security": "الأمن",
+        "canteen": "المطعم",
+        "other": "أخرى"
+      },
+      "empty": {
+        "title": "لا يوجد موظفون",
+        "subtitle": "أضف أول موظف"
+      },
+      "create": {
+        "success": "تم إنشاء الموظف"
+      },
+      "update": {
+        "success": "تم تحديث الموظف"
+      }
+    },
+    "attendance": {
+      "title": "الحضور",
+      "date": "التاريخ",
+      "mark_all_present": "تسجيل الحضور للجميع",
+      "already_marked": "تم تسجيل الحضور بالفعل لهذا التاريخ",
+      "saved": "تم حفظ سجل الحضور",
+      "employee_type": {
+        "all": "الكل",
+        "staff": "الموظفون",
+        "teachers": "المعلمون"
+      }
+    },
+    "leave": {
+      "title": "الإجازات",
+      "request": "طلب إجازة",
+      "history": "سجل الإجازات",
+      "submitted": "تم تقديم طلب الإجازة",
+      "approved": "تمت الموافقة على الطلب",
+      "rejected": "تم رفض الطلب",
+      "select_type": "يرجى اختيار نوع الإجازة",
+      "select_dates": "يرجى تحديد التواريخ",
+      "days_calculated": "إجمالي الأيام",
+      "empty": {
+        "subtitle": "لا توجد طلبات إجازة"
+      },
+      "type": {
+        "annual": "إجازة سنوية",
+        "sick": "إجازة مرضية",
+        "maternity": "إجازة أمومة",
+        "paternity": "إجازة أبوة",
+        "emergency": "إجازة طارئة",
+        "unpaid": "إجازة بدون راتب"
+      },
+      "balance": {
+        "entitled": "المستحق",
+        "used": "المستخدم",
+        "remaining": "المتبقي"
+      },
+      "status": {
+        "pending": "قيد الانتظار",
+        "approved": "موافق عليه",
+        "rejected": "مرفوض",
+        "cancelled": "ملغى"
+      },
+      "review": {
+        "approve": "موافقة",
+        "reject": "رفض",
+        "note": "ملاحظة المراجعة"
+      }
+    },
+    "payroll": {
+      "title": "الرواتب",
+      "run": "تشغيل الرواتب",
+      "run_preview": "إنشاء الرواتب لشهر",
+      "run_confirm": "تأكيد",
+      "run_success": "تم إنشاء الرواتب",
+      "history": "سجل الرواتب",
+      "approve": "اعتماد",
+      "approve_success": "تم اعتماد الرواتب",
+      "send_all": "إرسال قصاصات الراتب",
+      "send_all_confirm": "قصاصة راتب سيتم إرسالها بالبريد الإلكتروني",
+      "sent_success": "تم إرسال قصاصات الراتب",
+      "status": {
+        "draft": "مسودة",
+        "approved": "معتمد",
+        "paid": "مدفوع"
+      },
+      "total_gross": "الإجمالي",
+      "total_deductions": "الخصومات",
+      "total_net": "الصافي",
+      "empty": {
+        "title": "لا يوجد سجل رواتب",
+        "subtitle": "قم بتشغيل الرواتب لإنشاء القصاصات"
+      }
+    },
+    "payslip": {
+      "title": "قصاصات الراتب",
+      "download": "جاري التحميل...",
+      "share": "جاري المشاركة...",
+      "earnings": "الاستحقاقات",
+      "deductions": "الخصومات",
+      "net_salary": "صافي الراتب",
+      "working_days": "أيام العمل",
+      "present_days": "أيام الحضور",
+      "absent_days": "أيام الغياب",
+      "empty": "لا توجد قصاصات راتب"
+    },
+    "salary": {
+      "structure": "هيكل الراتب",
+      "structure_created": "تم إنشاء هيكل الراتب",
+      "base": "الراتب الأساسي",
+      "components": "المكونات",
+      "add_component": "إضافة مكون",
+      "no_components": "لا توجد مكونات محددة",
+      "empty": {
+        "title": "لا توجد هياكل رواتب",
+        "subtitle": "أنشئ هيكل راتب"
+      },
+      "component": {
+        "fixed": "مبلغ ثابت",
+        "percentage": "نسبة مئوية من الأساسي",
+        "earning": "استحقاق",
+        "deduction": "خصم"
+      }
+    }
+  },
+  "admissions": {
+    "title": "طلبات القبول",
+    "dashboard": "لوحة تحكم القبول",
+    "search": "البحث بالاسم أو الرقم…",
+    "open": "التسجيل مفتوح",
+    "closed": "التسجيل مغلق",
+    "empty": {
+      "title": "لا توجد طلبات",
+      "subtitle": "لا توجد طلبات حتى الآن"
+    },
+    "applicant": "معلومات الطالب",
+    "previous_school": "المدرسة السابقة",
+    "medical": "الصحة والاحتياجات الخاصة",
+    "medical_notes": "ملاحظات طبية",
+    "special_needs": "الاحتياجات الخاصة",
+    "occupation": "المهنة",
+    "referral_source": "كيف عرفت عن المدرسة؟",
+    "app_number": "رقم الملف",
+    "applied_for": "الصف المطلوب",
+    "days_ago": "ي",
+    "status_updated": "تم تحديث الحالة",
+    "docs": {
+      "checklist": "الوثائق المطلوبة",
+      "empty": "لم يتم رفع أي وثيقة",
+      "upload": "رفع"
+    },
+    "doc_type": {
+      "birth_cert": "شهادة الميلاد",
+      "report_card": "كشف الدرجات",
+      "photo": "صورة شخصية",
+      "id": "وثيقة هوية",
+      "medical": "شهادة طبية",
+      "other": "أخرى"
+    },
+    "stats": {
+      "total": "المجموع",
+      "under_review": "قيد المراجعة",
+      "interviews": "المقابلات",
+      "accepted": "مقبول",
+      "rejected": "مرفوض",
+      "enrolled": "مسجل"
+    },
+    "status": {
+      "submitted": "مُقدَّم",
+      "under_review": "قيد المراجعة",
+      "interview_scheduled": "موعد مقابلة",
+      "accepted": "مقبول",
+      "rejected": "مرفوض",
+      "enrolled": "مسجل",
+      "waitlisted": "قائمة الانتظار"
+    },
+    "tabs": {
+      "dossier": "الملف",
+      "documents": "الوثائق",
+      "interview": "المقابلة",
+      "decision": "القرار"
+    },
+    "interview": {
+      "schedule": "جدولة مقابلة",
+      "scheduled": "تم جدولة المقابلة",
+      "history": "سجل المقابلات",
+      "location": "المكان",
+      "notes": "ملاحظات",
+      "record_result": "تسجيل النتيجة",
+      "result_recorded": "تم تسجيل النتيجة",
+      "result": {
+        "pending": "في الانتظار",
+        "passed": "ناجح",
+        "failed": "راسب"
+      }
+    },
+    "decision": {
+      "title": "القرار",
+      "accept": "قبول",
+      "reject": "رفض",
+      "waitlist": "قائمة انتظار",
+      "reason": "السبب",
+      "assign_class": "الصف المخصص",
+      "saved": "تم حفظ القرار",
+      "preview_accept": "سيتم إرسال بريد تهنئة لأولياء الأمور.",
+      "preview_reject": "سيتم إرسال بريد رفض لأولياء الأمور.",
+      "preview_waitlist": "سيضاف الطالب إلى قائمة الانتظار.",
+      "accepted": "مقبول",
+      "rejected": "مرفوض",
+      "waitlisted": "قائمة الانتظار"
+    },
+    "enroll": {
+      "button": "تسجيل الطالب",
+      "confirm": "تأكيد التسجيل؟ سيتم إنشاء حساب طالب.",
+      "success": "تم تسجيل الطالب بنجاح"
+    },
+    "letter": {
+      "download": "تنزيل الخطاب"
+    },
+    "public": {
+      "title": "التسجيل الإلكتروني",
+      "step1": "الطالب",
+      "step2": "الوالدان",
+      "step3": "الوثائق",
+      "step4": "التأكيد",
+      "success": {
+        "title": "تم إرسال الطلب!",
+        "app_number": "رقم ملفك:",
+        "message": "سنتواصل معك خلال 48 ساعة لتأكيد ملفك."
+      },
+      "referral": {
+        "online": "عبر الإنترنت",
+        "walk_in": "زيارة مباشرة",
+        "referral": "توصية",
+        "social": "وسائل التواصل"
+      }
+    }
+  },
+  "chat": {
+    "title": "الرسائل",
+    "new_chat": "محادثة جديدة",
+    "search_placeholder": "بحث…",
+    "empty": {
+      "title": "لا رسائل",
+      "subtitle": "ابدأ محادثة"
+    },
+    "message": {
+      "deleted": "تم حذف الرسالة",
+      "copy": "نسخ",
+      "delete": "حذف"
+    },
+    "type": {
+      "text": "نص",
+      "image": "صورة",
+      "file": "ملف"
+    },
+    "input": {
+      "placeholder": "اكتب رسالة…",
+      "send": "إرسال",
+      "attach": "إرفاق"
+    },
+    "group": {
+      "create": "إنشاء دردشة فصل",
+      "class_chat": "دردشة الفصل"
+    },
+    "online": "متصل",
+    "offline": "غير متصل",
+    "unread": "غير مقروء",
+    "read": "مقروء",
+    "new_group": "مجموعة جديدة",
+    "now": "الآن",
+    "min_ago": "د",
+    "h_ago": "س",
+    "d_ago": "ي"
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "mark_all_read": "قراءة الكل",
+    "empty": {
+      "title": "لا إشعارات",
+      "subtitle": "أنت محدّث!"
+    },
+    "group": {
+      "today": "اليوم",
+      "this_week": "هذا الأسبوع",
+      "older": "أقدم"
+    },
+    "types": {
+      "attendance_absent": "غياب",
+      "exam_result": "نتيجة امتحان",
+      "fee_due": "رسوم مستحقة",
+      "fee_overdue": "رسوم متأخرة",
+      "new_message": "رسالة جديدة",
+      "announcement": "إعلان",
+      "leave_approved": "إجازة موافق عليها",
+      "leave_rejected": "إجازة مرفوضة",
+      "admission_update": "تحديث القبول",
+      "report_card": "بطاقة تقرير"
+    }
+  },
+  "announcements": {
+    "title": "الإعلانات",
+    "create": "إنشاء إعلان",
+    "body": "المحتوى",
+    "image_url": "رابط الصورة (اختياري)",
+    "target": {
+      "all": "كل المدرسة",
+      "role": "حسب الدور",
+      "class": "حسب الفصل"
+    },
+    "target_role_value": "الدور المستهدف",
+    "target_class_value": "الفصل المستهدف",
+    "priority": {
+      "title": "الأولوية",
+      "normal": "عادي",
+      "high": "مرتفع",
+      "urgent": "عاجل"
+    },
+    "publish": {
+      "confirm": "نشر وإرسال للمستهدفين؟",
+      "recipients": "مستلم"
+    },
+    "draft": "مسودة",
+    "archive": "أرشفة",
+    "expires_at": "ينتهي في",
+    "empty": {
+      "title": "لا إعلانات",
+      "subtitle": "لا توجد إعلانات منشورة"
+    }
+  },
+  "notification_prefs": {
+    "title": "تفضيلات الإشعارات",
+    "channel": {
+      "fcm": "إشعار",
+      "sms": "رسالة نصية",
+      "email": "بريد"
+    },
+    "events": {
+      "attendance_absent": "الغياب",
+      "exam_result": "النتائج",
+      "fee_due": "الرسوم",
+      "new_message": "الرسائل",
+      "announcement": "الإعلانات",
+      "leave_approved": "الإجازات",
+      "admission_update": "القبول",
+      "report_card": "الشهادات"
+    },
+    "save": "حفظ"
+  },
+  "library": {
+    "title": "المكتبة",
+    "catalog": "الفهرس",
+    "empty": {
+      "title": "لا توجد كتب",
+      "subtitle": "أضف كتباً إلى الفهرس"
+    },
+    "stats": {
+      "total": "الكتب",
+      "available": "متاح",
+      "issued": "مُعار",
+      "overdue": "متأخر"
+    },
+    "book": {
+      "title": "العنوان",
+      "author": "المؤلف",
+      "publisher": "الناشر",
+      "isbn": "ISBN",
+      "edition": "الطبعة",
+      "year": "السنة",
+      "language": "اللغة",
+      "shelf": "الرف",
+      "copies_total": "إجمالي النسخ",
+      "copies_available": "متاح",
+      "description": "الوصف",
+      "digital": "رقمي",
+      "digital_url": "رابط الكتاب الرقمي",
+      "cover_url": "رابط الغلاف",
+      "read_online": "قراءة إلكترونية",
+      "add": "إضافة كتاب",
+      "edit": "تعديل الكتاب",
+      "search": "البحث عن كتاب…",
+      "delete_confirm": "تأكيد حذف هذا الكتاب؟",
+      "deleted": "تم حذف الكتاب",
+      "status": {
+        "discontinued": "غير متاح"
+      },
+      "availability": {
+        "available": "متاح",
+        "all_issued": "كل النسخ مُعارة",
+        "digital": "رقمي"
+      }
+    },
+    "section": {
+      "identification": "التعريف",
+      "classification": "التصنيف",
+      "cover": "الغلاف",
+      "description": "الوصف"
+    },
+    "issue": {
+      "title": "إعارة",
+      "book_search": "البحث عن كتاب",
+      "scan_qr": "مسح QR",
+      "borrower": "المستعير",
+      "borrower_type": {
+        "student": "طالب",
+        "staff": "موظف"
+      },
+      "due_date": "تاريخ الإعادة",
+      "success": "تمت الإعارة بنجاح",
+      "limit_reached": "تم بلوغ حد الإعارة",
+      "not_available": "الكتاب غير متاح"
+    },
+    "return": {
+      "title": "إعادة",
+      "search_borrower": "البحث عن مستعير…",
+      "condition": {
+        "good": "جيدة",
+        "damaged": "تالف",
+        "lost": "مفقود"
+      },
+      "fine": "غرامة",
+      "fine_paid": "تم دفع الغرامة",
+      "success": "تم تسجيل الإعادة"
+    },
+    "overdue": {
+      "title": "كتب متأخرة",
+      "days": "ي تأخير",
+      "fine_accrued": "الغرامة المتراكمة",
+      "send_reminder": "تذكير",
+      "send_all_reminders": "إرسال كل التذكيرات",
+      "reminder_sent": "تم إرسال التذكير",
+      "all_reminders_sent": "تم إرسال كل التذكيرات",
+      "empty": "لا تأخيرات",
+      "empty_subtitle": "جميع الكتب مُعادة في الوقت المحدد"
+    },
+    "history": {
+      "title": "السجل",
+      "current": "الإعارات الحالية",
+      "empty": "لا إعارات",
+      "empty_subtitle": "لا توجد إعارات لهذا المستخدم"
+    },
+    "categories": {
+      "title": "الفئات",
+      "add": "إضافة فئة"
+    },
+    "settings": {
+      "title": "إعدادات المكتبة",
+      "max_student": "الحد الأقصى للطلاب",
+      "max_staff": "الحد الأقصى للموظفين",
+      "loan_days": "مدة الإعارة (أيام)",
+      "fine_per_day": "الغرامة اليومية",
+      "reminder_days": "التذكير قبل الموعد (أيام)"
+    }
+  },
+  "academic_years": {
+    "title": "السنوات الدراسية",
+    "add": "إضافة سنة دراسية",
+    "edit": "تعديل السنة",
+    "current": "الحالية",
+    "name": "اسم السنة (مثال: 2025-2026)",
+    "start": "تاريخ البداية",
+    "end": "تاريخ النهاية",
+    "set_current": "تعيين كسنة حالية",
+    "set_current_success": "تم تحديث السنة الدراسية",
+    "empty": "لا توجد سنوات دراسية",
+    "enrollment_open": "التسجيل مفتوح",
+    "enrollment_updated": "تم تحديث حالة التسجيل",
+    "capacity": "الطاقة الاستيعابية القصوى"
+  },
+  "inventory": {
+    "title": "المخزون",
+    "tabs": {
+      "assets": "الأصول",
+      "stock": "المخزن",
+      "maintenance": "الصيانة"
+    }
+  },
+  "assets": {
+    "title": "الأصول",
+    "add": "إضافة أصل",
+    "edit": "تعديل الأصل",
+    "delete": "حذف",
+    "search": "البحث عن أصل...",
+    "code": "رمز الأصل",
+    "brand": "العلامة التجارية",
+    "model": "الموديل",
+    "serial": "الرقم التسلسلي",
+    "purchase_date": "تاريخ الشراء",
+    "purchase_price": "سعر الشراء",
+    "current_value": "القيمة الحالية",
+    "supplier": "المورد",
+    "location": "الموقع",
+    "location_room": "القاعة",
+    "location_building": "المبنى",
+    "assigned_to": "مخصص لـ",
+    "unassigned": "غير مخصص",
+    "warranty": "الضمان",
+    "warranty_expired": "منتهي الصلاحية",
+    "warranty_days_remaining": "أيام متبقية",
+    "assign": {
+      "title": "تخصيص",
+      "to_user": "لمستخدم",
+      "to_room": "لقاعة",
+      "confirm": "تأكيد التخصيص"
+    },
+    "condition": {
+      "excellent": "ممتاز",
+      "good": "جيد",
+      "fair": "مقبول",
+      "needs_repair": "يحتاج إصلاح",
+      "damaged": "تالف",
+      "disposed": "خارج الخدمة"
+    },
+    "status": {
+      "available": "متاح",
+      "in_use": "قيد الاستخدام",
+      "under_maintenance": "تحت الصيانة",
+      "disposed": "مستبعد"
+    },
+    "qr": {
+      "show": "عرض رمز QR",
+      "scan": "مسح رمز QR"
+    },
+    "maintenance_history": "سجل الصيانة",
+    "empty": {
+      "title": "لا توجد أصول",
+      "subtitle": "أضف أصولاً إلى المخزون"
+    }
+  },
+  "stock": {
+    "title": "المخزن",
+    "add": "إضافة مادة",
+    "edit": "تعديل المادة",
+    "search": "البحث عن مادة...",
+    "item_code": "رمز المادة",
+    "unit": {
+      "piece": "قطعة",
+      "box": "صندوق",
+      "ream": "رزمة",
+      "litre": "لتر",
+      "kg": "كغ",
+      "other": "أخرى"
+    },
+    "quantity_current": "الكمية الحالية",
+    "quantity_minimum": "الكمية الدنيا",
+    "quantity_reorder": "كمية إعادة الطلب",
+    "unit_price": "سعر الوحدة",
+    "shelf": "الموقع",
+    "low_stock_alert": "مخزون منخفض",
+    "low_stock_count": "مواد في مخزون منخفض",
+    "value_total": "إجمالي قيمة المخزون",
+    "transaction": {
+      "title": "المعاملات",
+      "in": "وارد",
+      "out": "صادر",
+      "adjustment": "تعديل",
+      "return": "إرجاع",
+      "quantity_after": "الكمية بعد المعاملة",
+      "warning_below_min": "الكمية ستكون أقل من الحد الأدنى",
+      "error_negative": "لا يمكن أن تكون الكمية سالبة",
+      "reason": "السبب",
+      "reference": "المرجع",
+      "success": "تم تسجيل المعاملة"
+    },
+    "empty": {
+      "title": "لا توجد مواد في المخزن",
+      "subtitle": "أضف موادًا إلى مخزنك"
+    }
+  },
+  "maintenance": {
+    "title": "الصيانة",
+    "new_request": "طلب جديد",
+    "asset": "الأصل",
+    "issue": "وصف المشكلة",
+    "assigned_to": "مخصص لـ",
+    "estimated_cost": "التكلفة التقديرية",
+    "actual_cost": "التكلفة الفعلية",
+    "resolve": {
+      "success": "تم حل طلب الصيانة"
+    },
+    "resolve_confirm": "تأكيد الحل",
+    "resolution_notes": "ملاحظات الحل",
+    "final_condition": "الحالة النهائية",
+    "priority": {
+      "low": "منخفض",
+      "medium": "متوسط",
+      "high": "مرتفع",
+      "critical": "حرج"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "in_progress": "جارٍ",
+      "completed": "مكتمل",
+      "cancelled": "ملغى"
+    },
+    "empty": {
+      "title": "لا توجد طلبات",
+      "subtitle": "لا توجد طلبات صيانة معلقة"
+    },
+    "create": {
+      "success": "تم إنشاء طلب الصيانة"
+    }
+  },
+  "subscription": {
+    "title": "اشتراكي",
+    "current_plan": "الخطة الحالية",
+    "status": {
+      "active": "نشط",
+      "trial": "تجربة مجانية",
+      "expired": "منتهي",
+      "suspended": "موقوف"
+    },
+    "expires_on": "ينتهي في",
+    "days_remaining": "أيام متبقية",
+    "upgrade": "الترقية",
+    "renew": "تجديد",
+    "contact_support": "تواصل مع الدعم",
+    "usage": {
+      "students": "الطلاب",
+      "teachers": "المعلمون",
+      "storage": "التخزين"
+    },
+    "billing": {
+      "monthly": "شهري",
+      "annual": "سنوي",
+      "annual_discount": "شهران مجاناً"
+    },
+    "payment": {
+      "card": "بطاقة بنكية",
+      "paypal": "PayPal",
+      "bank": "تحويل بنكي"
+    },
+    "confirm": "تأكيد الاشتراك",
+    "success": {
+      "title": "تم تفعيل الاشتراك!",
+      "message": "تم تفعيل اشتراكك بنجاح."
+    },
+    "invoice": {
+      "title": "الفواتير",
+      "download": "تحميل",
+      "status": {
+        "paid": "مدفوعة",
+        "pending": "في الانتظار",
+        "overdue": "متأخرة",
+        "cancelled": "ملغاة"
+      }
+    },
+    "banner": {
+      "trial": "تجربة مجانية",
+      "expiring": "ينتهي اشتراكك خلال",
+      "expired": "انتهى الاشتراك. الوصول مقيد.",
+      "renew_cta": "تجديد"
+    }
+  },
+  "plans": {
+    "title": "الخطط",
+    "choose": "اختيار",
+    "current": "الحالية",
+    "popular": "الأكثر شيوعاً",
+    "unlimited": "غير محدود",
+    "per_month": "/ شهر",
+    "per_year": "/ سنة",
+    "features": "الميزات المضمنة",
+    "limits": {
+      "students": "الحد الأقصى للطلاب",
+      "teachers": "الحد الأقصى للمعلمين",
+      "storage": "التخزين"
+    },
+    "feature": {
+      "attendance": "الحضور",
+      "timetable": "الجدول الدراسي",
+      "exams": "الامتحانات",
+      "report_cards": "كشف النقاط",
+      "fees": "المدفوعات",
+      "hr": "الموارد البشرية",
+      "library": "المكتبة",
+      "inventory": "المخزون",
+      "chat": "المراسلة",
+      "ai": "تحليلات الذكاء الاصطناعي",
+      "admissions": "التسجيلات",
+      "lms": "الدروس الإلكترونية"
+    }
+  },
+  "feature_gate": {
+    "locked": "الميزة مقفلة",
+    "available_in": "متاح في خطة Pro وما فوق",
+    "upgrade_now": "الترقية الآن"
+  },
+  "analytics": {
+    "title": "تحليلات الذكاء الاصطناعي",
+    "empty": "لا توجد بيانات تحليلية متاحة",
+    "hero": {
+      "title": "رؤى مدرسية مدعومة بالذكاء الاصطناعي",
+      "subtitle": "تتبع الاتجاهات، أنشئ التقارير، واسأل المساعد."
+    },
+    "kpi": {
+      "students": "الطلاب",
+      "teachers": "المعلمون",
+      "attendance": "الحضور",
+      "exams": "متوسط الامتحانات",
+      "fees": "نسبة التحصيل",
+      "risks": "المخاطر النشطة"
+    },
+    "trend": {
+      "title": "اتجاه الحضور"
+    },
+    "risks": {
+      "title": "تنبيهات المخاطر بالذكاء الاصطناعي",
+      "empty": "لم يتم اكتشاف إشارات مخاطر",
+      "low": "منخفض",
+      "medium": "متوسط",
+      "high": "مرتفع"
+    },
+    "reports": {
+      "title": "التقارير المولدة",
+      "empty": "لا توجد تقارير مولدة حتى الآن"
+    },
+    "report": {
+      "detail": "تفاصيل التقرير",
+      "summary": "الملخص التنفيذي",
+      "recommendations": "التوصيات",
+      "status": {
+        "queued": "في الانتظار",
+        "processing": "قيد المعالجة",
+        "ready": "جاهز",
+        "failed": "فشل"
+      }
+    },
+    "generate": {
+      "title": "إنشاء تقرير بالذكاء الاصطناعي",
+      "cta": "إنشاء",
+      "focus_areas": "محاور التحليل"
+    },
+    "period": {
+      "weekly": "أسبوعي",
+      "monthly": "شهري",
+      "quarterly": "ربع سنوي",
+      "yearly": "سنوي",
+      "custom": "مخصص",
+      "start": "تاريخ البداية",
+      "end": "تاريخ النهاية"
+    },
+    "generation": {
+      "in_progress": "جارٍ إنشاء التقرير بالذكاء الاصطناعي",
+      "subtitle": "بناء الاتجاهات وإشارات المخاطر والتوصيات الاستراتيجية.",
+      "started": "تم بدء الإنشاء بنجاح",
+      "failed": "فشل إنشاء التقرير"
+    },
+    "chat": {
+      "title": "مساعد الذكاء الاصطناعي",
+      "ai": "مساعد الذكاء الاصطناعي",
+      "empty": "ابدأ بطرح سؤال حول بيانات مدرستك.",
+      "placeholder": "اسأل المساعد...",
+      "generating": "جارٍ إنشاء الإجابة",
+      "generating_subtitle": "تحليل سياق بياناتك وتجهيز التوصيات."
+    }
+  },
+  "super_admin": {
+    "title": "المشرف العام",
+    "dashboard": "لوحة التحكم",
+    "schools": {
+      "title": "المدارس",
+      "suspend": "إيقاف",
+      "activate": "تفعيل",
+      "delete": "حذف المدرسة",
+      "delete_confirm": "هل أنت متأكد من حذف هذه المدرسة؟",
+      "change_plan": "تغيير الخطة",
+      "manual_sub": "اشتراك يدوي"
+    },
+    "revenue": {
+      "title": "الإيرادات",
+      "mrr": "الإيراد الشهري",
+      "arr": "الإيراد السنوي",
+      "churn": "معدل الإلغاء",
+      "growth": "النمو"
+    },
+    "plans": {
+      "title": "إدارة الخطط",
+      "add": "خطة جديدة",
+      "archive": "أرشفة الخطة"
+    },
+    "subscriptions": {
+      "title": "الاشتراكات",
+      "extend": "تمديد",
+      "manual": "اشتراك يدوي",
+      "expiring_soon": "تنتهي خلال 7 أيام"
+    },
+    "usage": {
+      "students": "الطلاب",
+      "teachers": "المعلمون",
+      "storage": "التخزين المستخدم",
+      "active_users": "المستخدمون النشطون اليوم"
+    },
+    "nav": {
+      "section_dashboard": "لوحة التحكم",
+      "section_subscriptions": "الاشتراكات",
+      "plan_mgmt": "إدارة الخطط",
+      "subscriber_mgmt": "إدارة المشتركين",
+      "section_platform": "المنصة",
+      "section_course": "الدورات",
+      "section_exam": "الامتحانات",
+      "section_coupon": "القسائم",
+      "section_banner": "اللافتات",
+      "banner_mgmt": "إدارة اللافتات",
+      "soon": "قريباً",
+      "fullscreen": "ملء الشاشة",
+      "fullscreen_web_hint": "على الويب، استخدم F11 أو قائمة المتصفح لملء الشاشة."
+    },
+    "settings": {
+      "sheet_title": "إعدادات سريعة",
+      "notif_subtitle": "القنوات وأنواع الأحداث",
+      "language": "لغة الواجهة"
+    },
+    "dashboard_ready": {
+      "refresh_page": "تحديث الصفحة",
+      "top_selling": "الدورات الأكثر مبيعاً (آخر 5)",
+      "view_all_courses": "عرض كل الدورات",
+      "demo_course_actions": "تجريبي: ستُربط هذه الإجراءات بكتالوج LMS.",
+      "col_id": "المعرّف",
+      "col_course": "الدورة",
+      "col_category": "التصنيف",
+      "col_views": "المشاهدات",
+      "col_price": "السعر",
+      "col_instructor": "المدرّس",
+      "col_action": "إجراء"
+    }
+  },
+  "fees_module": {
+    "title": "الرسوم",
+    "list": "حسابات الرسوم",
+    "student_detail": "رسوم الطالب",
+    "student": "الطالب",
+    "class_label": "القسم",
+    "balance": "الرصيد",
+    "total_due": "الإجمالي المستحق",
+    "total_paid": "الإجمالي المدفوع",
+    "status_label": "الحالة",
+    "actions": "إجراءات",
+    "view": "عرض",
+    "charges": "البنود",
+    "payment_history": "سجل المدفوعات",
+    "record_payment": "تسجيل دفعة",
+    "amount": "المبلغ",
+    "amount_required": "المبلغ مطلوب",
+    "amount_invalid": "أدخل مبلغاً صالحاً",
+    "method": "الطريقة",
+    "reference": "المرجع",
+    "notes": "ملاحظات",
+    "invoice": "فاتورة / إيصال",
+    "receipt_no": "رقم الإيصال",
+    "date": "التاريخ",
+    "payment_saved": "تم تسجيل الدفعة",
+    "search_hint": "ابحث عن طالب…",
+    "amount_over_max": "لا يمكن أن يتجاوز المبلغ الرصيد المتبقي",
+    "remaining_balance": "الرصيد المتبقي: {amount} {currency}",
+    "page_info": "صفحة {current} / {total}",
+    "page_prev": "الصفحة السابقة",
+    "page_next": "الصفحة التالية",
+    "preview_pdf": "معاينة PDF",
+    "share_pdf": "مشاركة PDF",
+    "empty": "لا توجد حسابات رسوم",
+    "error_load": "تعذر تحميل الرسوم",
+    "load_more": "تحميل المزيد",
+    "status": {
+      "paid": "مدفوع",
+      "pending": "معلق",
+      "overdue": "متأخر",
+      "partial": "جزئي"
+    },
+    "payment_methods": {
+      "cash": "نقدي",
+      "card": "بطاقة",
+      "transfer": "تحويل بنكي",
+      "bank_transfer": "تحويل بنكي",
+      "check": "شيك"
+    }
+  },
+  "school_admin_more": {
+    "title": "المزيد",
+    "section_school": "المدرسة",
+    "section_app": "التطبيق",
+    "profile": "الملف الشخصي",
+    "school_info": "معلومات المؤسسة",
+    "school_info_sub": "الاسم والعنوان وجهات الاتصال",
+    "users": "إدارة المستخدمين",
+    "users_sub": "المعلمون والموظفون",
+    "theme": "الوضع الفاتح",
+    "theme_sub": "بدّل الوضع الداكن من التطبيق الرئيسي أو هنا",
+    "language": "اللغة",
+    "subscription": "الاشتراك والفوترة"
+  },
+  "school_info": {
+    "field_name": "اسم المؤسسة",
+    "field_logo": "رابط الشعار",
+    "field_address": "العنوان",
+    "field_phone": "الهاتف",
+    "field_email": "البريد الإلكتروني",
+    "field_website": "الموقع",
+    "edit": "تعديل",
+    "exit_edit": "إلغاء التعديل",
+    "save_success": "تم حفظ المعلومات"
+  },
+  "student_courses": {
+    "title": "دوراتك",
+    "subtitle": "تُدار الدورات والمواد في التطبيق الرئيسي. استخدم لوحة التحكم أو ارجع إلى الصفحة الرئيسية من القائمة."
+  },
+  "admin_v2": {
+    "nav": {
+      "etudiants": "الطلاب",
+      "enseignants": "الأساتذة",
+      "school_levels": "المستوى الدراسي",
+      "subjects_referentiel": "المواد",
+      "groupes": "المجموعات",
+      "paiements": "إدارة الرواتب",
+      "emploi_du_temps": "جدول الحصص",
+      "presences": "الحضور",
+      "depenses": "إدارة النفقات",
+      "abonnements": "الاشتراكات",
+      "frais": "الرسوم",
+      "rapports": "التقارير",
+      "formations": "التكوينات",
+      "packs": "الباقات",
+      "notifications": "الإشعارات",
+      "centre": "مركزي",
+      "parametres_app": "إعدادات التطبيق",
+      "etudiants_partis": "الطلاب المغادرون"
+    },
+    "etudiants": {
+      "search": "ابحث عن طالب...",
+      "empty_title": "لا يوجد طلاب",
+      "empty_subtitle": "أضف أول طالب",
+      "form_title": "نموذج الطالب",
+      "nom_prenom": "الاسم الكامل",
+      "nom_parent": "اسم ولي الأمر",
+      "telephone": "الهاتف",
+      "date_inscription": "تاريخ التسجيل",
+      "niveau": "المستوى",
+      "niveau_section_primaire": "التعليم الابتدائي (الابتدائي)",
+      "niveau_section_college": "التعليم الإعدادي (الإعدادي)",
+      "niveau_section_secondaire": "التعليم الثانوي (الثانوي)",
+      "niveau_section_tronc": "الجذع المشترك",
+      "niveau_section_bac1": "السنة الأولى بكالوريا",
+      "niveau_section_bac2": "السنة الثانية بكالوريا",
+      "niveau_section_superieur": "التعليم العالي",
+      "groupe": "المجموعة",
+      "pack": "الباقة",
+      "tabs": {
+        "profil": "الملف",
+        "paiements": "المدفوعات",
+        "presences": "الحضور",
+        "rapports": "التقارير"
+      }
+    },
+    "enseignants": {
+      "empty_title": "لا يوجد أساتذة",
+      "empty_subtitle": "أضف أول أستاذ",
+      "form_title": "نموذج الأستاذ",
+      "detail_title": "تفاصيل الأستاذ",
+      "nom_prenom": "الاسم الكامل",
+      "telephone": "الهاتف",
+      "specialite": "التخصص",
+      "salaire": "الراتب",
+      "tabs": {
+        "profil": "الملف",
+        "planning": "الجدول",
+        "etudiants": "الطلاب"
+      }
+    },
+    "groupes": {
+      "empty_title": "لا توجد مجموعات",
+      "empty_subtitle": "أنشئ أول مجموعة",
+      "form_title": "نموذج المجموعة",
+      "nom": "اسم المجموعة",
+      "niveau": "المستوى",
+      "matiere": "المادة",
+      "enseignant": "الأستاذ",
+      "type_cours": "نوع الحصة"
+    },
+    "paiements": {
+      "empty_title": "لا توجد مدفوعات",
+      "empty_subtitle": "لا توجد بيانات مدفوعات",
+      "form_title": "تسجيل مدفوع",
+      "montant_du": "المبلغ المستحق",
+      "montant_paye": "المبلغ المدفوع"
+    },
+    "seances": {
+      "empty_title": "لا توجد حصص",
+      "empty_subtitle": "أضف حصة جديدة",
+      "form_title": "حصة جديدة",
+      "emploi_title": "جدول الحصص",
+      "groupe": "المجموعة",
+      "enseignant": "الأستاذ",
+      "matiere": "المادة",
+      "date": "التاريخ",
+      "heure_debut": "وقت البداية",
+      "heure_fin": "وقت النهاية",
+      "lieu_ou_lien": "المكان أو الرابط"
+    },
+    "presences": {
+      "mark_title": "تسجيل الحضور",
+      "rapport_title": "تقرير الحضور",
+      "empty_title": "لا توجد سجلات حضور",
+      "empty_subtitle": "لا توجد بيانات",
+      "tous_presents": "تحديد الكل حاضر",
+      "present": "حاضر",
+      "absent": "غائب",
+      "retard": "متأخر",
+      "success": "تم حفظ الحضور",
+      "export_pdf": "تصدير PDF"
+    },
+    "depenses": {
+      "empty_title": "لا توجد مصاريف",
+      "empty_subtitle": "أضف أول مصروف",
+      "form_title": "مصروف جديد",
+      "montant": "المبلغ",
+      "description": "الوصف",
+      "total_depenses": "إجمالي المصاريف",
+      "total_revenus": "إجمالي الإيرادات",
+      "loyer": "الإيجار",
+      "salaires": "الرواتب",
+      "materiel": "المعدات",
+      "electricite": "الكهرباء",
+      "internet": "الإنترنت",
+      "autre": "أخرى"
+    },
+    "rapports": {
+      "title": "تقارير الطلاب",
+      "commentaire": "ملاحظة الأستاذ",
+      "recommandations": "التوصيات",
+      "preview_pdf": "معاينة PDF",
+      "generate_pdf": "إنشاء PDF",
+      "save_send": "حفظ وإرسال",
+      "empty_title": "لا توجد تقارير",
+      "empty_subtitle": "أنشئ أول تقرير",
+      "sent": "تم الإرسال",
+      "not_sent": "غير مرسل"
+    },
+    "dashboard": {
+      "bonjour": "مرحباً",
+      "welcome_line": "مرحباً {name}",
+      "current_date_label": "التاريخ الحالي",
+      "welcome_tagline_month": "نظرة على أداء المركز هذا الشهر",
+      "metric_paid_month_count": "المدفوع هذا الشهر",
+      "metric_teachers_total": "عدد الأساتذة",
+      "metric_students_total": "إجمالي التلاميذ",
+      "metric_revenue_month": "إيرادات الشهر",
+      "metric_absences_month": "الغياب هذا الشهر",
+      "metric_unpaid_month": "غير المدفوع",
+      "metric_training_revenue": "إيرادات التكوينات",
+      "metric_training_enrolled": "المسجّلون في التكوينات",
+      "metric_active_trainings": "تكوينات نشطة",
+      "insight_financial_title": "ملخص مالي",
+      "insight_collected": "المبلغ المحصّل",
+      "insight_remaining": "المبلغ المتبقي",
+      "insight_expected": "المبلغ المتوقع",
+      "insight_new_regs_title": "تسجيلات جديدة",
+      "insight_new_regs_empty": "لا تسجيلات جديدة",
+      "insight_recent_pay_title": "المدفوعات الأخيرة",
+      "insight_recent_pay_empty": "لا مدفوعات هذا الشهر",
+      "insight_recent_pay_summary": "{amount} محصّلة هذا الشهر",
+      "departed_card_title": "التلاميذ المغادرون",
+      "departed_card_empty": "لا تلاميذ مغادرون",
+      "view_all": "عرض الكل",
+      "empty_title": "لوحة التحكم غير متاحة",
+      "empty_subtitle": "يرجى المحاولة مرة أخرى",
+      "metric_active_courses": "تكوينات نشطة",
+      "metric_enrollments": "التسجيلات في التكوينات",
+      "metric_students": "التلاميذ",
+      "metric_students_active": "التلاميذ النشطون",
+      "metric_collected_month": "المحصّل هذا الشهر",
+      "metric_instructors": "الأساتذة",
+      "metric_transactions": "إجمالي المعاملات",
+      "metric_reviews": "آراء مقدّمة",
+      "row_centre_title": "مؤشرات المركز",
+      "row_lms_title": "LMS والدورات عبر الإنترنت",
+      "metric_payments_month": "المدفوعات (الشهر)",
+      "metric_sessions_today": "الجلسات اليوم",
+      "metric_lms_revenue": "إيرادات LMS",
+      "metric_subscriptions_active": "اشتراكات نشطة",
+      "stats_section_title": "إحصائيات الدورات والمستخدمين",
+      "school_stats_title": "إحصائيات مدرسية",
+      "kpi_hint_paid_month": "دفعوا رسومهم",
+      "kpi_hint_teachers": "أساتذة بالمركز",
+      "kpi_hint_students": "تلاميذ مسجّلون",
+      "kpi_hint_revenue_month": "إجمالي المحصّل",
+      "kpi_hint_absences": "غيابات مسجّلة",
+      "kpi_hint_unpaid": "تأخر في الدفع",
+      "kpi_hint_lms_revenue": "إجمالي مدفوع (LMS)",
+      "kpi_hint_enrollments": "مسجّلون في التكوينات",
+      "kpi_hint_active_courses": "تكوينات نشطة",
+      "range_daily": "يومي",
+      "range_monthly": "شهري",
+      "range_yearly": "سنوي",
+      "chart_course_overview": "نظرة على النشاط",
+      "chart_revenue_monthly": "الإيرادات الشهرية",
+      "chart_levels": "التوزيع حسب المستوى",
+      "chart_new_users": "نظرة على الأعداد",
+      "chart_empty": "لا بيانات لهذه الفترة",
+      "donut_students": "التلاميذ",
+      "donut_teachers": "الأساتذة",
+      "donut_courses": "التكوينات",
+      "donut_enrollments": "التسجيلات",
+      "top_selling_title": "أكثر التكوينات متابعة (5)",
+      "view_all_courses": "عرض كل التكوينات",
+      "col_id": "المعرّف",
+      "col_course": "التكوين",
+      "col_category": "التصنيف",
+      "col_views": "المسجّلون",
+      "col_price": "السعر",
+      "col_instructor": "الأستاذ",
+      "table_empty": "لا تكوين للعرض",
+      "sessions_table_empty": "لا حصص مجدولة اليوم",
+      "top_students_title": "أفضل 5 تلاميذ",
+      "top_instructors_title": "أفضل 5 أساتذة",
+      "buy_courses": "دورات مسجّلة: {n}",
+      "total_courses_btn": "تكوينات: {n}",
+      "instructor_rating_placeholder": "0.0 (0)",
+      "top_list_empty": "لا بيانات",
+      "alert_payment_delay_title": "مدفوعات متأخرة أو قيد الانتظار",
+      "alert_payment_delay_sub": "{count} ملف(ات) تتطلّب متابعتك.",
+      "alert_presence_unmarked_title": "حضور غير مسجّل",
+      "alert_presence_unmarked_sub": "{count} حصة اليوم بلا ورقة حضور.",
+      "recent_courses_title": "أحدث الدورات (5)",
+      "sessions_today_title": "حصص اليوم",
+      "view_all_sessions": "عرض الكل ←",
+      "col_groupe": "المجموعة",
+      "col_matiere": "المادة",
+      "col_heure": "الوقت",
+      "col_status": "الحالة",
+      "seance_status_programmee": "مجدولة",
+      "seance_status_effectuee": "منجزة",
+      "seance_status_annulee": "ملغاة"
+    },
+    "stats": {
+      "etudiants": "الطلاب النشطون",
+      "enseignants": "الأساتذة",
+      "paiements_mois": "المدفوعات هذا الشهر",
+      "seances_aujourdhui": "الحصص اليوم",
+      "collecte": "المحصّل هذا الشهر",
+      "presence": "نسبة الحضور"
+    },
+    "formations": {
+      "all": "الكل",
+      "title": "التكوينات",
+      "form_title": "تكوين جديد",
+      "titre": "العنوان",
+      "description": "الوصف",
+      "type": "النوع",
+      "prix": "السعر",
+      "duree": "المدة (ساعة)",
+      "statut": "الحالة",
+      "lien_live": "رابط مباشر",
+      "video_url": "رابط الفيديو",
+      "enseignant_id": "معرف الأستاذ",
+      "matiere_id": "معرف المادة",
+      "niveau_id": "معرف المستوى",
+      "brouillon": "مسودة",
+      "publie": "منشور",
+      "archive": "مؤرشف",
+      "empty_title": "لا توجد تكوينات",
+      "empty_subtitle": "أنشئ أول تكوين"
+    },
+    "packs": {
+      "title": "الباقات",
+      "form_title": "باقة جديدة",
+      "detail_title": "تفاصيل الباقة",
+      "nom": "الاسم",
+      "niveau": "المستوى",
+      "categorie": "الفئة",
+      "prix": "السعر",
+      "duree": "المدة (ساعة)",
+      "description": "الوصف",
+      "formations": "التكوينات",
+      "etudiants": "الطلاب",
+      "assign_etudiant_id": "معرف الطالب",
+      "assign_button": "تعيين للطالب",
+      "empty_title": "لا توجد باقات",
+      "empty_subtitle": "لا توجد باقات لهذا المستوى"
+    },
+    "notifications": {
+      "title": "إرسال إشعار",
+      "titre": "العنوان",
+      "corps": "النص",
+      "type": "النوع",
+      "destinataires": "المستهدفون",
+      "envoyer": "إرسال",
+      "empty_title": "لا توجد إشعارات",
+      "empty_subtitle": "السجل فارغ"
+    },
+    "parametres": {
+      "title": "إعدادات المركز",
+      "nom": "اسم المركز",
+      "slogan": "الشعار",
+      "adresse": "العنوان",
+      "telephone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "frais_inscription_defaut": "رسوم التسجيل الافتراضية",
+      "montant_mensuel_defaut": "المبلغ الشهري الافتراضي",
+      "jour_limite_paiement": "آخر يوم للدفع",
+      "envoi_rappels_auto": "تذكير تلقائي",
+      "langue_defaut": "اللغة الافتراضية",
+      "annee_scolaire_courante": "السنة الدراسية الحالية"
+    }
+  },
+  "prof_v2": {
+    "nav": {
+      "dashboard": "الرئيسية",
+      "etudiants": "طلابي",
+      "seances": "حصصي",
+      "live": "مباشر",
+      "presences": "الحضور",
+      "rapports": "التقارير"
+    },
+    "dashboard": {
+      "bonjour": "مرحباً أستاذ",
+      "mes_etudiants": "طلابي",
+      "seances_aujourdhui": "حصص اليوم",
+      "presences_a_marquer": "حضور غير مسجل",
+      "prochaine_seance": "الحصة القادمة"
+    },
+    "etudiants": {
+      "search": "ابحث عن طالب",
+      "empty_title": "لا يوجد طلاب",
+      "empty_subtitle": "لا يوجد طلاب مخصصون"
+    },
+    "seances": {
+      "empty_title": "لا توجد حصص",
+      "empty_subtitle": "لا توجد حصص مبرمجة"
+    },
+    "presences": {
+      "empty_title": "لا يوجد حضور للتسجيل",
+      "empty_subtitle": "كل شيء محدث"
+    },
+    "paiements": {
+      "read_only": "عرض للقراءة فقط"
+    },
+    "rapports": {
+      "empty_title": "لا يوجد طلاب",
+      "empty_subtitle": "لا توجد تقارير للإنشاء",
+      "generer": "إنشاء"
+    }
+  },
+  "etudiant_v2": {
+    "nav": {
+      "dashboard": "الرئيسية",
+      "seances": "دروسي",
+      "formations": "التكوينات",
+      "live": "مباشر",
+      "paiements": "المدفوعات",
+      "rapports": "التقارير"
+    },
+    "dashboard": {
+      "bonjour": "مرحباً",
+      "rejoindre": "انضم",
+      "paiement_mois": "دفعة هذا الشهر",
+      "notifications": "الإشعارات"
+    },
+    "seances": {
+      "empty_title": "لا توجد دروس",
+      "empty_subtitle": "لا توجد دروس هذا الأسبوع"
+    },
+    "paiements": {
+      "empty_title": "لا توجد مدفوعات",
+      "empty_subtitle": "لا يوجد سجل مدفوعات",
+      "recu_pdf": "وصل PDF"
+    },
+    "presences": {
+      "empty_title": "لا توجد بيانات حضور",
+      "empty_subtitle": "لا توجد بيانات",
+      "taux": "نسبة الحضور"
+    },
+    "rapports": {
+      "empty_title": "لا توجد تقارير",
+      "empty_subtitle": "لا توجد تقارير مستلمة",
+      "pdf": "PDF"
+    },
+    "formations": {
+      "title": "تكويناتي"
+    },
+    "notifications": {
+      "empty_title": "لا توجد إشعارات",
+      "empty_subtitle": "أنت على اطلاع"
+    },
+    "packs": {
+      "title": "باقاتي",
+      "formations": "تكوينات",
+      "empty_title": "لا توجد باقات مخصصة",
+      "empty_subtitle": "تصفح الكتالوج"
+    },
+    "catalogue": {
+      "title": "كتالوج الباقات",
+      "reserve": "احجز هذه الباقة",
+      "empty_title": "الكتالوج فارغ",
+      "empty_subtitle": "لا توجد باقات متاحة"
+    }
+  },
+  "packs": {
+    "categories": {
+      "litteraire": "أدبي",
+      "sciences": "علوم",
+      "economie": "اقتصاد",
+      "technique": "تقني",
+      "electronique": "إلكترونيات",
+      "medecine": "طب",
+      "ingenierie": "هندسة",
+      "pharmacie": "صيدلة",
+      "agriculture": "فلاحة",
+      "biologie": "بيولوجيا",
+      "physique": "فيزياء",
+      "chimie": "كيمياء",
+      "math": "رياضيات",
+      "autre": "أخرى"
+    },
+    "niveaux": {
+      "primaire": "ابتدائي",
+      "college": "إعدادي",
+      "lycee": "ثانوي",
+      "universite": "جامعة"
+    }
+  },
+  "export": {
+    "pdf": "PDF",
+    "excel": "Excel",
+    "downloading": "جاري توليد التصدير...",
+    "success": "تم تجهيز التصدير",
+    "error": "فشل التصدير",
+    "etudiants": "تصدير الطلاب",
+    "paiements": "تصدير المدفوعات",
+    "presences": "تصدير الحضور",
+    "depenses": "تصدير المصاريف",
+    "rapport_general": "التقرير العام"
+  },
+  "etudiants": {
+    "partis": {
+      "title": "الطلاب المغادرون",
+      "motif": "سبب المغادرة",
+      "date_depart": "تاريخ المغادرة",
+      "solde_final": "الرصيد النهائي",
+      "reactiver": "إعادة التفعيل",
+      "marquer": "تعيين كمغادر",
+      "motifs": {
+        "fin_scolarite": "نهاية الدراسة",
+        "demenagement": "الانتقال",
+        "insatisfaction": "عدم الرضا",
+        "financier": "سبب مالي",
+        "autre": "أخرى"
+      }
+    }
+  },
+  "rappels": {
+    "title": "التذكيرات التلقائية",
+    "paiements": "إرسال تذكيرات الدفع",
+    "absences": "إرسال تذكيرات الغياب",
+    "envoyer": "إرسال",
+    "confirm": "تأكيد الإرسال",
+    "result": "تم إرسال تذكيرات",
+    "historique": "سجل التذكيرات"
+  },
+  "lms": {
+    "nav": {
+      "online_courses": "دورات عبر الإنترنت",
+      "course_mgmt": "إدارة الدورات",
+      "exam_mgmt": "الامتحانات والاختبارات القصيرة",
+      "coupon_mgmt": "القسائم"
+    },
+    "categories": {
+      "title": "التصنيفات",
+      "new": "تصنيف جديد",
+      "search_hint": "بحث…",
+      "refresh": "تحديث الصفحة",
+      "col_title": "العنوان",
+      "col_featured": "مميز",
+      "col_color": "اللون",
+      "col_status": "الحالة",
+      "col_action": "إجراء",
+      "featured_yes": "نعم",
+      "status_active": "نشط",
+      "reorder": "إعادة الترتيب",
+      "form": {
+        "title": "عنوان التصنيف",
+        "title_hint": "أدخل العنوان",
+        "color": "لون الخلفية",
+        "selected_color": "اللون المختار",
+        "icon": "أيقونة التصنيف",
+        "upload_hint": "انقر أو أسقط الصورة هنا",
+        "featured_home": "إبراز في الصفحة الرئيسية",
+        "create": "إنشاء التصنيف",
+        "save": "حفظ",
+        "edit_title": "تعديل التصنيف"
+      }
+    },
+    "courses": {
+      "title": "الدورات",
+      "soon": "قريباً",
+      "select_for_chapters": "اختر دورة لإدارة الفصول",
+      "search_hint": "بحث…",
+      "breadcrumb_select": "اختيار الدورة (الفصول)",
+      "col_thumb": "صورة مصغرة",
+      "col_name": "اسم الدورة",
+      "col_category": "التصنيف",
+      "col_price": "السعر",
+      "view_chapters": "عرض الفصول",
+      "showing": "عرض {from} إلى {to} من {total} نتيجة",
+      "mad_suffix": " درهم"
+    },
+    "chapters": {
+      "title": "الفصول",
+      "soon": "قريباً",
+      "list_title": "قائمة الفصول",
+      "breadcrumb_list": "قائمة الفصول",
+      "select_course_hint": "لا توجد دورات تطابق بحثك.",
+      "appbar_for_course": "فصل — {course}",
+      "new": "فصل جديد",
+      "search_hint": "بحث عن فصل…",
+      "col_number": "#",
+      "col_title": "عنوان الفصل",
+      "col_sequence": "التسلسل",
+      "col_contents": "عدد المحتويات",
+      "col_action": "إجراء",
+      "delete_confirm": "حذف هذا الفصل؟",
+      "course_not_found": "الدورة غير موجودة",
+      "form": {
+        "new_title": "فصل جديد",
+        "edit_title": "تعديل الفصل",
+        "chapter_title": "العنوان",
+        "chapter_title_hint": "أدخل عنوان الفصل",
+        "sequence": "التسلسل",
+        "sequence_hint": "ترتيب العرض",
+        "content_count": "عدد المحتويات",
+        "content_count_hint": "عدد الدروس / الوسائط",
+        "create": "إنشاء",
+        "save": "حفظ"
+      }
+    },
+    "exams": {
+      "title": "الامتحانات",
+      "subtitle_student": "لتمكين المتعلمين من التمرين وإثبات مستواهم.",
+      "select_course_title": "اختر دورة لإدارة الامتحانات",
+      "breadcrumb_select_course": "اختيار الدورة (الامتحانات)",
+      "search_course_hint": "بحث عن دورة…",
+      "select_course_empty": "لا توجد دورات تطابق بحثك.",
+      "view_exams": "عرض الامتحانات",
+      "for_course_title": "الامتحانات — {course}",
+      "breadcrumb_list": "قائمة الامتحانات",
+      "new": "امتحان جديد",
+      "search_hint": "بحث عن امتحان…",
+      "none": "لا توجد امتحانات لهذه الدورة.",
+      "delete_confirm": "حذف هذا الامتحان؟",
+      "col_number": "#",
+      "col_title": "عنوان الامتحان",
+      "col_questions": "إجمالي الأسئلة",
+      "col_duration": "المدة",
+      "col_mark_per_q": "الدرجة لكل سؤال",
+      "col_pass": "درجة النجاح",
+      "duration_minutes": "{n} د",
+      "form": {
+        "new_title": "إنشاء امتحان",
+        "edit_title": "تعديل الامتحان",
+        "breadcrumb_new": "امتحان جديد",
+        "breadcrumb_edit": "تعديل الامتحان",
+        "course": "الدورة",
+        "exam_title": "عنوان الامتحان",
+        "exam_title_hint": "أدخل العنوان",
+        "duration": "المدة (بالدقائق)",
+        "duration_hint": "مدة الامتحان بالدقائق",
+        "mark_per_question": "الدرجة لكل سؤال",
+        "mark_per_question_hint": "مثال 2",
+        "pass_marks": "درجة النجاح",
+        "pass_marks_hint": "الحد الأدنى للنجاح",
+        "questions_header": "الأسئلة",
+        "add_mcq": "إضافة اختيار من متعدد",
+        "add_tf": "إضافة صحيح/خطأ",
+        "question_label": "سؤال",
+        "question_text": "نص السؤال",
+        "question_text_hint": "أدخل نص السؤال",
+        "option_hint": "نص الخيار",
+        "correct": "صحيح",
+        "tf_true": "صحيح",
+        "tf_false": "خطأ",
+        "create": "إنشاء",
+        "save": "حفظ",
+        "validation": "تحقق من العنوان والمدة والدرجات.",
+        "question_invalid": "يجب إكمال كل سؤال (جميع الخيارات وإجابة صحيحة واحدة على الأقل).",
+        "need_question": "أضف سؤالاً واحداً على الأقل.",
+        "pass_too_high": "درجة النجاح لا يمكن أن تتجاوز الدرجة القصوى."
+      }
+    },
+    "quizzes": {
+      "title": "الاختبارات القصيرة",
+      "subtitle_student": "اختبارات قصيرة لتعزيز التعلم أثناء الدورة.",
+      "select_course_title": "اختر دورة لإدارة الاختبارات القصيرة",
+      "breadcrumb_select_course": "اختيار الدورة (الاختبارات)",
+      "select_course_empty": "لا توجد دورات تطابق بحثك.",
+      "view_quizzes": "عرض الاختبار",
+      "for_course_title": "الاختبارات — {course}",
+      "breadcrumb_list": "اختبارات الدورة",
+      "new": "اختبار جديد",
+      "search_hint": "بحث عن اختبار…",
+      "none": "لا توجد اختبارات لهذه الدورة.",
+      "delete_confirm": "حذف هذا الاختبار؟",
+      "form": {
+        "new_title": "إنشاء اختبار",
+        "edit_title": "تعديل الاختبار",
+        "breadcrumb_new": "اختبار جديد",
+        "breadcrumb_edit": "تعديل الاختبار"
+      }
+    },
+    "coupons": {
+      "title": "القسائم",
+      "list_title": "قائمة القسائم",
+      "new": "قسيمة جديدة",
+      "breadcrumb_list": "القسائم",
+      "search_hint": "بحث بالرمز…",
+      "none": "لا توجد قسائم.",
+      "delete_confirm": "حذف هذه القسيمة؟",
+      "col_number": "#",
+      "col_code": "الرمز",
+      "col_discount_type": "نوع الخصم",
+      "col_discount": "الخصم",
+      "col_active": "نشط",
+      "active_yes": "نعم",
+      "active_no": "لا",
+      "discount_fixed": "مبلغ ثابت (درهم)",
+      "discount_percent": "نسبة مئوية (%)",
+      "scope_global": "قسيمة عامة",
+      "scope_course": "مخصصة لدورة",
+      "form": {
+        "new_title": "إنشاء قسيمة",
+        "edit_title": "تعديل القسيمة",
+        "breadcrumb_new": "قسيمة جديدة",
+        "breadcrumb_edit": "تعديل القسيمة",
+        "code": "رمز القسيمة",
+        "code_hint": "مثال ETE2026",
+        "discount_type": "نوع الخصم",
+        "discount_amount": "قيمة الخصم",
+        "discount_amount_hint": "مبلغ بالدرهم أو نسبة",
+        "valid_from": "صالحة من",
+        "valid_until": "صالحة حتى",
+        "date_placeholder": "يوم/شهر/سنة",
+        "coupon_type": "نوع القسيمة",
+        "course": "الدورة",
+        "active": "قسيمة نشطة",
+        "create": "إنشاء القسيمة",
+        "save": "حفظ",
+        "err_code": "أدخل رمز القسيمة.",
+        "err_discount": "أدخل مبلغاً أو نسبة صحيحة.",
+        "err_percent_max": "النسبة لا يمكن أن تتجاوز 100٪.",
+        "err_dates": "اختر التاريخين.",
+        "err_date_order": "تاريخ الانتهاء يجب أن يكون بعد تاريخ البدء.",
+        "err_course": "اختر دورة للقسيمة المخصصة.",
+        "err_duplicate": "هذا الرمز مستخدم بالفعل."
+      }
+    }
+  },
+  "admin_ui": {
+    "breadcrumb": {
+      "sep": "›",
+      "dashboard": "لوحة التحكم",
+      "courses": "الدورات",
+      "categories": "التصنيفات",
+      "formations": "التكوينات",
+      "students": "التلاميذ",
+      "new": "جديد",
+      "edit": "تعديل",
+      "monthly_payments": "إدارة الرواتب",
+      "seances": "الحصص",
+      "emploi": "جدول الحصص",
+      "presences": "الحضور",
+      "depenses": "إدارة النفقات",
+      "packs": "باقات الدروس",
+      "plans": "خطط الاشتراك",
+      "rapports": "التقارير",
+      "notifications": "الإشعارات",
+      "parametres": "الإعدادات",
+      "partis": "التلاميذ المغادرون",
+      "new_student": "تلميذ جديد",
+      "referentiel": "المستويات والمواد",
+      "school_levels": "المستوى الدراسي",
+      "subjects_list": "المواد"
+    },
+    "topbar": {
+      "my_profile": "ملفي الشخصي",
+      "settings": "الإعدادات"
+    },
+    "table": {
+      "showing": "عرض {from}–{to} من {total} نتيجة",
+      "results": "نتائج",
+      "previous": "السابق",
+      "next": "التالي",
+      "col_index": "#",
+      "col_id": "المعرّف",
+      "col_status": "الحالة",
+      "col_action": "إجراءات"
+    },
+    "refresh": "تحديث الصفحة",
+    "actions": {
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "reorder": "إعادة ترتيب",
+      "pdf": "PDF",
+      "receipt": "إيصال"
+    },
+    "status": {
+      "actif": "نشط",
+      "inactif": "غير نشط",
+      "attente": "قيد الانتظار",
+      "paye": "مدفوع",
+      "partiel": "جزئي",
+      "retard": "متأخر",
+      "approuve": "موافق عليه",
+      "refuse": "مرفوض",
+      "parti": "مغادر",
+      "brouillon": "مسودة",
+      "suspendu": "معلّق",
+      "expire": "منتهٍ"
+    },
+    "filters": {
+      "all": "الكل"
+    },
+    "seance": {
+      "statut_programmee": "مجدولة",
+      "statut_effectuee": "منجزة",
+      "statut_annulee": "ملغاة"
+    },
+    "form": {
+      "tabs": {
+        "fr": "FR",
+        "en": "EN",
+        "ar": "AR"
+      },
+      "create": "إنشاء",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "publish": "الموافقة والنشر",
+      "delete": "حذف"
+    },
+    "plans": {
+      "breadcrumb": "خطط الاشتراك",
+      "publish_base_hint": "نشر أو إلغاء نشر خطط الأساس للمركز. عند النشر، تُطبَّق هذه الخطط على النظام.",
+      "filter_level": "تصفية حسب المستوى",
+      "trash": "سلة المحذوفات",
+      "trash_title": "خطط محذوفة",
+      "trash_empty": "لا توجد عناصر",
+      "restore": "استعادة",
+      "col_hash": "#",
+      "col_title": "العنوان",
+      "col_price": "السعر",
+      "col_plan": "الخطة",
+      "col_status": "الحالة",
+      "type_monthly": "شهري",
+      "type_yearly": "سنوي",
+      "type_quarterly": "ربع سنوي",
+      "type_semester": "فصل دراسي",
+      "type_lifetime": "مدى الحياة",
+      "status_active": "نشط",
+      "status_inactive": "غير نشط",
+      "field_course": "الدورة (مرجع)",
+      "field_course_hint": "اختر خياراً",
+      "field_title": "عنوان الخطة",
+      "field_plan_type": "نوع الخطة",
+      "field_duration_days": "المدة (أيام)",
+      "hint_duration_days": "أرقام صحيحة فقط (أيام).",
+      "field_course_limit": "حد الدورات",
+      "features_label": "الميزات",
+      "feature_hint": "أدخل ميزة",
+      "add_features": "+ ميزات جديدة",
+      "active_plan": "خطة نشطة",
+      "is_featured": "مميزة",
+      "create": "إنشاء",
+      "char_count": "الأحرف: {n} / {max}",
+      "err_title": "عنوان الخطة مطلوب.",
+      "err_title_max": "لا يتجاوز العنوان 60 حرفاً.",
+      "err_desc_max": "الوصف طويل جداً.",
+      "err_features": "أضف ميزة واحدة على الأقل."
+    },
+    "categories": {
+      "new": "تصنيف جديد",
+      "search": "بحث في التصنيفات…",
+      "title": "العنوان",
+      "featured": "مميز",
+      "color": "اللون",
+      "yes": "نعم",
+      "no": "لا",
+      "delete_title": "حذف التصنيف",
+      "delete_message": "لا يمكن التراجع.",
+      "title_fr": "العنوان (FR)",
+      "title_en": "العنوان (EN)",
+      "title_ar": "العنوان (AR)",
+      "title_fr_required": "العنوان (FR) مطلوب.",
+      "bg_color": "لون الخلفية",
+      "selected_color": "اللون المختار:",
+      "icon": "أيقونة التصنيف",
+      "icon_hint": "رابط الصورة (HTTPS)",
+      "icon_size_hint": "يُنصح 150×150 بكسل.",
+      "featured_home": "إبراز في الصفحة الرئيسية",
+      "active": "نشط",
+      "create": "إنشاء التصنيف",
+      "section_info": "معلومات التصنيف",
+      "field_title": "عنوان التصنيف",
+      "upload_icon": "رفع أيقونة",
+      "upload_icon_hint": "PNG أو JPG أو SVG — معاينة بعد الرفع.",
+      "saved_ok": "تم حفظ التصنيف."
+    },
+    "cours": {
+      "add_formation": "+ إضافة دورة",
+      "search_hint": "بحث عن دورة",
+      "filter_month": "الشهر",
+      "empty": "لا توجد دورات مطابقة.",
+      "delete_title": "حذف هذه الدورة؟",
+      "delete_msg": "لا يمكن التراجع عن هذا الإجراء.",
+      "deleted_ok": "تم حذف الدورة.",
+      "saved_ok": "تم حفظ الدورة.",
+      "col_nom_formation": "اسم الدورة",
+      "col_enseignant": "الأستاذ",
+      "col_date_debut": "تاريخ البداية",
+      "col_date_fin": "تاريخ النهاية",
+      "col_places": "الأماكن المتاحة",
+      "col_prix": "السعر",
+      "status_ouverte": "مفتوحة",
+      "status_terminee": "منتهية",
+      "status_annulee": "ملغاة",
+      "section_info": "المعلومات",
+      "section_plan": "التخطيط",
+      "section_details": "التفاصيل",
+      "field_nom": "اسم الدورة",
+      "field_pct": "نسبة الأستاذ (%)",
+      "field_date_debut": "تاريخ البداية",
+      "field_date_fin": "تاريخ النهاية",
+      "field_places": "الأماكن المتاحة",
+      "field_prix": "السعر",
+      "desc_required": "الوصف مطلوب.",
+      "refs_required": "اختر الأستاذ والمادة والمستوى."
+    },
+    "formations": {
+      "new": "تكوين جديد",
+      "search": "بحث…",
+      "restore": "الأرشيف / استعادة",
+      "restore_one": "استعادة",
+      "delete_title": "أرشفة التكوين",
+      "delete_msg": "سيتم أرشفة التكوين.",
+      "col_free_paid": "مجاني / مدفوع",
+      "col_course": "التكوين",
+      "col_price": "السعر",
+      "col_teacher": "الأستاذ",
+      "free": "مجاني",
+      "paid": "مدفوع",
+      "section_media": "الوسائط",
+      "section_info": "معلومات عامة",
+      "thumbnail": "صورة مصغرة (350×200)",
+      "thumbnail_hint": "رابط الصورة",
+      "video_live": "فيديو أو رابط مباشر",
+      "video_hint": "رابط الفيديو",
+      "live_hint": "رابط Zoom / Meet",
+      "title_fr": "العنوان (FR)",
+      "title_en": "العنوان (EN)",
+      "title_ar": "العنوان (AR)",
+      "category": "التصنيف",
+      "no_category": "بدون تصنيف",
+      "teacher": "الأستاذ",
+      "subject": "المادة",
+      "level": "المستوى الدراسي",
+      "price_reg": "السعر العادي",
+      "validity": "الصلاحية (النهاية)",
+      "type_course": "نوع التكوين",
+      "duration_h": "المدة (ساعات)",
+      "outline": "خطة الدورة",
+      "outline_item": "عنصر",
+      "add_outline": "إضافة سطر",
+      "description": "الوصف",
+      "rich_description": "وصف غني",
+      "title_required": "العنوان مطلوب."
+    },
+    "etudiants": {
+      "new": "تلميذ جديد",
+      "search": "بحث عن تلميذ…",
+      "col_numero": "رقم التلميذ",
+      "col_name": "الاسم",
+      "col_parent": "اسم ولي الأمر",
+      "col_level": "المستوى",
+      "col_group": "الفوج",
+      "col_type_cours": "نوع الدرس",
+      "col_enrolled": "التسجيل",
+      "left_link": "التلاميذ المغادرون",
+      "delete_confirm": "إزالة هذا التلميذ من القائمة النشطة؟ سيُعلَم كمغادر.",
+      "deleted_ok": "تم تحديث التلميذ."
+    },
+    "paiements": {
+      "title": "المدفوعات الشهرية",
+      "search": "بحث في المدفوعات…",
+      "record": "تسجيل دفعة",
+      "filter_month": "الشهر",
+      "filter_year": "السنة",
+      "filter_status": "الحالة",
+      "col_period": "شهر / سنة",
+      "col_du": "المستحق",
+      "col_paid": "المدفوع",
+      "sum_due": "الإجمالي المستحق",
+      "sum_collected": "المحصّل",
+      "sum_pending": "قيد الانتظار",
+      "sum_overdue": "متأخر",
+      "student": "التلميذ",
+      "section_student": "التلميذ",
+      "section_period": "الفترة والمبالغ",
+      "section_payment": "الدفع",
+      "mode": "طريقة الدفع",
+      "date_pay": "تاريخ الدفع",
+      "notes": "ملاحظات",
+      "status_preview": "الحالة:",
+      "preview_paid": "مدفوع",
+      "preview_partial": "جزئي",
+      "preview_retard": "متأخر",
+      "save_print": "حفظ"
+    },
+    "gestion_paie": {
+      "title": "إدارة الرواتب",
+      "breadcrumb": "إدارة الرواتب",
+      "btn_generer": "إنشاء الراتب",
+      "btn_masse": "إنشاء جماعي",
+      "list_title": "قائمة الرواتب",
+      "search": "بحث",
+      "export": "تصدير",
+      "sum_total": "إجمالي الرواتب",
+      "sum_pending": "قيد الانتظار",
+      "sum_approved": "موافق عليه",
+      "sum_amount": "المبلغ الإجمالي",
+      "empty_title": "لا توجد رواتب",
+      "empty_subtitle": "أنشئ راتباً للفترة أو استخدم الإنشاء الجماعي.",
+      "col_enseignant": "الأستاذ",
+      "col_periode": "الفترة",
+      "col_heures": "الساعات",
+      "col_brut": "الراتب الإجمالي",
+      "col_deductions": "الخصومات",
+      "col_net": "صافي الراتب",
+      "approve": "موافقة",
+      "refuse": "رفض",
+      "dialog_generer_title": "إنشاء الراتب",
+      "generer_ok": "تم إنشاء الراتب.",
+      "generer_err": "تعذر الإنشاء (الفترة موجودة مسبقاً أو خطأ في الخادم).",
+      "masse_title": "إنشاء جماعي",
+      "masse_body": "إنشاء الرواتب الناقصة لجميع الأساتذة النشطين — {mois}/{annee}؟",
+      "masse_confirm": "تأكيد",
+      "masse_ok": "تم إنشاء {n} سجل(ات)."
+    },
+    "abonnements": {
+      "title": "الاشتراكات",
+      "bc_payment": "الدفع",
+      "list_card_title": "قائمة الاشتراكات",
+      "empty": "لا توجد سجلات",
+      "add": "إضافة",
+      "export": "تصدير",
+      "deleted_records": "سجلات محذوفة",
+      "filter": "تصفية",
+      "search_hint": "بحث…",
+      "col_frais": "الرسوم",
+      "col_etudiant": "التلميذ",
+      "col_parent": "ولي الأمر",
+      "col_annee": "السنة الدراسية",
+      "col_tarif": "التسعير",
+      "col_statut": "الحالة",
+      "col_action": "إجراء",
+      "tarif_mensuel": "شهري",
+      "tarif_trimestriel": "ثلاثي",
+      "tarif_annuel": "سنوي",
+      "delete_confirm": "حذف هذا الاشتراك؟",
+      "delete_ok": "تم حذف الاشتراك.",
+      "restore": "استعادة",
+      "trash_title": "سجلات محذوفة",
+      "trash_empty": "لا توجد اشتراكات محذوفة.",
+      "export_title": "اختر الحقول للتصدير",
+      "export_id": "المعرّف",
+      "export_nom": "الاسم",
+      "export_statut": "الحالة",
+      "export_etudiant": "التلميذ",
+      "export_representant": "الممثل",
+      "export_frais": "الرسوم",
+      "export_montant": "المبلغ",
+      "export_academic_year_key": "السنة الدراسية (مفتاح)",
+      "export_annee": "السنة",
+      "export_created": "تاريخ الإنشاء",
+      "export_updated": "تاريخ التحديث",
+      "dialog_add_title": "إضافة اشتراك",
+      "dialog_edit_title": "تعديل الاشتراك",
+      "field_frais": "الرسوم",
+      "field_frais_hint": "اختر الرسوم",
+      "field_etudiant": "التلميذ",
+      "field_etudiant_hint": "اختر تلميذاً",
+      "field_etudiant_help": "اختر تلميذاً لهذا الاشتراك",
+      "tax_label": "الضريبة",
+      "remise_label": "الخصم",
+      "type_taxe": "نوع الضريبة",
+      "type_remise": "نوع الخصم",
+      "tax_computed": "الضريبة المحسوبة: {amount}",
+      "remise_computed": "الخصم المحسوب: {amount}",
+      "summary_title": "ملخص المبالغ",
+      "summary_subtotal": "المجموع الفرعي",
+      "summary_tax": "الضريبة",
+      "summary_remise": "الخصم",
+      "summary_total": "الإجمالي",
+      "remark": "ملاحظة",
+      "remark_hint": "أضف ملاحظات لهذا الاشتراك…",
+      "submit_add": "إضافة اشتراك",
+      "submit_edit": "حفظ التعديلات",
+      "create_ok": "تم إنشاء الاشتراك.",
+      "update_ok": "تم تحديث الاشتراك.",
+      "err_select_frais_etudiant": "اختر الرسوم والتلميذ."
+    },
+    "frais": {
+      "title": "الرسوم",
+      "list_card_title": "قائمة الرسوم",
+      "empty": "لا توجد سجلات",
+      "add": "إضافة",
+      "import": "استيراد",
+      "export": "تصدير",
+      "deleted_records": "السجلات المحذوفة",
+      "filter": "تصفية",
+      "search_hint": "بحث…",
+      "col_name": "اسم الرسم",
+      "col_type": "نوع الرسم",
+      "col_amount": "المبلغ",
+      "col_action": "إجراء",
+      "type_once": "مرة واحدة",
+      "type_weekly": "أسبوعي",
+      "type_monthly": "شهري",
+      "type_quarterly": "ربع سنوي",
+      "type_bi_yearly": "نصف سنوي",
+      "type_yearly": "سنوي",
+      "delete_confirm": "حذف هذا الرسم؟",
+      "delete_ok": "تم حذف الرسم.",
+      "restore": "استعادة",
+      "trash_title": "السجلات المحذوفة",
+      "trash_empty": "لا توجد رسوم محذوفة.",
+      "export_title": "اختر الحقول المراد تصديرها",
+      "export_name": "اسم الرسم",
+      "export_type": "نوع الرسم",
+      "export_amount": "المبلغ",
+      "dialog_add_title": "إضافة رسم",
+      "dialog_edit_title": "تعديل الرسم",
+      "field_name": "اسم الرسم",
+      "field_name_hint": "أدخل اسم الرسم",
+      "field_type": "نوع الرسم",
+      "field_amount": "المبلغ",
+      "submit_add": "إضافة رسم",
+      "submit_edit": "حفظ التعديلات",
+      "create_ok": "تم إنشاء الرسم.",
+      "update_ok": "تم تحديث الرسم.",
+      "import_ok": "تم استيراد {count} رسم/رسوم.",
+      "import_error": "تعذر استيراد الملف.",
+      "import_empty": "الملف المحدد فارغ.",
+      "err_name_required": "اسم الرسم مطلوب.",
+      "err_amount_required": "المبلغ مطلوب.",
+      "err_amount_invalid": "أدخل مبلغاً صالحاً."
+    },
+    "seances": {
+      "title": "الحصص",
+      "new": "حصة جديدة",
+      "search": "بحث…",
+      "filter_group": "الفوج",
+      "filter_teacher": "الأستاذ",
+      "col_group": "الفوج",
+      "col_subject": "المادة",
+      "col_teacher": "الأستاذ",
+      "col_date": "التاريخ",
+      "col_time": "الوقت",
+      "col_type": "النوع",
+      "col_flags": "الحالة"
+    },
+    "enseignants": {
+      "search": "بحث عن أستاذ…",
+      "col_specialite": "التخصص",
+      "col_teacher": "الأستاذ",
+      "col_matieres": "المواد",
+      "col_contrat": "العقد",
+      "delete_confirm": "حذف هذا الأستاذ؟ سيتم تعطيل حساب المستخدم.",
+      "deleted_ok": "تم حذف الأستاذ."
+    },
+    "groupes": {
+      "search": "بحث عن فوج…",
+      "col_nom": "اسم الفوج",
+      "col_niveau": "المستوى",
+      "col_type": "نوع الحصة",
+      "col_enseignant": "الأستاذ",
+      "col_capacite": "السعة",
+      "col_students": "التلاميذ",
+      "delete_confirm": "حذف هذا الفوج نهائياً؟",
+      "deleted_ok": "تم حذف الفوج.",
+      "preview_title": "معاينة الفوج"
+    },
+    "enseignant_form": {
+      "section_profile": "الملف",
+      "section_identity": "الهوية",
+      "section_account": "الحساب",
+      "section_pro": "الملف المهني",
+      "section_assign": "المواد والمستويات",
+      "nom": "الاسم",
+      "prenom": "الاسم الأول",
+      "nom_error": "أدخل الاسم.",
+      "prenom_error": "أدخل الاسم الأول.",
+      "phone_label": "رقم الهاتف",
+      "add_photo": "إضافة صورة",
+      "photo_url_optional": "رابط الصورة (اختياري)",
+      "photo_url": "الصورة (رابط)",
+      "salaire_mode": "طريقة الأجر",
+      "salaire_mode_mensuel": "شهري",
+      "salaire_mode_horaire": "بالساعة",
+      "assign_niveau": "المستوى الدراسي",
+      "assign_matiere": "المادة",
+      "matiere_none": "— اختر مادة —",
+      "assign_matiere_hint": "اختر مستوى لعرض المواد المناسبة.",
+      "assign_line": "السطر {n}",
+      "assign_row_add": "إضافة مستوى / مواد",
+      "assign_row_remove": "حذف هذا السطر",
+      "niveau_none": "— اختر مستوى —",
+      "email_invite_hint": "يتم إنشاء كلمة مرور تلقائياً للأساتذة الجدد.",
+      "contrat": "نوع العقد",
+      "contrat_none": "غير محدد",
+      "contrat_cdi": "CDI",
+      "contrat_cdd": "CDD",
+      "contrat_vacataire": "متعاقد",
+      "contrat_freelance": "مستقل",
+      "niveaux": "المستويات الدراسية",
+      "matieres": "المواد",
+      "matieres_hint": "اختر مستوى واحداً على الأقل لعرض المواد المناسبة.",
+      "create": "إنشاء الأستاذ"
+    },
+    "enseignant_detail": {
+      "section_contact": "جهات الاتصال",
+      "section_pro": "المهني",
+      "section_assign": "التعيينات",
+      "salaire": "الراتب",
+      "salaire_suffix_mensuel": "درهم / شهر",
+      "salaire_suffix_horaire": "درهم / ساعة",
+      "contrat": "العقد",
+      "assign_empty": "لا توجد مواد معيّنة بعد.",
+      "planning_empty": "لا حصص هذا الأسبوع.",
+      "planning_empty_sub": "جرّب أسبوعاً آخر أو خطّط للحصص.",
+      "etudiants_empty": "لا تلاميذ في أفواج هذا الأستاذ.",
+      "etudiants_empty_sub": "يظهر التلاميذ عند ربط فوج بهذا الأستاذ.",
+      "col_date": "التاريخ",
+      "col_heure": "الوقت"
+    },
+    "groupe_form": {
+      "section_info": "معلومات الفوج",
+      "section_general": "معلومات عامة",
+      "section_mode": "نمط التدريس",
+      "nom_groupe": "اسم الفوج",
+      "nom_required": "أدخل حرفين على الأقل لاسم الفوج.",
+      "matiere_none": "بدون مادة",
+      "enseignant_none": "بدون أستاذ",
+      "capacite": "السعة",
+      "capacite_groupe": "سعة الفوج",
+      "date_inscription": "تاريخ البداية",
+      "date_fin": "تاريخ النهاية",
+      "niveau_none": "— اختر مستوى —",
+      "niveau_required": "المستوى إلزامي.",
+      "create": "إنشاء الفوج"
+    },
+    "etudiant_form": {
+      "section_personal": "المعلومات الشخصية",
+      "section_school": "الدراسة",
+      "section_financial": "المالية",
+      "nom_prenom": "الاسم الكامل",
+      "nom_famille": "اسم العائلة",
+      "prenom": "الاسم الشخصي",
+      "prenom_error": "أدخل حرفين على الأقل للاسم الشخصي.",
+      "telephone": "رقم الهاتف",
+      "phone_invalid": "رقم الهاتف غير صالح أو غير مكتمل.",
+      "nom_parent": "اسم ولي الأمر",
+      "date_inscription": "تاريخ التسجيل",
+      "matieres": "المواد",
+      "matiere_none": "— اختر مادة —",
+      "matieres_hint": "اختر المستوى لتحميل المواد.",
+      "type_cours": "نوع الدرس",
+      "type_presentiel": "حضوري",
+      "type_distance": "تعليم عن بُعد",
+      "type_domicile": "في المنزل",
+      "type_individuel": "درس فردي",
+      "type_groupe": "تكوين جماعي",
+      "type_live": "درس مباشر",
+      "groupe_filiere": "المسار / المادة (تكوين جماعي)",
+      "frais": "رسوم التسجيل",
+      "mensuel": "المبلغ الشهري",
+      "mad_suffix": "درهم",
+      "preview_numero": "رقم التلميذ: {num}",
+      "create": "إنشاء التلميذ",
+      "create_student_account": "إنشاء حساب تلميذ"
+    },
+    "etudiant_detail": {
+      "tab_profil": "الملف",
+      "tab_paiements": "المدفوعات",
+      "tab_presences": "الحضور",
+      "tab_rapports": "التقارير",
+      "numero": "رقم التلميذ",
+      "date_inscription": "تاريخ التسجيل",
+      "type_cours": "نوع الدرس",
+      "frais": "رسوم التسجيل",
+      "mensuel": "المبلغ الشهري",
+      "edit_profile": "تعديل الملف",
+      "add_payment": "تسجيل دفعة",
+      "col_mois": "الشهر",
+      "col_date": "التاريخ",
+      "col_periode": "الفترة",
+      "col_seance": "الحصة",
+      "taux_presence": "نسبة الحضور"
+    },
+    "gestion_depense": {
+      "title": "إدارة النفقات",
+      "breadcrumb": "إدارة النفقات",
+      "download_pdf": "تحميل PDF",
+      "kpi_benefice": "صافي الربح",
+      "kpi_revenus": "إيرادات الشهر",
+      "kpi_depenses": "إجمالي النفقات",
+      "cat_autre": "نفقات أخرى",
+      "cat_electricite": "الكهرباء",
+      "cat_internet": "الإنترنت",
+      "cat_frais_employes": "مصاريف الموظفين",
+      "cat_frais_enseignants": "مصاريف الأساتذة",
+      "cat_loyer": "الإيجار",
+      "list_title_prefix": "قائمة النفقات -",
+      "list_empty": "لا توجد نفقات مسجلة هذا الشهر",
+      "form_title": "+ إضافة نفقة جديدة",
+      "field_type": "نوع النفقة",
+      "field_amount": "المبلغ (درهم)",
+      "amount_hint": "أدخل المبلغ",
+      "btn_add": "إضافة النفقة",
+      "add_ok": "تمت إضافة النفقة.",
+      "err_montant": "أدخل مبلغاً صالحاً.",
+      "delete_confirm": "حذف هذه النفقة؟",
+      "chart_title": "مقارنة النفقات مع الأشهر السابقة",
+      "chart_empty": "لا توجد بيانات كافية للرسم."
+    },
+    "depenses": {
+      "title": "إدارة النفقات",
+      "breadcrumb": "إدارة النفقات",
+      "new": "نفقة جديدة",
+      "card_depenses": "النفقات",
+      "card_revenus": "الإيرادات",
+      "card_solde": "صافي الرصيد",
+      "filter_category": "الفئة",
+      "col_category": "الفئة",
+      "col_desc": "الوصف",
+      "col_amount": "المبلغ",
+      "col_date": "التاريخ",
+      "col_by": "أضيف بواسطة",
+      "delete_confirm": "حذف هذه النفقة؟",
+      "edit_soon": "التعديل قريباً.",
+      "category_title": "الفئة",
+      "field_amount": "المبلغ",
+      "field_date": "التاريخ",
+      "receipt_upload": "اسحب صورة الإيصال أو انقر للرفع"
+    },
+    "packs": {
+      "title": "باقات الدروس",
+      "breadcrumb": "باقات الدروس",
+      "new": "باقة جديدة",
+      "col_category": "الفئة",
+      "col_price": "السعر",
+      "col_formations": "التكوينات المشمولة",
+      "col_students": "التلاميذ",
+      "edit_soon": "التعديل قريباً.",
+      "delete_confirm": "حذف هذه الباقة؟",
+      "niveau_group": "المستوى",
+      "field_category": "الفئة",
+      "cat_litteraire": "أدبي",
+      "cat_scientifique": "علمي",
+      "cat_mixte": "مختلط",
+      "included_formations": "التكوينات المشمولة",
+      "create": "إنشاء الباقة"
+    },
+    "emploi": {
+      "breadcrumb": "الجدول الزمني",
+      "prev_week": "الأسبوع السابق",
+      "next_week": "الأسبوع التالي",
+      "export_pdf": "تصدير PDF",
+      "export_soon": "التصدير قريباً.",
+      "legend_seance": "حصة",
+      "legend_done": "مكتمل",
+      "edit_seance": "تعديل الحصة",
+      "filter_groupe": "الفوج"
+    },
+    "presences": {
+      "mark": {
+        "breadcrumb": "الحضور",
+        "title_short": "تسجيل الحضور",
+        "groupe": "الفوج",
+        "matiere": "المادة",
+        "enseignant": "الأستاذ",
+        "date": "التاريخ",
+        "heure": "الوقت",
+        "success_count": "تم حفظ {n} سجل حضور",
+        "summary_p": "حاضر: {n}",
+        "summary_a": "غائب: {n}",
+        "summary_r": "متأخر: {n}",
+        "validate": "إرسال الحضور"
+      },
+      "rapport": {
+        "breadcrumb": "تقرير شهري",
+        "groupe": "الفوج",
+        "avg": "المعدل",
+        "presents": "حاضر",
+        "absents": "غائب",
+        "col_p": "ح",
+        "col_a": "غ",
+        "col_r": "ت",
+        "col_rate": "النسبة %"
+      }
+    },
+    "rapport": {
+      "title_student": "تقرير التلميذ",
+      "nom": "الاسم",
+      "periode": "الفترة",
+      "stat_presence": "الحضور هذا الشهر: {p}%",
+      "preview_pdf": "معاينة PDF",
+      "download_pdf": "تنزيل PDF",
+      "send_student": "إرسال للتلميذ",
+      "sent_ok": "تم إرسال التقرير."
+    },
+    "notifications": {
+      "breadcrumb": "الإشعارات",
+      "field_title": "العنوان",
+      "field_body": "نص الرسالة",
+      "types": "النوع",
+      "type_paiement_rappel": "تذكير دفع",
+      "type_rapport_disponible": "تقرير متاح",
+      "type_seance_programmee": "حصة مجدولة",
+      "type_absence_signalee": "غياب مسجّل",
+      "type_annonce_generale": "إعلان عام",
+      "dest_all": "الجميع",
+      "dest_profs": "جميع الأساتذة",
+      "dest_etudiants": "جميع التلاميذ",
+      "dest_custom": "تحديد…",
+      "send_now": "إرسال الآن",
+      "sent_ok": "تم الإرسال.",
+      "history_title": "سجل الإشعارات",
+      "col_type": "النوع",
+      "col_dest": "المستلمون",
+      "col_sent": "المرسل"
+    },
+    "referentiel": {
+      "tab_levels": "المستويات الدراسية",
+      "tab_subjects": "المواد",
+      "list_levels_title": "قائمة المستويات",
+      "list_subjects_title": "قائمة المواد",
+      "seed_morocco": "تحميل المرجع المغربي",
+      "seed_done": "تم تحديث المرجع.",
+      "seed_error": "تعذر تحميل المرجع.",
+      "empty_hint": "لا توجد بيانات: استخدم الزر أعلاه أو أضف عناصر.",
+      "empty_hint_subjects": "لا توجد مواد: حمّل المرجع المغربي أو أضف مواداً.",
+      "nom_fr": "التسمية (فرنسي)",
+      "nom_ar": "التسمية (عربي)",
+      "groupe": "السلك",
+      "ordre": "الترتيب",
+      "subsection": "قسم الثانوي (1 مشترك، 2 أولى باك، 3 ثانية باك)",
+      "subsection_short": "القسم",
+      "add_level": "إضافة مستوى",
+      "edit_level": "تعديل المستوى",
+      "add_subject": "إضافة مادة",
+      "edit_subject": "تعديل المادة",
+      "nom": "الاسم",
+      "categorie": "الفئة",
+      "delete_subject_confirm": "حذف هذه المادة؟",
+      "delete_level_confirm": "حذف هذا المستوى؟ لا يمكن حذف مستوى مستخدم في أ فوج أو دورة.",
+      "load_error": "خطأ في التحميل.",
+      "save_error": "تعذر الحفظ.",
+      "col_id": "المعرّف",
+      "refresh": "تحديث"
+    },
+    "parametres": {
+      "breadcrumb": "الإعدادات",
+      "tabs": {
+        "centre": "المركز",
+        "financier": "مالي",
+        "application": "التطبيق",
+        "utilisateurs": "المستخدمون",
+        "rappels": "التذكيرات"
+      },
+      "centre": {
+        "website": "الموقع",
+        "colors": "ألوان السمة"
+      },
+      "financier": {
+        "jour_limite": "يوم استحقاق الدفع"
+      },
+      "app": {
+        "version": "إصدار التطبيق: {v}",
+        "theme_title": "المظهر",
+        "theme_subtitle": "اختر وضع عرض لوحة الإدارة.",
+        "theme_mode": "وضع العرض",
+        "theme_system": "النظام",
+        "theme_light": "فاتح",
+        "theme_dark": "داكن",
+        "languages_title": "اللغات",
+        "languages_subtitle": "إضافة وإدارة اللغات المدعومة عبر رمز اللغة.",
+        "languages_total": "إجمالي اللغات: {count}",
+        "languages_new": "لغة جديدة",
+        "languages_col_flag": "العلم",
+        "languages_col_name": "الاسم",
+        "languages_col_code": "الرمز",
+        "languages_col_status": "الحالة",
+        "languages_col_actions": "الإجراءات",
+        "languages_status_active": "نشطة",
+        "languages_status_inactive": "غير نشطة",
+        "languages_delete": "حذف اللغة",
+        "languages_dialog_title": "لغة جديدة",
+        "languages_dialog_name": "اسم اللغة",
+        "languages_dialog_name_hint": "English",
+        "languages_dialog_name_required": "اسم اللغة مطلوب.",
+        "languages_dialog_code": "رمز اللغة",
+        "languages_dialog_code_hint": "رمز ISO 639-1 مثل en أو fr أو ar",
+        "languages_dialog_code_invalid": "استخدم رمز لغة صالحًا (من 2 إلى 5 أحرف).",
+        "languages_dialog_code_exists": "رمز اللغة هذا موجود بالفعل.",
+        "languages_dialog_flag": "العلم",
+        "languages_dialog_flag_hint": "US، FR، SA…",
+        "languages_dialog_active": "نشطة",
+        "languages_dialog_submit": "إضافة اللغة",
+        "languages_dialog_cancel": "إلغاء"
+      },
+      "users": {
+        "search": "بحث عن مستخدم",
+        "reset": "إعادة تعيين كلمة المرور"
+      },
+      "rappels": {
+        "auto": "تذكيرات تلقائية",
+        "col_type": "النوع",
+        "col_errors": "الأخطاء"
+      }
+    },
+    "partis": {
+      "title": "التلاميذ المغادرون",
+      "breadcrumb": "التلاميذ المغادرون",
+      "back_active": "← التلاميذ النشطون",
+      "col_depart": "تاريخ المغادرة",
+      "col_motif": "السبب",
+      "col_solde": "الرصيد",
+      "reactivate_title": "إعادة تفعيل التلميذ",
+      "reactivate_msg": "إعادة تفعيل {name}؟",
+      "reactivate_ok": "إعادة التفعيل",
+      "reactivated_ok": "تمت إعادة تفعيل التلميذ."
+    },
+    "shell": {
+      "dashboard": "لوحة التحكم",
+      "admin": "الإدارة",
+      "etudiants": "التلاميذ",
+      "etudiant_new": "تلميذ جديد",
+      "etudiant_edit": "تعديل التلميذ",
+      "etudiant_detail": "ملف التلميذ",
+      "etudiants_partis": "التلاميذ المغادرون",
+      "etudiants_presence": "الحضور والغياب",
+      "enseignants": "الأساتذة",
+      "enseignant_new": "أستاذ جديد",
+      "enseignant_edit": "تعديل الأستاذ",
+      "enseignant_detail": "ملف الأستاذ",
+      "niveaux_matieres": "المستويات والمواد",
+      "niveaux_scolaires": "المستوى الدراسي",
+      "matieres_referentiel": "المواد",
+      "groupes": "الأفواج",
+      "groupe_new": "فوج جديد",
+      "groupe_edit": "تعديل الفوج",
+      "paiements": "إدارة الرواتب",
+      "abonnements": "الاشتراكات",
+      "frais": "الرسوم",
+      "paiement_etudiant": "دفع الرسوم",
+      "seances": "الحصص",
+      "seance_new": "حصة جديدة",
+      "emploi": "الجدول الزمني",
+      "presences": "الحضور",
+      "presence_marquer": "تسجيل الحضور",
+      "presence_rapport": "تقرير الحضور",
+      "depenses": "إدارة النفقات",
+      "depense_new": "نفقة جديدة",
+      "rapports": "التقارير",
+      "formations": "التكوينات",
+      "formation_new": "تكوين جديد",
+      "formation_edit": "تعديل التكوين",
+      "cours": "الدورات",
+      "cours_new": "دورة جديدة",
+      "cours_edit": "تعديل الدورة",
+      "categories": "التصنيفات",
+      "categorie_new": "تصنيف جديد",
+      "categorie_edit": "تعديل التصنيف",
+      "packs": "الحزم",
+      "pack_new": "إنشاء خطة جديدة",
+      "plans_list": "خطط الاشتراك",
+      "pack_detail": "تفاصيل الخطة",
+      "pack_edit": "تعديل الخطة",
+      "notifications": "الإشعارات",
+      "rappels": "التذكيرات",
+      "parametres": "مركزي",
+      "parametres_app": "إعدادات التطبيق",
+      "languages": "اللغات",
+      "support": "الدعم",
+      "role_admin": "مسؤول",
+      "language": "اللغة",
+      "expand_sidebar": "توسيع القائمة",
+      "collapse_sidebar": "طي القائمة",
+      "user": "مستخدم",
+      "welcome_back": "مرحباً بك، {name}",
+      "welcome_hi": "مرحباً، المشرف",
+      "welcome_center_tagline": "أدر مركز التميز الخاص بك",
+      "welcome_subtitle": "راقب مؤشرات مركزك وإحصائياته.",
+      "theme_dark": "الوضع الداكن",
+      "theme_light": "الوضع الفاتح",
+      "settings": "الإعدادات"
+    },
+    "nav": {
+      "section_dashboard": "لوحة التحكم",
+      "section_tableau": "لوحة التحكم",
+      "section_gestion_centre": "إدارة المركز",
+      "dashboard": "لوحة التحكم",
+      "section_subscriptions": "الاشتراكات",
+      "plan_mgmt": "إدارة الباقات",
+      "plan_list": "قائمة الخطط",
+      "plan_create": "إنشاء خطة جديدة",
+      "subscriber_mgmt": "إدارة المشتركين",
+      "section_course_ready": "الدورات",
+      "exam_mgmt": "إدارة الامتحانات",
+      "coupon_mgmt": "إدارة القسائم",
+      "section_banner": "اللافتة",
+      "banner_mgmt": "إدارة اللافتة",
+      "section_student": "التلاميذ",
+      "section_people": "الأساتذة",
+      "reminders": "تذكيرات الدفع",
+      "section_centre": "إدارة المركز",
+      "teachers_subjects": "الأساتذة والمواد",
+      "school_levels": "المستوى الدراسي",
+      "subjects_referentiel": "المواد",
+      "students": "التلاميذ",
+      "students_all": "جميع التلاميذ",
+      "students_presence": "الحضور والغياب",
+      "students_left": "التلاميذ المغادرون",
+      "groups": "الأفواج",
+      "section_courses": "الدورات والتكوين",
+      "course_mgmt": "إدارة الدورات",
+      "lms_courses": "دورات LMS",
+      "exams_quiz": "الامتحانات والاختبارات",
+      "promo_codes": "رموز ترويجية",
+      "lms_subscriptions": "الاشتراكات",
+      "schools": "المدارس",
+      "categories": "التصنيفات",
+      "cours_centre": "الدورات",
+      "formations": "التكوينات",
+      "live_courses": "📡 دروس مباشرة",
+      "chapters": "الفصول",
+      "course_packs": "حزم الدورات",
+      "lms_mgmt": "🎓 إدارة LMS",
+      "lms_mgmt_subtitle": "دورات عبر الإنترنت، فيديوهات…",
+      "section_academic": "أكاديمي",
+      "timetable": "الجدول الزمني",
+      "attendance": "الحضور والغياب",
+      "reports": "التقارير",
+      "section_finance": "مالي",
+      "monthly_payments": "إدارة الرواتب",
+      "fees": "الرسوم",
+      "expenses": "إدارة النفقات",
+      "section_comm": "التواصل",
+      "notifications": "الإشعارات",
+      "section_admin": "الإدارة",
+      "my_centre": "مركزي",
+      "app_settings": "إعدادات التطبيق",
+      "languages": "اللغات",
+      "support": "الدعم",
+      "soon": "قريباً"
+    },
+    "support": {
+      "new_ticket": "تذكرة جديدة",
+      "search": "بحث",
+      "search_hint": "رقم التذكرة أو الموضوع...",
+      "status": "الحالة",
+      "priority": "الأولوية",
+      "category": "الفئة",
+      "all_statuses": "كل الحالات",
+      "all_priorities": "كل الأولويات",
+      "all_categories": "كل الفئات",
+      "status_open": "مفتوح",
+      "status_in_progress": "قيد المعالجة",
+      "status_pending": "بانتظار الرد",
+      "status_resolved": "محلول",
+      "status_closed": "مغلق",
+      "priority_high": "مرتفعة",
+      "priority_medium": "متوسطة",
+      "priority_low": "منخفضة",
+      "category_billing": "الفوترة والمدفوعات",
+      "category_technical": "مشكلة تقنية",
+      "category_account": "الحساب والوصول",
+      "category_data": "البيانات والتقارير",
+      "category_feature": "طلب ميزة",
+      "category_training": "التدريب والدليل",
+      "category_integration": "التكامل",
+      "category_general": "طلب عام",
+      "table_subject": "الموضوع",
+      "table_created": "تاريخ الإنشاء",
+      "empty_title": "لا توجد تذاكر",
+      "empty_subtitle": "أنشئ أول تذكرة دعم للحصول على المساعدة من فريقنا.",
+      "subject": "الموضوع",
+      "subject_hint": "وصف مختصر للمشكلة",
+      "description": "الوصف",
+      "description_hint": "يرجى وصف مشكلتك بالتفصيل...",
+      "attachments": "الملفات",
+      "submit": "إرسال التذكرة",
+      "required": "هذا الحقل مطلوب."
+    },
+    "settings": {
+      "tabs": {
+        "establishment": "المؤسسة",
+        "account": "تعديل الحساب",
+        "payments": "المدفوعات والبنك",
+        "users": "المستخدمون والمشرفون",
+        "security": "الأمان"
+      },
+      "saved": "تم حفظ الإعدادات.",
+      "default_payment_method_1": "بطاقة بنكية",
+      "default_payment_method_2": "تحويل بنكي",
+      "establishment": {
+        "title": "إعدادات المؤسسة",
+        "subtitle": "قم بضبط المعلومات العامة الظاهرة في لوحة الإدارة.",
+        "school_name": "اسم المؤسسة",
+        "address": "العنوان",
+        "phone": "الهاتف",
+        "email": "البريد الإلكتروني"
+      },
+      "account": {
+        "title": "تعديل حساب المشرف",
+        "subtitle": "قم بتحديث الهوية وبيانات الوصول (الإعدادات > تعديل الحساب > لوحة الإدارة).",
+        "last_name": "الاسم العائلي",
+        "first_name": "الاسم الشخصي",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة مرور جديدة",
+        "path_hint": "المسار: الإعدادات > تعديل الحساب > لوحة الإدارة",
+        "update": "تحديث الحساب"
+      },
+      "payments": {
+        "title": "وسائل الدفع والبيانات البنكية",
+        "subtitle": "أضف وسائل الدفع المقبولة والبيانات البنكية الخاصة بالمؤسسة.",
+        "add_method": "إضافة وسيلة دفع",
+        "bank_name": "اسم البنك",
+        "account_holder": "صاحب الحساب",
+        "iban": "IBAN",
+        "swift": "SWIFT/BIC",
+        "save": "حفظ البيانات البنكية"
+      },
+      "users": {
+        "title": "إدارة مستخدمي لوحة الإدارة",
+        "subtitle": "أضف أو احذف المستخدمين والمشرفين لإدارة لوحة الإدارة.",
+        "name": "الاسم الكامل",
+        "email": "البريد الإلكتروني",
+        "role": "الدور",
+        "role_admin": "مشرف",
+        "role_user": "مستخدم"
+      },
+      "security": {
+        "title": "الجلسة والأمان",
+        "subtitle": "استخدم الزر أدناه لتسجيل الخروج من الجلسة الحالية."
+      }
+    }
+  },
+  "formations": {
+    "form": {
+      "section_media": "الوسائط",
+      "section_course_info": "معلومات الدورة",
+      "media": {
+        "thumbnail": "الصورة المصغرة",
+        "thumbnail_hint": "(350×200، JPG، JPEG، PNG)",
+        "choose_file": "اختيار ملف",
+        "video": "فيديو (MP4، MPEG، MOV)",
+        "video_hint": "الصق رابط MP4 عام للمعاينة",
+        "uploading": "جاري الرفع…"
+      },
+      "section2": {
+        "title": "عنوان الدورة",
+        "category": "التصنيف",
+        "instructor": "الأستاذ",
+        "price_regular": "السعر العادي",
+        "price_promo": "سعر ترويجي",
+        "price_promo_optional": "اختياري",
+        "date": "تاريخ الدورة",
+        "char_count": "الأحرف: {n}/80"
+      },
+      "section3": {
+        "title": "خطة الدورة",
+        "outline_placeholder": "أدخل نقطة في الخطة…",
+        "add_outline": "إضافة نقطة"
+      },
+      "section4": {
+        "title": "عن الدورة (قسم {n})",
+        "about_title": "عن الدورة",
+        "field_title": "العنوان",
+        "description": "الوصف",
+        "add_description": "إضافة وصف جديد",
+        "remove_description": "حذف هذا القسم"
+      },
+      "publish_checkbox": "الموافقة والنشر",
+      "create_button": "إنشاء",
+      "update_button": "حفظ"
+    }
+  },
+  "live": {
+    "title": "دروس مباشرة",
+    "add": "إضافة درس مباشر",
+    "edit": "تعديل الدرس المباشر",
+    "status": {
+      "scheduled": "مجدول",
+      "live": "مباشر",
+      "finished": "منتهي",
+      "cancelled": "ملغى",
+      "offline": "غير مباشر"
+    },
+    "badge": {
+      "live": "مباشر",
+      "soon": "قريباً"
+    },
+    "stats": {
+      "live_now": "مباشر الآن",
+      "scheduled": "مجدولة",
+      "finished": "منتهية"
+    },
+    "form": {
+      "section_media": "الوسائط",
+      "section_info": "المعلومات",
+      "section_settings": "الإعدادات",
+      "title": "العنوان",
+      "teacher": "الأستاذ",
+      "niveau": "المستوى",
+      "matiere": "المادة",
+      "start_date": "تاريخ ووقت البدء",
+      "end_date": "تاريخ ووقت الانتهاء",
+      "max_participants": "الحد الأقصى للمشاركين",
+      "stream_key": "مفتاح البث",
+      "playback_url": "رابط المشاهدة (.m3u8)",
+      "rtmp_url": "رابط إدخال RTMP",
+      "copy": "نسخ",
+      "copied": "تم النسخ",
+      "regenerate_stream_key": "إعادة توليد المفتاح",
+      "channel_name": "اسم القناة",
+      "description": "الوصف",
+      "status": "الحالة",
+      "create_submit": "إنشاء الدرس المباشر",
+      "thumbnail_hint": "رفع صورة مصغرة (350×200، JPG، PNG)*"
+    },
+    "player": {
+      "waiting": "في انتظار الأستاذ…",
+      "live_badge": "مباشر",
+      "participants": "المشاركون",
+      "leave": "مغادرة",
+      "end_course": "إنهاء الدرس",
+      "mute": "الميكروفون",
+      "camera": "الكاميرا",
+      "screen_share": "مشاركة الشاشة",
+      "error": {
+        "no_internet": "لا يوجد اتصال بالإنترنت",
+        "token_expired": "انتهت جلسة الفيديو، جاري إعادة الاتصال…",
+        "permissions": "اسمح بالكاميرا والميكروفون من الإعدادات",
+        "offline": "هذا البث غير مباشر حالياً."
+      }
+    },
+    "enroll": "التسجيل",
+    "enrolled": "مسجل ✓",
+    "join": "انضمام",
+    "join_disabled": "غير متاح",
+    "notification": {
+      "reminder": "تذكير بالدرس المباشر",
+      "started": "بدأ الدرس",
+      "finished": "انتهى الدرس"
+    },
+    "col": {
+      "num": "#",
+      "title": "العنوان",
+      "teacher": "الأستاذ",
+      "niveau": "المستوى",
+      "date": "تاريخ البدء",
+      "participants": "المشاركون",
+      "status": "الحالة"
+    },
+    "action": {
+      "start": "بدء",
+      "end": "إنهاء",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف"
+    }
+  },
+  "timetable": {
+    "title": "📅 جدول الحصص",
+    "page_title": "جدول الحصص",
+    "breadcrumb_current": "جدول الحصص",
+    "subtitle": "إدارة التخطيط الأسبوعي",
+    "week_prev": "الأسبوع السابق",
+    "week_next": "الأسبوع التالي",
+    "add_session": "إضافة حصة",
+    "download_pdf": "تحميل PDF",
+    "delete_all": "حذف الكل",
+    "delete_all_confirm": "حذف جميع الحصص المعروضة لهذا الأسبوع؟ لا يمكن التراجع.",
+    "week_nav": "الأسبوع من {start} إلى {end}",
+    "chip_filter_all": "الكل",
+    "duration_label": "المدة: {h}",
+    "hours_unit": "{n} ساعات",
+    "hours_unit_one": "1 ساعة",
+    "list_count": "{n}",
+    "empty_cell_hint": "إضافة",
+    "type_presentiel": "حضوري",
+    "type_distance": "عن بعد",
+    "type_domicile": "في المنزل",
+    "type_individuel": "فردي",
+    "type_groupe": "جماعي",
+    "filter": {
+      "teacher": "الأستاذ",
+      "teacher_all": "جميع الأساتذة",
+      "matiere": "المواد",
+      "matiere_all": "جميع المواد",
+      "date": "التاريخ"
+    },
+    "grid": {
+      "title": "📅 التخطيط الأسبوعي"
+    },
+    "list": {
+      "title": "قائمة الحصص",
+      "empty_hint": "لا توجد حصص لهذا الأسبوع مع عوامل التصفية الحالية."
+    },
+    "hours": {
+      "label": "⏰ الساعة"
+    },
+    "session": {
+      "date": "التاريخ",
+      "course_type": "نوع الدرس",
+      "form_subtitle": "حدّد التاريخ ونوع الدرس والمادة والأستاذ والأوقات.",
+      "matiere": "المادة",
+      "teacher": "الأستاذ",
+      "start": "البداية",
+      "end": "النهاية",
+      "duration": "المدة",
+      "day": "اليوم",
+      "type": "النوع",
+      "groupe": "الفوج",
+      "add": "إضافة الحصة",
+      "edit": "تعديل الحصة",
+      "delete": "حذف الحصة",
+      "add_title": "إضافة حصة",
+      "detail_title": "تفاصيل الحصة"
+    },
+    "conflict": {
+      "teacher_busy": "تعارض: الأستاذ مشغول",
+      "slot_full": "الفترة مزدحمة (3 حصص أو أكثر)"
+    },
+    "pdf": {
+      "title": "Emploi du temps hebdomadaire",
+      "title_ar": "جدول الحصص الأسبوعي",
+      "date": "التاريخ",
+      "legend": "مفتاح الألوان",
+      "centre_subtitle": "مركز الدعم المدرسي",
+      "footer_phone": "الهاتف",
+      "footer_social": "التواصل"
+    },
+    "days": {
+      "sunday": "الأحد",
+      "monday": "الاثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة",
+      "saturday": "السبت"
+    }
+  },
+  "niveaux": {
+    "title": "المستويات",
+    "list": "قائمة المستويات",
+    "add": "إضافة",
+    "export": "تصدير",
+    "deleted_records": "سجلات محذوفة",
+    "col": {
+      "nom": "الاسم",
+      "academic_levels": "المستويات الأكاديمية",
+      "groupes": "الأفواج",
+      "apprenants": "المتعلمون",
+      "actions": "إجراءات"
+    },
+    "no_groupe": "لا يوجد فوج",
+    "no_apprenant": "لا يوجد متعلم",
+    "add_niveau": "إضافة",
+    "chip_levels_count": "{n} مستويات",
+    "count_groupes": "{n} أفواج",
+    "count_apprenants": "{n} متعلمين",
+    "filter": "تصفية",
+    "filter_hint": "بحث بالاسم…",
+    "filter_btn": "تصفية",
+    "row_per_page": "صفوف لكل صفحة",
+    "entries": "إدخالات",
+    "all_rows": "الكل",
+    "prev": "السابق",
+    "next": "التالي",
+    "trash_empty": "لا توجد سجلات محذوفة للعرض."
+  },
+  "matieres": {
+    "list_title": "قائمة المواد",
+    "list": "قائمة المواد",
+    "breadcrumb_academic": "أكاديمي",
+    "add": "إضافة",
+    "export": "تصدير",
+    "deleted_records": "سجلات محذوفة",
+    "col": {
+      "nom": "الاسم",
+      "sous_sujets": "المواضيع الفرعية",
+      "enseignants": "الأساتذة",
+      "sessions": "الحصص",
+      "actions": "إجراء"
+    },
+    "no_enseignant": "لا يوجد أستاذ",
+    "no_session": "لا توجد حصة",
+    "add_sous_sujet": "إضافة موضوع فرعي",
+    "sous_sujet_hint": "اسم الموضوع الفرعي",
+    "count_enseignants": "{n} أساتذة",
+    "count_sessions": "{n} حصص",
+    "filter": "تصفية",
+    "filter_hint": "بحث بالاسم…",
+    "filter_btn": "تصفية",
+    "row_per_page": "صفوف لكل صفحة",
+    "entries": "إدخالات",
+    "all_rows": "الكل",
+    "prev": "السابق",
+    "next": "التالي",
+    "trash_empty": "لا توجد سجلات محذوفة للعرض.",
+    "import": {
+      "title": "استيراد المواد",
+      "instructions": "تعليمات الاستيراد",
+      "download_template": "تنزيل النموذج",
+      "select_file": "اختيار الملف",
+      "choose_file": "اختيار ملف",
+      "no_file_chosen": "لم يُختر ملف",
+      "submit": "استيراد",
+      "action": "استيراد",
+      "rule1": "نزّل النموذج أولاً",
+      "rule2": "املأ معلومات المواد",
+      "rule3": "الاسم إلزامي",
+      "rule4": "الصفوف الفارغة تُتجاهل",
+      "empty": "الملف فارغ.",
+      "no_file": "يرجى اختيار ملف.",
+      "result": "انتهى الاستيراد: {ok} نجاح، {err} فشل."
+    }
+  },
+  "export_dialog": {
+    "title": "اختر الحقول للتصدير",
+    "cancel": "إلغاء",
+    "pdf": "تصدير PDF",
+    "excel": "تصدير Excel",
+    "csv": "تصدير CSV",
+    "field": {
+      "nom": "الاسم",
+      "sous_sujets": "المواضيع الفرعية",
+      "count_sous_sujets": "عدد المواضيع الفرعية",
+      "apprenants": "عدد المتعلمين"
+    }
+  },
+  "presences_absence": {
+    "tab": {
+      "daily": "عرض يومي",
+      "monthly": "تقرير شهري"
+    },
+    "monthly": {
+      "download_report": "تنزيل التقرير الشهري"
+    },
+    "stats": {
+      "present_title": "الحاضرون اليوم",
+      "absent_title": "الغائبون اليوم",
+      "late_title": "المتأخرون اليوم",
+      "student_one": "تلميذ",
+      "student_other": "تلاميذ"
+    },
+    "register_title": "تسجيل حالة التلميذ",
+    "search_hint": "البحث عن التلميذ...",
+    "list_title": "قائمة الحضور والغياب — {date}",
+    "empty_day": "لا توجد سجلات لهذا اليوم",
+    "col": {
+      "status": "الحالة"
+    },
+    "status": {
+      "none": "غير مسجّل",
+      "present": "حاضر",
+      "absent": "غائب",
+      "retard": "متأخر"
+    },
+    "daily": {
+      "pdf_title": "حضور اليوم"
+    },
+    "no_seance_for_day": "لا توجد حصة في هذا التاريخ لهذا التلميذ."
+  },
+  "depenses": {
+    "title": "المصاريف",
+    "benefice_net": "صافي الربح",
+    "revenus_mois": "إيرادات الشهر",
+    "total_depenses": "إجمالي المصاريف",
+    "categories": {
+      "loyer": "الإيجار",
+      "electricite": "الكهرباء",
+      "internet": "الإنترنت",
+      "frais_employes": "مصاريف الموظفين",
+      "frais_enseignants": "مصاريف الأساتذة",
+      "autres": "مصاريف أخرى",
+      "autre": "مصاريف أخرى"
+    },
+    "liste": {
+      "title": "قائمة المصاريف -",
+      "empty": "لا توجد مصاريف مسجلة هذا الشهر"
+    },
+    "form": {
+      "title": "+ إضافة مصروف جديد",
+      "type": "نوع المصروف",
+      "montant": "المبلغ (درهم)",
+      "description": "الوصف",
+      "description_hint": "الوصف (اختياري)",
+      "date": "التاريخ",
+      "submit": "إضافة المصروف",
+      "amount_placeholder": "أدخل المبلغ",
+      "error_amount": "يرجى إدخال مبلغ صالح.",
+      "success": "تم حفظ المصروف."
+    },
+    "chart": {
+      "title": "مقارنة المصاريف مع الأشهر السابقة",
+      "empty": "لا توجد بيانات كافية للرسم."
+    },
+    "pdf": {
+      "download": "تنزيل PDF",
+      "title": "تقرير المصاريف",
+      "by_category": "حسب الفئة",
+      "list_section": "قائمة المصاريف"
+    },
+    "delete_confirm": "حذف هذا المصروف؟"
+  }
+}

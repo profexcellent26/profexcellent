@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS user_fcm_tokens (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id INT UNSIGNED NOT NULL,
+  token VARCHAR(500) NOT NULL,
+  platform VARCHAR(20) DEFAULT 'android',
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY unique_user_token (user_id, platform)
+);
