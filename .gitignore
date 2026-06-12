@@ -25,3 +25,4 @@ key.properties
 
 # Node (if any)
 **/node_modules/
+website/assets/video/*.mov
